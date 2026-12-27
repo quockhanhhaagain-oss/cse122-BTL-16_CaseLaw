@@ -1,0 +1,9 @@
+# Liên kết thiết kế Canva/Figma
+
+- **Trạng thái:** CHƯA CÓ — nhóm tự tạo mockup ở Phase 2 rồi dán liên kết thật vào đây.
+- **Canva:** (dán liên kết chia sẻ có quyền xem)
+- **Figma:** (dán liên kết có quyền xem)
+- **Ngày cập nhật:** 
+- **Người cập nhật:** 
+
+> Không điền liên kết giả hoặc liên kết không tồn tại. Hệ thống thiết kế bằng văn bản nằm trong `design/design-notes.md`; ảnh chụp sản phẩm thực tế nằm trong `design/screenshots/`.

@@ -1,0 +1,4202 @@
+{
+  "meta": {
+    "name": "CaseLaw",
+    "version": "1.0.0",
+    "generatedAt": "2026-12-26T09:00:00+07:00",
+    "description": "Cơ sở dữ liệu mô phỏng cho đồ án BTL-16 CaseLaw — CSE122."
+  },
+  "settings": {
+    "siteName": "CaseLaw",
+    "tagline": "Hệ thống hỗ trợ giảng dạy và học tập môn Luật",
+    "courseName": "Pháp luật đại cương",
+    "courseCode": "LAW101",
+    "classCode": "CSE122-67ANM01",
+    "term": "Học kỳ 1 · 2026–2027",
+    "passScore": 5.0,
+    "allowRegistration": true,
+    "requireApproval": true,
+    "maintenanceMode": false,
+    "maintenanceMessage": "Hệ thống đang bảo trì để nâng cấp. Vui lòng quay lại sau.",
+    "updatedAt": "2026-12-26T02:00:00+07:00"
+  },
+  "users": [
+    {
+      "id": 1,
+      "name": "Quản trị viên CaseLaw",
+      "email": "admin@caselaw.edu.vn",
+      "role": "admin",
+      "status": "active",
+      "code": "ADMIN",
+      "className": "Phòng Đào tạo",
+      "phone": "028 7300 1234",
+      "bio": "Quản trị hệ thống CaseLaw, quản lý tài khoản và kho văn bản pháp luật.",
+      "joinedAt": "2026-08-15T08:00:00+07:00",
+      "lastActiveAt": "2026-12-26T09:10:00+07:00",
+      "password": "Admin@123"
+    },
+    {
+      "id": 2,
+      "name": "TS. Nguyễn Minh Anh",
+      "email": "giangvien@caselaw.edu.vn",
+      "role": "teacher",
+      "status": "active",
+      "code": "GV001",
+      "className": "Bộ môn Luật",
+      "phone": "028 7300 5678",
+      "bio": "Giảng viên phụ trách học phần Pháp luật đại cương, hướng dẫn sinh viên phân tích tình huống hợp đồng.",
+      "joinedAt": "2026-08-20T08:00:00+07:00",
+      "lastActiveAt": "2026-12-26T08:40:00+07:00",
+      "password": "Teacher@123"
+    },
+    {
+      "id": 3,
+      "name": "Hà Quốc Khánh",
+      "email": "khanh@caselaw.edu.vn",
+      "role": "student",
+      "status": "active",
+      "code": "2551271166",
+      "className": "67ANM1",
+      "phone": "0912 345 678",
+      "bio": "Sinh viên lớp 67ANM1, thích phân tích hợp đồng và ứng dụng công nghệ vào học tập.",
+      "joinedAt": "2026-09-05T08:00:00+07:00",
+      "lastActiveAt": "2026-12-26T09:25:00+07:00",
+      "password": "Student@123"
+    },
+    {
+      "id": 4,
+      "name": "Lê Đình Tuyển",
+      "email": "tuyen@caselaw.edu.vn",
+      "role": "student",
+      "status": "active",
+      "code": "2551271235",
+      "className": "67ANM1",
+      "phone": "0912 345 679",
+      "bio": "Sinh viên lớp 67ANM1.",
+      "joinedAt": "2026-09-05T08:05:00+07:00",
+      "lastActiveAt": "2026-12-25T21:15:00+07:00",
+      "password": "Student@123"
+    },
+    {
+      "id": 5,
+      "name": "Tô Thế Lộc",
+      "email": "loc@caselaw.edu.vn",
+      "role": "student",
+      "status": "active",
+      "code": "2551271175",
+      "className": "67ANM1",
+      "phone": "0912 345 680",
+      "bio": "Sinh viên lớp 67ANM1.",
+      "joinedAt": "2026-09-05T08:10:00+07:00",
+      "lastActiveAt": "2026-12-25T19:45:00+07:00",
+      "password": "Student@123"
+    },
+    {
+      "id": 6,
+      "name": "Phạm Thu Trang",
+      "email": "trang@caselaw.edu.vn",
+      "role": "student",
+      "status": "active",
+      "code": "2551271188",
+      "className": "67ANM1",
+      "phone": "0912 345 681",
+      "bio": "Sinh viên lớp 67ANM1, muốn cải thiện kỹ năng phân tích điều khoản hợp đồng.",
+      "joinedAt": "2026-09-05T08:15:00+07:00",
+      "lastActiveAt": "2026-12-25T16:20:00+07:00",
+      "password": "Student@123"
+    },
+    {
+      "id": 7,
+      "name": "Nguyễn Đức Anh",
+      "email": "anh@caselaw.edu.vn",
+      "role": "student",
+      "status": "active",
+      "code": "2551271201",
+      "className": "67ANM1",
+      "phone": "0912 345 682",
+      "bio": "Sinh viên lớp 67ANM1, thích học Luật qua sơ đồ.",
+      "joinedAt": "2026-09-05T08:20:00+07:00",
+      "lastActiveAt": "2026-12-25T22:05:00+07:00",
+      "password": "Student@123"
+    },
+    {
+      "id": 8,
+      "name": "Trần Mai Chi",
+      "email": "chi@caselaw.edu.vn",
+      "role": "student",
+      "status": "active",
+      "code": "2551271212",
+      "className": "67ANM1",
+      "phone": "0912 345 683",
+      "bio": "Sinh viên lớp 67ANM1.",
+      "joinedAt": "2026-09-05T08:25:00+07:00",
+      "lastActiveAt": "2026-12-25T20:30:00+07:00",
+      "password": "Student@123"
+    },
+    {
+      "id": 9,
+      "name": "Bùi Quốc Bảo",
+      "email": "bao@caselaw.edu.vn",
+      "role": "student",
+      "status": "pending",
+      "code": "2551271229",
+      "className": "67ANM1",
+      "phone": "0912 345 684",
+      "bio": "Tài khoản mới đăng ký, đang chờ quản trị viên duyệt.",
+      "joinedAt": "2026-12-25T10:15:00+07:00",
+      "lastActiveAt": "2026-12-25T10:15:00+07:00",
+      "password": "Student@123"
+    },
+    {
+      "id": 10,
+      "name": "ThS. Trần Hoài Nam",
+      "email": "nam@caselaw.edu.vn",
+      "role": "teacher",
+      "status": "active",
+      "code": "GV002",
+      "className": "Bộ môn Luật",
+      "phone": "028 7300 5679",
+      "bio": "Giảng viên cộng tác, phụ trách phần trắc nghiệm và bài tập tình huống.",
+      "joinedAt": "2026-09-01T08:00:00+07:00",
+      "lastActiveAt": "2026-12-24T15:30:00+07:00",
+      "password": "Teacher@123"
+    },
+    {
+      "id": 11,
+      "name": "Đặng Minh Quân",
+      "email": "quan@caselaw.edu.vn",
+      "role": "student",
+      "status": "locked",
+      "code": "2551271240",
+      "className": "67ANM1",
+      "phone": "0912 345 685",
+      "bio": "Tài khoản tạm khóa để xác minh thông tin đăng ký.",
+      "joinedAt": "2026-09-05T08:30:00+07:00",
+      "lastActiveAt": "2026-11-28T14:10:00+07:00",
+      "password": "Student@123"
+    },
+    {
+      "id": 12,
+      "name": "Nguyễn Thảo Vy",
+      "email": "vy@caselaw.edu.vn",
+      "role": "student",
+      "status": "pending",
+      "code": "2551271251",
+      "className": "67ANM1",
+      "phone": "0912 345 686",
+      "bio": "Tài khoản mới đăng ký, đang chờ quản trị viên duyệt.",
+      "joinedAt": "2026-12-26T07:40:00+07:00",
+      "lastActiveAt": "2026-12-26T07:40:00+07:00",
+      "password": "Student@123"
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "code": "LAW101",
+      "name": "Pháp luật đại cương",
+      "classCode": "CSE122-67ANM01",
+      "term": "Học kỳ 1 · 2026–2027",
+      "credits": 2,
+      "teacherId": 2,
+      "description": "Học phần nền tảng trang bị cho sinh viên những khái niệm cơ bản về nhà nước, pháp luật, hệ thống ngành luật, quan hệ pháp luật và kỹ năng vận dụng pháp luật vào tình huống thực tế.",
+      "status": "active",
+      "createdAt": "2026-08-25T08:00:00+07:00"
+    }
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "courseId": 1,
+      "order": 1,
+      "title": "Những vấn đề chung về pháp luật",
+      "status": "published",
+      "duration": 2,
+      "summary": "Bản chất, đặc trưng, chức năng của pháp luật; nguồn pháp luật, quy phạm pháp luật và quan hệ pháp luật.",
+      "objectives": [
+        "Trình bày được bản chất và các thuộc tính của pháp luật.",
+        "Phân biệt được quy phạm pháp luật với các loại quy tắc xã hội khác.",
+        "Xác định được cấu trúc của quan hệ pháp luật."
+      ],
+      "keyPoints": [
+        "Pháp luật mang tính giai cấp và tính xã hội.",
+        "Quy phạm pháp luật có cấu trúc: giả định – quy định – chế tài.",
+        "Quan hệ pháp luật gồm chủ thể, khách thể và nội dung."
+      ],
+      "content": "Pháp luật là hệ thống các quy tắc xử sự chung do nhà nước ban hành hoặc thừa nhận và bảo đảm thực hiện, nhằm điều chỉnh các quan hệ xã hội theo những định hướng nhất định.\n\nTrong hệ thống pháp luật Việt Nam, Hiến pháp giữ vị trí cao nhất. Các văn bản quy phạm pháp luật khác phải phù hợp với Hiến pháp và không trái với văn bản cấp trên.\n\nQuy phạm pháp luật thường được cấu thành bởi ba bộ phận: giả định (hoàn cảnh, điều kiện), quy định (quy tắc xử sự) và chế tài (hậu quả pháp lý bất lợi nếu không thực hiện). Trong thực tế, một điều luật có thể không trình bày đầy đủ cả ba bộ phận mà dẫn chiếu đến điều luật khác.\n\nQuan hệ pháp luật là quan hệ xã hội được các quy phạm pháp luật điều chỉnh, trong đó các bên có quyền và nghĩa vụ pháp lý được nhà nước bảo đảm thực hiện.",
+      "ruleIds": [],
+      "updatedAt": "2026-12-10T09:00:00+07:00"
+    },
+    {
+      "id": 2,
+      "courseId": 1,
+      "order": 2,
+      "title": "Giao dịch dân sự và hợp đồng",
+      "status": "published",
+      "duration": 3,
+      "summary": "Điều kiện có hiệu lực của giao dịch dân sự, các trường hợp vô hiệu, hình thức giao dịch và hậu quả pháp lý.",
+      "objectives": [
+        "Phân tích được bốn nhóm điều kiện có hiệu lực của giao dịch dân sự.",
+        "Nhận diện được các trường hợp giao dịch vô hiệu và hậu quả pháp lý.",
+        "Vận dụng Điều 117, 122–131 BLDS 2015 vào tình huống cụ thể."
+      ],
+      "keyPoints": [
+        "Năng lực chủ thể, tự nguyện, nội dung hợp pháp và hình thức.",
+        "Giao dịch vô hiệu không làm phát sinh quyền, nghĩa vụ kể từ thời điểm xác lập.",
+        "Người bị lừa dối phải yêu cầu Tòa án tuyên bố vô hiệu trong thời hiệu."
+      ],
+      "content": "Giao dịch dân sự là hợp đồng hoặc hành vi pháp lý đơn phương làm phát sinh, thay đổi hoặc chấm dứt quyền, nghĩa vụ dân sự. Điều 117 BLDS 2015 quy định giao dịch có hiệu lực khi chủ thể có năng lực phù hợp, hoàn toàn tự nguyện, mục đích và nội dung không vi phạm điều cấm của luật, không trái đạo đức xã hội; hình thức là điều kiện có hiệu lực khi luật có quy định.\n\nGiao dịch không tuân thủ điều kiện có hiệu lực có thể bị vô hiệu. Cần phân biệt vô hiệu do vi phạm điều cấm, trái đạo đức xã hội; do bị lừa dối, đe dọa; do chủ thể chưa có năng lực hành vi phù hợp; do không tuân thủ quy định về hình thức.\n\nKhi giao dịch vô hiệu, các bên khôi phục tình trạng ban đầu, hoàn trả cho nhau những gì đã nhận. Bên có lỗi gây thiệt hại phải bồi thường theo Điều 131 BLDS 2015.",
+      "ruleIds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        23
+      ],
+      "updatedAt": "2026-12-12T09:00:00+07:00"
+    },
+    {
+      "id": 3,
+      "courseId": 1,
+      "order": 3,
+      "title": "Nghĩa vụ và trách nhiệm dân sự",
+      "status": "published",
+      "duration": 2,
+      "summary": "Khái niệm nghĩa vụ dân sự; trách nhiệm do vi phạm nghĩa vụ, chậm thực hiện nghĩa vụ trả tiền và bồi thường thiệt hại.",
+      "objectives": [
+        "Xác định được hành vi vi phạm nghĩa vụ dân sự.",
+        "Phân tích được căn cứ miễn trách nhiệm do bất khả kháng.",
+        "Tính được khoản lãi chậm trả theo thỏa thuận và giới hạn pháp luật."
+      ],
+      "keyPoints": [
+        "Bất khả kháng phải khách quan, không lường trước, không thể khắc phục.",
+        "Chậm trả tiền phát sinh lãi trên số tiền chậm trả (Điều 357).",
+        "Bồi thường thiệt hại gồm tổn thất thực tế và lợi ích lẽ ra được hưởng."
+      ],
+      "content": "Nghĩa vụ dân sự là việc một hoặc nhiều chủ thể phải làm hoặc không được làm một công việc vì lợi ích của chủ thể khác. Khi bên có nghĩa vụ không thực hiện hoặc thực hiện không đúng nghĩa vụ, bên đó phải chịu trách nhiệm dân sự đối với bên có quyền, trừ trường hợp bất khả kháng hoặc hoàn toàn do lỗi của bên có quyền.\n\nBất khả kháng là sự kiện xảy ra một cách khách quan, không thể lường trước và không thể khắc phục được mặc dù đã áp dụng mọi biện pháp cần thiết và khả năng cho phép. Việc thiếu nguyên liệu do giá cả biến động thông thường không đáp ứng các tiêu chí này.\n\nKhi chậm thực hiện nghĩa vụ trả tiền, bên có nghĩa vụ phải trả lãi trên số tiền chậm trả tương ứng với thời gian chậm trả. Lãi suất theo thỏa thuận nhưng không vượt quá giới hạn pháp luật quy định.",
+      "ruleIds": [
+        8,
+        9,
+        10,
+        16,
+        20,
+        21
+      ],
+      "updatedAt": "2026-12-14T09:00:00+07:00"
+    },
+    {
+      "id": 4,
+      "courseId": 1,
+      "order": 4,
+      "title": "Chế tài trong hợp đồng",
+      "status": "published",
+      "duration": 3,
+      "summary": "Phạt vi phạm, bồi thường thiệt hại, hủy bỏ hợp đồng và đơn phương chấm dứt thực hiện hợp đồng.",
+      "objectives": [
+        "Phân biệt được phạt vi phạm và bồi thường thiệt hại.",
+        "Xác định được căn cứ hủy bỏ hợp đồng, đơn phương chấm dứt hợp đồng.",
+        "Vận dụng Luật Thương mại 2005 về mức phạt vi phạm tối đa."
+      ],
+      "keyPoints": [
+        "Phạt vi phạm phải có thỏa thuận trong hợp đồng.",
+        "Mức phạt trong hợp đồng thương mại không quá 8% giá trị phần nghĩa vụ bị vi phạm.",
+        "Hủy bỏ hợp đồng cần căn cứ tại Điều 423–426 BLDS 2015."
+      ],
+      "content": "Phạt vi phạm là sự thỏa thuận giữa các bên, theo đó bên vi phạm nghĩa vụ phải nộp một khoản tiền cho bên bị vi phạm. Bên bị vi phạm không phải chứng minh thiệt hại để yêu cầu phạt vi phạm, nhưng phải chứng minh có thỏa thuận phạt và có hành vi vi phạm.\n\nBồi thường thiệt hại bao gồm tổn thất thực tế và lợi ích mà bên có quyền lẽ ra được hưởng do hợp đồng mang lại. Trong hợp đồng thương mại, tổng mức phạt vi phạm không được vượt quá 8% giá trị phần nghĩa vụ hợp đồng bị vi phạm.\n\nHủy bỏ hợp đồng làm chấm dứt hợp đồng kể từ thời điểm giao kết và các bên phải hoàn trả cho nhau những gì đã nhận. Căn cứ hủy bỏ gồm vi phạm là điều kiện hủy bỏ đã thỏa thuận, vi phạm nghiêm trọng nghĩa vụ hoặc trường hợp luật định. Đơn phương chấm dứt hợp đồng làm chấm dứt hợp đồng kể từ thời điểm bên kia nhận được thông báo.\n\nCần xác định luật áp dụng trước khi kết hợp chế tài. Với hợp đồng dân sự thuộc khoản 3 Điều 418 BLDS 2015, nếu chỉ thỏa thuận phạt và không thỏa thuận áp dụng đồng thời thì chỉ phạt. Với hợp đồng thương mại, xem Điều 307 Luật Thương mại 2005 và kiểm tra chứng cứ về thiệt hại.",
+      "ruleIds": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        22,
+        24
+      ],
+      "updatedAt": "2026-12-16T09:00:00+07:00"
+    },
+    {
+      "id": 5,
+      "courseId": 1,
+      "order": 5,
+      "title": "Hệ thống ngành luật Việt Nam",
+      "status": "published",
+      "duration": 2,
+      "summary": "Phân biệt Luật công – Luật tư; các ngành luật chủ yếu trong hệ thống pháp luật Việt Nam.",
+      "objectives": [
+        "Phân biệt được Luật công và Luật tư.",
+        "Kể tên và mô tả được các ngành luật cơ bản.",
+        "Xác định được ngành luật điều chỉnh một quan hệ xã hội cụ thể."
+      ],
+      "keyPoints": [
+        "Luật công điều chỉnh quan hệ có sự tham gia của nhà nước với tư cách chủ thể công quyền.",
+        "Luật tư điều chỉnh quan hệ giữa các chủ thể bình đẳng, tự thỏa thuận.",
+        "Một quan hệ có thể chịu sự điều chỉnh của nhiều ngành luật."
+      ],
+      "content": "Hệ thống pháp luật là tổng thể các quy phạm pháp luật có mối liên hệ nội tại, được phân thành các ngành luật, chế định pháp luật dựa trên đối tượng và phương pháp điều chỉnh.\n\nCăn cứ vào phương pháp điều chỉnh và quan hệ giữa các chủ thể, hệ thống pháp luật thường được khái quát thành Luật công và Luật tư. Luật công điều chỉnh quan hệ giữa nhà nước với công dân, tổ chức hoặc giữa các cơ quan nhà nước, mang tính quyền uy – phục tùng. Luật tư điều chỉnh quan hệ giữa các chủ thể bình đẳng về địa vị pháp lý, dựa trên nguyên tắc tự do thỏa thuận.\n\nCác ngành luật tiêu biểu của Luật công gồm Luật Hiến pháp, Luật Hành chính, Luật Hình sự, Luật Tố tụng, Luật Tài chính. Nhóm Luật tư gồm Luật Dân sự, Luật Thương mại, Luật Lao động, Luật Hôn nhân và Gia đình.",
+      "ruleIds": [],
+      "updatedAt": "2026-12-08T09:00:00+07:00"
+    },
+    {
+      "id": 6,
+      "courseId": 1,
+      "order": 6,
+      "title": "Kỹ năng phân tích tình huống pháp lý",
+      "status": "published",
+      "duration": 2,
+      "summary": "Quy trình IRAC: xác định vấn đề, điều luật áp dụng, lập luận và kết luận trong một tình huống hợp đồng.",
+      "objectives": [
+        "Áp dụng được mô hình IRAC để phân tích tình huống.",
+        "Xác định đúng điều khoản hợp đồng và điều luật liên quan.",
+        "Trình bày kết luận có căn cứ, phân biệt rõ sự kiện và nhận định pháp lý."
+      ],
+      "keyPoints": [
+        "Issue – Rule – Application – Conclusion.",
+        "Mỗi kết luận phải gắn với sự kiện và căn cứ pháp lý cụ thể.",
+        "Cần xem xét cả căn cứ miễn trách nhiệm và chế tài."
+      ],
+      "content": "Phân tích tình huống pháp lý không chỉ là kể lại sự việc mà là quá trình nối kết sự kiện với quy phạm pháp luật để rút ra kết luận có căn cứ. Mô hình IRAC gồm bốn bước: xác định vấn đề pháp lý (Issue), tìm quy phạm điều chỉnh (Rule), áp dụng quy phạm vào sự kiện (Application) và kết luận (Conclusion).\n\nVới tình huống hợp đồng, cần xác định thứ tự: hợp đồng có hiệu lực không; bên nào có nghĩa vụ gì; bên nào đã vi phạm; có căn cứ miễn trách nhiệm không; chế tài pháp lý nào được áp dụng. Mỗi nhận định cần dẫn chiếu điều khoản hợp đồng và điều luật tương ứng.\n\nKhi trình bày, nên tách rõ sự kiện (hợp đồng giao trễ 12 ngày) khỏi đánh giá pháp lý (vi phạm nghĩa vụ giao đúng hạn) và kết luận (bên bán chịu phạt vi phạm và bồi thường thiệt hại).",
+      "ruleIds": [],
+      "updatedAt": "2026-12-18T09:00:00+07:00"
+    },
+    {
+      "id": 7,
+      "courseId": 1,
+      "order": 7,
+      "title": "Hợp đồng lao động và trách nhiệm kỷ luật",
+      "status": "draft",
+      "duration": 2,
+      "summary": "Nội dung đang biên soạn: giao kết hợp đồng lao động, kỷ luật lao động và trách nhiệm vật chất.",
+      "objectives": [
+        "Nhận diện loại hợp đồng lao động.",
+        "Nắm nguyên tắc xử lý kỷ luật lao động."
+      ],
+      "keyPoints": [
+        "Hợp đồng lao động phải giao kết bằng văn bản, trừ công việc thời vụ dưới 01 tháng.",
+        "Xử lý kỷ luật phải đúng trình tự, thời hiệu."
+      ],
+      "content": "Nội dung chương đang được giảng viên biên soạn và sẽ được phát hành sau khi rà soát. Chương này giới thiệu các vấn đề cơ bản về giao kết, thực hiện hợp đồng lao động và xử lý kỷ luật lao động theo Bộ luật Lao động 2019.",
+      "ruleIds": [],
+      "updatedAt": "2026-12-22T09:00:00+07:00"
+    }
+  ],
+  "lawBranches": [
+    {
+      "id": "root",
+      "name": "Hệ thống pháp luật Việt Nam",
+      "shortName": "Hệ thống PLVN",
+      "kind": "root",
+      "parentId": null,
+      "description": "Tổng thể các quy phạm pháp luật có mối liên hệ nội tại, được phân thành Luật công và Luật tư cùng các ngành luật cụ thể.",
+      "sources": "Hiến pháp 2013 và hệ thống văn bản quy phạm pháp luật Việt Nam",
+      "examples": "Hiến pháp, Bộ luật Dân sự, Bộ luật Hình sự, Luật Thương mại...",
+      "status": "active",
+      "order": 0
+    },
+    {
+      "id": "luat-cong",
+      "name": "Luật công",
+      "shortName": "Luật công",
+      "kind": "group",
+      "parentId": "root",
+      "description": "Nhóm ngành luật điều chỉnh quan hệ xã hội phát sinh trong hoạt động tổ chức, quản lý nhà nước, giữa nhà nước với công dân, tổ chức. Đặc trưng bởi phương pháp quyền uy – phục tùng.",
+      "sources": "Hiến pháp 2013; các luật về tổ chức bộ máy nhà nước; luật hình sự, hành chính, tài chính...",
+      "examples": "Quan hệ giữa cơ quan nhà nước và công dân; xử phạt vi phạm hành chính; truy cứu trách nhiệm hình sự.",
+      "status": "active",
+      "order": 1
+    },
+    {
+      "id": "luat-tu",
+      "name": "Luật tư",
+      "shortName": "Luật tư",
+      "kind": "group",
+      "parentId": "root",
+      "description": "Nhóm ngành luật điều chỉnh quan hệ giữa các chủ thể bình đẳng về địa vị pháp lý, phát sinh trong giao lưu dân sự, kinh doanh, lao động, hôn nhân gia đình. Đề cao tự do thỏa thuận và tự chịu trách nhiệm.",
+      "sources": "Bộ luật Dân sự 2015; Luật Thương mại 2005; Bộ luật Lao động 2019; Luật Hôn nhân và Gia đình 2014...",
+      "examples": "Giao kết hợp đồng mua bán; ly hôn; tranh chấp lao động; bồi thường thiệt hại ngoài hợp đồng.",
+      "status": "active",
+      "order": 2
+    },
+    {
+      "id": "luat-hien-phap",
+      "name": "Luật Hiến pháp",
+      "shortName": "Hiến pháp",
+      "kind": "branch",
+      "parentId": "luat-cong",
+      "description": "Ngành luật chủ đạo điều chỉnh những vấn đề cơ bản nhất của quốc gia: chế độ chính trị, kinh tế, văn hóa; quyền con người, quyền công dân; tổ chức bộ máy nhà nước.",
+      "sources": "Hiến pháp 2013 và các luật về tổ chức chính quyền địa phương, Quốc hội, Chính phủ...",
+      "examples": "Quyền tự do ngôn luận; quy trình bầu cử Quốc hội; phân chia thẩm quyền giữa các cơ quan nhà nước.",
+      "status": "active",
+      "order": 3
+    },
+    {
+      "id": "luat-hanh-chinh",
+      "name": "Luật Hành chính",
+      "shortName": "Hành chính",
+      "kind": "branch",
+      "parentId": "luat-cong",
+      "description": "Ngành luật điều chỉnh quan hệ quản lý nhà nước trên các lĩnh vực hành chính – chính trị, kinh tế, văn hóa – xã hội; quy định thẩm quyền, trình tự thủ tục hành chính và xử lý vi phạm hành chính.",
+      "sources": "Luật Xử lý vi phạm hành chính 2012; Luật Cán bộ, công chức 2008; các nghị định về thủ tục hành chính.",
+      "examples": "Cấp giấy phép xây dựng; xử phạt vi phạm giao thông; khiếu nại quyết định hành chính.",
+      "status": "active",
+      "order": 4
+    },
+    {
+      "id": "luat-hinh-su",
+      "name": "Luật Hình sự",
+      "shortName": "Hình sự",
+      "kind": "branch",
+      "parentId": "luat-cong",
+      "description": "Ngành luật quy định những hành vi nguy hiểm cho xã hội bị coi là tội phạm, hình phạt và các biện pháp cưỡng chế hình sự khác đối với người phạm tội.",
+      "sources": "Bộ luật Hình sự 2015 (sửa đổi, bổ sung 2017).",
+      "examples": "Tội trộm cắp tài sản; tội lừa đảo chiếm đoạt tài sản; các hình phạt cảnh cáo, phạt tiền, tù có thời hạn.",
+      "status": "active",
+      "order": 5
+    },
+    {
+      "id": "luat-to-tung",
+      "name": "Luật Tố tụng",
+      "shortName": "Tố tụng",
+      "kind": "branch",
+      "parentId": "luat-cong",
+      "description": "Ngành luật quy định trình tự, thủ tục giải quyết vụ án, vụ việc và thi hành án; bảo đảm quyền, nghĩa vụ của các chủ thể tham gia tố tụng.",
+      "sources": "Bộ luật Tố tụng dân sự 2015; Bộ luật Tố tụng hình sự 2015; Luật Tố tụng hành chính 2015.",
+      "examples": "Khởi kiện vụ án dân sự; thời hạn chuẩn bị xét xử; thủ tục phúc thẩm, giám đốc thẩm.",
+      "status": "active",
+      "order": 6
+    },
+    {
+      "id": "luat-tai-chinh",
+      "name": "Luật Tài chính",
+      "shortName": "Tài chính",
+      "kind": "branch",
+      "parentId": "luat-cong",
+      "description": "Ngành luật điều chỉnh quan hệ tài chính – tiền tệ phát sinh trong quá trình nhà nước huy động, phân phối và sử dụng nguồn lực tài chính; quản lý ngân sách, thuế, tín dụng nhà nước.",
+      "sources": "Luật Ngân sách nhà nước 2015; Luật Quản lý thuế 2019; các luật thuế.",
+      "examples": "Lập dự toán ngân sách; nghĩa vụ kê khai, nộp thuế; thanh tra tài chính.",
+      "status": "active",
+      "order": 7
+    },
+    {
+      "id": "luat-dan-su",
+      "name": "Luật Dân sự",
+      "shortName": "Dân sự",
+      "kind": "branch",
+      "parentId": "luat-tu",
+      "description": "Ngành luật điều chỉnh các quan hệ tài sản và nhân thân giữa các chủ thể bình đẳng, tự nguyện, thiện chí; là nền tảng cho giao dịch dân sự, hợp đồng, nghĩa vụ và bồi thường thiệt hại.",
+      "sources": "Bộ luật Dân sự 2015; Luật Hôn nhân và Gia đình 2014; Luật Sở hữu trí tuệ...",
+      "examples": "Giao kết hợp đồng mua bán; xác lập quyền sở hữu; bồi thường thiệt hại do vi phạm nghĩa vụ.",
+      "status": "active",
+      "order": 8
+    },
+    {
+      "id": "luat-thuong-mai",
+      "name": "Luật Thương mại",
+      "shortName": "Thương mại",
+      "kind": "branch",
+      "parentId": "luat-tu",
+      "description": "Ngành luật điều chỉnh hoạt động thương mại giữa các thương nhân và các chủ thể có liên quan; gồm mua bán hàng hóa, cung ứng dịch vụ, xúc tiến thương mại và giải quyết tranh chấp.",
+      "sources": "Luật Thương mại 2005; Luật Doanh nghiệp 2020; các văn bản về thương mại điện tử.",
+      "examples": "Hợp đồng mua bán hàng hóa giữa hai công ty; phạt vi phạm hợp đồng thương mại; thương lượng, hòa giải, trọng tài.",
+      "status": "active",
+      "order": 9
+    },
+    {
+      "id": "luat-lao-dong",
+      "name": "Luật Lao động",
+      "shortName": "Lao động",
+      "kind": "branch",
+      "parentId": "luat-tu",
+      "description": "Ngành luật điều chỉnh quan hệ lao động giữa người lao động và người sử dụng lao động, quan hệ liên quan trực tiếp như việc làm, tiền lương, bảo hiểm xã hội.",
+      "sources": "Bộ luật Lao động 2019; Luật Bảo hiểm xã hội 2014; các nghị định hướng dẫn.",
+      "examples": "Giao kết hợp đồng lao động; xử lý kỷ luật lao động; chấm dứt hợp đồng trái pháp luật.",
+      "status": "active",
+      "order": 10
+    },
+    {
+      "id": "luat-hon-nhan-gia-dinh",
+      "name": "Luật Hôn nhân và Gia đình",
+      "shortName": "Hôn nhân & GĐ",
+      "kind": "branch",
+      "parentId": "luat-tu",
+      "description": "Ngành luật điều chỉnh quan hệ hôn nhân, quan hệ giữa cha mẹ và con, giữa các thành viên gia đình, cấp dưỡng và các quan hệ khác liên quan đến gia đình.",
+      "sources": "Luật Hôn nhân và Gia đình 2014; các văn bản hướng dẫn về đăng ký kết hôn, nuôi con nuôi.",
+      "examples": "Kết hôn, ly hôn; chia tài sản chung; nghĩa vụ cấp dưỡng nuôi con sau ly hôn.",
+      "status": "active",
+      "order": 11
+    }
+  ],
+  "rules": [
+    {
+      "id": 1,
+      "article": "Điều 117",
+      "title": "Điều kiện có hiệu lực của giao dịch dân sự",
+      "branchId": "luat-dan-su",
+      "document": "Bộ luật Dân sự 2015",
+      "content": "Giao dịch dân sự có hiệu lực khi: (a) chủ thể có năng lực pháp luật dân sự, năng lực hành vi dân sự phù hợp; (b) chủ thể tham gia giao dịch hoàn toàn tự nguyện; (c) mục đích và nội dung không vi phạm điều cấm của luật, không trái đạo đức xã hội. Hình thức của giao dịch là điều kiện có hiệu lực trong trường hợp luật có quy định.",
+      "keywords": [
+        "giao dịch dân sự",
+        "hiệu lực",
+        "tự nguyện",
+        "năng lực"
+      ],
+      "status": "active",
+      "updatedAt": "2026-12-10T08:00:00+07:00"
+    },
+    {
+      "id": 2,
+      "article": "Điều 122",
+      "title": "Giao dịch dân sự vô hiệu",
+      "branchId": "luat-dan-su",
+      "document": "Bộ luật Dân sự 2015",
+      "content": "Giao dịch dân sự không tuân thủ quy định về điều kiện có hiệu lực tại Điều 117 thì vô hiệu, trừ trường hợp Bộ luật Dân sự hoặc luật khác có liên quan quy định khác.",
+      "keywords": [
+        "vô hiệu",
+        "giao dịch dân sự"
+      ],
+      "status": "active",
+      "updatedAt": "2026-12-10T08:05:00+07:00"
+    },
+    {
+      "id": 3,
+      "article": "Điều 123",
+      "title": "Giao dịch dân sự vô hiệu do vi phạm điều cấm, trái đạo đức xã hội",
+      "branchId": "luat-dan-su",
+      "document": "Bộ luật Dân sự 2015",
+      "content": "Giao dịch dân sự có mục đích, nội dung vi phạm điều cấm của luật hoặc trái đạo đức xã hội thì vô hiệu. Điều cấm của luật là những quy định của luật không cho phép chủ thể thực hiện những hành vi nhất định.",
+      "keywords": [
+        "điều cấm",
+        "đạo đức xã hội",
+        "vô hiệu"
+      ],
+      "status": "active",
+      "updatedAt": "2026-12-10T08:10:00+07:00"
+    },
+    {
+      "id": 4,
+      "article": "Điều 127",
+      "title": "Giao dịch dân sự vô hiệu do bị lừa dối, đe dọa, cưỡng ép",
+      "branchId": "luat-dan-su",
+      "document": "Bộ luật Dân sự 2015",
+      "content": "Bên bị lừa dối, đe dọa hoặc cưỡng ép có quyền yêu cầu Tòa án tuyên bố giao dịch vô hiệu. Lừa dối là hành vi cố ý của một bên hoặc người thứ ba khiến bên kia hiểu sai về chủ thể, tính chất của đối tượng hoặc nội dung giao dịch nên đã xác lập giao dịch đó.",
+      "keywords": [
+        "lừa dối",
+        "đe dọa",
+        "vô hiệu theo yêu cầu"
+      ],
+      "status": "active",
+      "updatedAt": "2026-12-10T08:15:00+07:00"
+    },
+    {
+      "id": 5,
+      "article": "Điều 125",
+      "title": "Giao dịch dân sự vô hiệu do người chưa thành niên, mất năng lực hành vi dân sự xác lập",
+      "branchId": "luat-dan-su",
+      "document": "Bộ luật Dân sự 2015",
+      "content": "Nếu luật yêu cầu người đại diện xác lập hoặc đồng ý mà người được đại diện tự giao dịch, người đại diện có thể yêu cầu Tòa án tuyên vô hiệu. Cần kiểm tra chủ thể và các ngoại lệ tại khoản 2, như giao dịch chỉ làm phát sinh quyền hoặc miễn trừ nghĩa vụ cho người được đại diện.",
+      "keywords": [
+        "người chưa thành niên",
+        "năng lực hành vi",
+        "người đại diện"
+      ],
+      "status": "active",
+      "updatedAt": "2026-12-11T08:00:00+07:00"
+    },
+    {
+      "id": 6,
+      "article": "Điều 129",
+      "title": "Giao dịch dân sự vô hiệu do không tuân thủ quy định về hình thức",
+      "branchId": "luat-dan-su",
+      "document": "Bộ luật Dân sự 2015",
+      "content": "Khi hình thức là điều kiện có hiệu lực, giao dịch vi phạm hình thức có thể được Tòa án công nhận theo yêu cầu của một bên hoặc các bên nếu đã thực hiện ít nhất hai phần ba nghĩa vụ và thuộc một trong hai trường hợp: văn bản không đúng quy định của luật; hoặc đã lập văn bản nhưng thiếu công chứng, chứng thực bắt buộc.",
+      "keywords": [
+        "hình thức",
+        "công chứng",
+        "hai phần ba nghĩa vụ"
+      ],
+      "status": "active",
+      "updatedAt": "2026-12-11T08:10:00+07:00"
+    },
+    {
+      "id": 7,
+      "article": "Điều 131",
+      "title": "Hậu quả pháp lý của giao dịch dân sự vô hiệu",
+      "branchId": "luat-dan-su",
+      "document": "Bộ luật Dân sự 2015",
+      "content": "Giao dịch dân sự vô hiệu không làm phát sinh, thay đổi, chấm dứt quyền, nghĩa vụ dân sự của các bên kể từ thời điểm giao dịch được xác lập. Khi giao dịch dân sự vô hiệu, các bên khôi phục tình trạng ban đầu, hoàn trả cho nhau những gì đã nhận; bên có lỗi gây thiệt hại phải bồi thường.",
+      "keywords": [
+        "hậu quả pháp lý",
+        "hoàn trả",
+        "bồi thường",
+        "vô hiệu"
+      ],
+      "status": "active",
+      "updatedAt": "2026-12-11T08:20:00+07:00"
+    },
+    {
+      "id": 8,
+      "article": "Điều 351",
+      "title": "Trách nhiệm do vi phạm nghĩa vụ",
+      "branchId": "luat-dan-su",
+      "document": "Bộ luật Dân sự 2015",
+      "content": "Bên vi phạm nghĩa vụ phải chịu trách nhiệm dân sự. Nếu không thể thực hiện do bất khả kháng thì được miễn trách nhiệm, trừ khi có thỏa thuận khác hoặc pháp luật quy định khác. Bên có nghĩa vụ cũng được miễn nếu chứng minh việc không thực hiện được hoàn toàn do lỗi của bên có quyền.",
+      "keywords": [
+        "vi phạm nghĩa vụ",
+        "bất khả kháng",
+        "miễn trách nhiệm"
+      ],
+      "status": "active",
+      "updatedAt": "2026-12-12T08:00:00+07:00"
+    },
+    {
+      "id": 9,
+      "article": "Điều 357",
+      "title": "Trách nhiệm do chậm thực hiện nghĩa vụ trả tiền",
+      "branchId": "luat-dan-su",
+      "document": "Bộ luật Dân sự 2015",
+      "content": "Trường hợp bên có nghĩa vụ chậm trả tiền thì bên đó phải trả lãi đối với số tiền chậm trả tương ứng với thời gian chậm trả. Lãi suất phát sinh do chậm trả tiền được xác định theo thỏa thuận của các bên nhưng không được vượt quá mức lãi suất quy định tại khoản 1 Điều 468; nếu không có thỏa thuận thì thực hiện theo khoản 2 Điều 468.",
+      "keywords": [
+        "chậm thanh toán",
+        "lãi chậm trả",
+        "Điều 468"
+      ],
+      "status": "active",
+      "updatedAt": "2026-12-12T08:10:00+07:00"
+    },
+    {
+      "id": 10,
+      "article": "Điều 360",
+      "title": "Trách nhiệm bồi thường thiệt hại do vi phạm nghĩa vụ",
+      "branchId": "luat-dan-su",
+      "document": "Bộ luật Dân sự 2015",
+      "content": "Khi vi phạm nghĩa vụ gây thiệt hại, bên có nghĩa vụ phải bồi thường toàn bộ thiệt hại, trừ khi có thỏa thuận khác hoặc luật quy định khác.",
+      "keywords": [
+        "bồi thường thiệt hại",
+        "vi phạm nghĩa vụ"
+      ],
+      "status": "active",
+      "updatedAt": "2026-12-12T08:20:00+07:00"
+    },
+    {
+      "id": 11,
+      "article": "Điều 418",
+      "title": "Thỏa thuận phạt vi phạm",
+      "branchId": "luat-dan-su",
+      "document": "Bộ luật Dân sự 2015",
+      "content": "Phạt vi phạm là sự thỏa thuận giữa các bên trong hợp đồng, theo đó bên vi phạm nghĩa vụ phải nộp một khoản tiền cho bên bị vi phạm. Mức phạt do các bên thỏa thuận, trừ trường hợp luật liên quan có quy định khác. Các bên có thể thỏa thuận bên vi phạm chỉ chịu phạt vi phạm hoặc vừa chịu phạt vi phạm vừa bồi thường thiệt hại; nếu chỉ thỏa thuận phạt vi phạm mà không thỏa thuận về bồi thường thiệt hại thì bên vi phạm chỉ phải chịu phạt vi phạm.",
+      "keywords": [
+        "phạt vi phạm",
+        "thỏa thuận",
+        "bồi thường"
+      ],
+      "status": "active",
+      "updatedAt": "2026-12-13T08:00:00+07:00"
+    },
+    {
+      "id": 12,
+      "article": "Điều 419",
+      "title": "Thiệt hại được bồi thường do vi phạm hợp đồng",
+      "branchId": "luat-dan-su",
+      "document": "Bộ luật Dân sự 2015",
+      "content": "Người có quyền có thể yêu cầu bồi thường thiệt hại cho lợi ích mà lẽ ra mình sẽ được hưởng do hợp đồng mang lại. Người có quyền còn có thể yêu cầu người có nghĩa vụ chi trả chi phí phát sinh do không hoàn thành nghĩa vụ hợp đồng mà không trùng lặp với mức bồi thường thiệt hại cho lợi ích mà hợp đồng mang lại.",
+      "keywords": [
+        "thiệt hại",
+        "lợi ích được hưởng",
+        "chi phí phát sinh"
+      ],
+      "status": "active",
+      "updatedAt": "2026-12-13T08:10:00+07:00"
+    },
+    {
+      "id": 13,
+      "article": "Điều 423",
+      "title": "Hủy bỏ hợp đồng",
+      "branchId": "luat-dan-su",
+      "document": "Bộ luật Dân sự 2015",
+      "content": "Một bên có quyền hủy bỏ hợp đồng khi bên kia vi phạm hợp đồng là điều kiện hủy bỏ đã thỏa thuận, vi phạm nghiêm trọng nghĩa vụ hợp đồng hoặc trường hợp khác do luật quy định. Vi phạm nghiêm trọng là việc không thực hiện đúng nghĩa vụ đến mức làm cho bên kia không đạt được mục đích của việc giao kết hợp đồng. Bên hủy bỏ phải thông báo ngay cho bên kia; nếu không thông báo mà gây thiệt hại thì phải bồi thường.",
+      "keywords": [
+        "hủy bỏ hợp đồng",
+        "vi phạm nghiêm trọng",
+        "thông báo"
+      ],
+      "status": "active",
+      "updatedAt": "2026-12-13T08:20:00+07:00"
+    },
+    {
+      "id": 14,
+      "article": "Điều 425",
+      "title": "Hủy bỏ hợp đồng do không có khả năng thực hiện",
+      "branchId": "luat-dan-su",
+      "document": "Bộ luật Dân sự 2015",
+      "content": "Trường hợp bên có nghĩa vụ không thể thực hiện được một phần hoặc toàn bộ nghĩa vụ của mình làm cho mục đích của bên có quyền không thể đạt được thì bên có quyền có thể hủy bỏ hợp đồng và yêu cầu bồi thường thiệt hại.",
+      "keywords": [
+        "không có khả năng thực hiện",
+        "hủy bỏ hợp đồng"
+      ],
+      "status": "active",
+      "updatedAt": "2026-12-13T08:30:00+07:00"
+    },
+    {
+      "id": 15,
+      "article": "Điều 428",
+      "title": "Đơn phương chấm dứt thực hiện hợp đồng",
+      "branchId": "luat-dan-su",
+      "document": "Bộ luật Dân sự 2015",
+      "content": "Mỗi bên có quyền đơn phương chấm dứt thực hiện hợp đồng khi bên kia vi phạm nghiêm trọng nghĩa vụ hợp đồng hoặc khi có thỏa thuận về việc một bên được đơn phương chấm dứt hoặc luật có quy định. Bên đơn phương chấm dứt phải thông báo ngay cho bên kia.",
+      "keywords": [
+        "đơn phương chấm dứt",
+        "vi phạm nghiêm trọng"
+      ],
+      "status": "active",
+      "updatedAt": "2026-12-13T08:40:00+07:00"
+    },
+    {
+      "id": 16,
+      "article": "Điều 468",
+      "title": "Lãi suất",
+      "branchId": "luat-dan-su",
+      "document": "Bộ luật Dân sự 2015",
+      "content": "Lãi suất vay do các bên thỏa thuận, thông thường tối đa 20%/năm, trừ khi luật khác có quy định khác. Nếu có thỏa thuận trả lãi nhưng không xác định rõ lãi suất và có tranh chấp về lãi suất, áp dụng 50% mức trần tại thời điểm trả nợ.",
+      "keywords": [
+        "lãi suất",
+        "20%/năm",
+        "giới hạn lãi suất"
+      ],
+      "status": "active",
+      "updatedAt": "2026-12-14T08:00:00+07:00"
+    },
+    {
+      "id": 17,
+      "article": "Điều 300",
+      "title": "Phạt vi phạm",
+      "branchId": "luat-thuong-mai",
+      "document": "Luật Thương mại 2005",
+      "content": "Bên bị vi phạm hợp đồng có quyền yêu cầu bên vi phạm trả một khoản tiền phạt do vi phạm hợp đồng nếu trong hợp đồng có thỏa thuận, trừ trường hợp miễn trách nhiệm theo quy định của Luật Thương mại.",
+      "keywords": [
+        "phạt vi phạm",
+        "thương mại",
+        "thỏa thuận"
+      ],
+      "status": "active",
+      "updatedAt": "2026-12-14T08:10:00+07:00"
+    },
+    {
+      "id": 18,
+      "article": "Điều 301",
+      "title": "Mức phạt vi phạm",
+      "branchId": "luat-thuong-mai",
+      "document": "Luật Thương mại 2005",
+      "content": "Mức phạt hoặc tổng mức phạt do các bên thỏa thuận không quá 8% giá trị phần nghĩa vụ hợp đồng bị vi phạm, trừ trường hợp tại Điều 266 Luật Thương mại.",
+      "keywords": [
+        "mức phạt",
+        "8%",
+        "thương mại"
+      ],
+      "status": "active",
+      "updatedAt": "2026-12-14T08:20:00+07:00"
+    },
+    {
+      "id": 19,
+      "article": "Điều 302",
+      "title": "Bồi thường thiệt hại",
+      "branchId": "luat-thuong-mai",
+      "document": "Luật Thương mại 2005",
+      "content": "Giá trị bồi thường bao gồm tổn thất thực tế, trực tiếp do vi phạm hợp đồng gây ra và khoản lợi trực tiếp mà bên bị vi phạm đáng lẽ được hưởng nếu không xảy ra vi phạm.",
+      "keywords": [
+        "bồi thường thiệt hại",
+        "thương mại",
+        "tổn thất thực tế"
+      ],
+      "status": "active",
+      "updatedAt": "2026-12-14T08:30:00+07:00"
+    },
+    {
+      "id": 20,
+      "article": "Khoản 1 Điều 156",
+      "title": "Dấu hiệu của sự kiện bất khả kháng",
+      "content": "Sự kiện phải xảy ra khách quan, không thể lường trước và không thể khắc phục dù đã áp dụng mọi biện pháp cần thiết trong khả năng cho phép. Cần tách việc nhận diện sự kiện khỏi việc xác định căn cứ miễn trách nhiệm.",
+      "keywords": [
+        "bất khả kháng",
+        "trở ngại khách quan"
+      ],
+      "document": "Bộ luật Dân sự 2015",
+      "branchId": "luat-dan-su",
+      "status": "active",
+      "updatedAt": "2026-12-26T09:00:00+07:00"
+    },
+    {
+      "id": 21,
+      "article": "Điều 306",
+      "title": "Quyền yêu cầu tiền lãi do chậm thanh toán",
+      "content": "Khi chậm thanh toán tiền hàng, thù lao dịch vụ hoặc chi phí hợp lý khác, bên bị vi phạm được yêu cầu lãi theo số tiền và thời gian chậm trả. Nếu không có thỏa thuận khác hoặc quy định khác, dùng lãi suất nợ quá hạn trung bình trên thị trường tại thời điểm thanh toán.",
+      "keywords": [
+        "tiền hàng",
+        "lãi chậm trả"
+      ],
+      "document": "Luật Thương mại 2005",
+      "branchId": "luat-thuong-mai",
+      "status": "active",
+      "updatedAt": "2026-12-26T09:00:00+07:00"
+    },
+    {
+      "id": 22,
+      "article": "Điều 307",
+      "title": "Quan hệ giữa phạt vi phạm và bồi thường thiệt hại",
+      "content": "Trong quan hệ thương mại, nếu có thỏa thuận phạt thì bên bị vi phạm có thể áp dụng cả phạt và bồi thường khi đủ điều kiện, trừ trường hợp Luật Thương mại quy định khác. Cần chứng minh thiệt hại và quan hệ nhân quả để yêu cầu bồi thường.",
+      "keywords": [
+        "phạt vi phạm",
+        "bồi thường"
+      ],
+      "document": "Luật Thương mại 2005",
+      "branchId": "luat-thuong-mai",
+      "status": "active",
+      "updatedAt": "2026-12-26T09:00:00+07:00"
+    },
+    {
+      "id": 23,
+      "article": "Điều 132",
+      "title": "Thời hiệu yêu cầu Tòa án tuyên bố giao dịch dân sự vô hiệu",
+      "content": "Với giao dịch do bị lừa dối, thời hiệu là 02 năm tính từ ngày bên bị lừa dối biết hoặc phải biết giao dịch được xác lập do bị lừa dối. Căn cứ khác có thể có mốc tính hoặc quy định thời hiệu khác.",
+      "keywords": [
+        "thời hiệu",
+        "lừa dối"
+      ],
+      "document": "Bộ luật Dân sự 2015",
+      "branchId": "luat-dan-su",
+      "status": "active",
+      "updatedAt": "2026-12-26T09:00:00+07:00"
+    },
+    {
+      "id": 24,
+      "article": "Điều 294",
+      "title": "Các trường hợp miễn trách nhiệm do vi phạm hợp đồng",
+      "content": "Bên vi phạm phải chứng minh căn cứ miễn trách nhiệm, chẳng hạn sự kiện bất khả kháng, trường hợp đã được thỏa thuận, lỗi hoàn toàn của bên kia hoặc quyết định của cơ quan có thẩm quyền đáp ứng điều kiện luật định.",
+      "keywords": [
+        "miễn trách nhiệm",
+        "bất khả kháng"
+      ],
+      "document": "Luật Thương mại 2005",
+      "branchId": "luat-thuong-mai",
+      "status": "active",
+      "updatedAt": "2026-12-26T09:00:00+07:00"
+    }
+  ],
+  "cases": [
+    {
+      "id": 1,
+      "title": "Giao hàng trễ làm mất cơ hội kinh doanh",
+      "type": "Hợp đồng thương mại",
+      "topicId": 4,
+      "branchId": "luat-thuong-mai",
+      "difficulty": "Trung bình",
+      "status": "published",
+      "contractTitle": "Hợp đồng mua bán 500 kg hạt điều loại A",
+      "parties": {
+        "partyA": "Công ty TNHH Minh Phát (Bên bán)",
+        "partyB": "Công ty CP An Lộc (Bên mua)"
+      },
+      "summary": "Bên bán giao hàng trễ 12 ngày so với thỏa thuận, không chứng minh được bất khả kháng. Hợp đồng có điều khoản phạt 5% và bồi thường thiệt hại, không loại trừ nhau.",
+      "scenario": "Ngày 01/8/2026, Công ty TNHH Minh Phát (Bên bán) ký hợp đồng bán cho Công ty CP An Lộc (Bên mua) 500 kg hạt điều loại A với giá 240.000.000 đồng. Hợp đồng quy định Bên bán giao hàng chậm nhất ngày 15/8/2026; Bên mua tạm ứng 30% trong 5 ngày kể từ ngày ký và thanh toán 70% còn lại trong 7 ngày sau khi nhận đủ hàng.\n\nBên mua đã tạm ứng đúng hạn. Do thiếu nguyên liệu vì giá hạt điều thô tăng mạnh, Bên bán chỉ giao hàng vào ngày 27/8/2026. Bên mua phải mua lô hàng thay thế với giá cao hơn 32.000.000 đồng và bị đối tác bán lẻ phạt 15.000.000 đồng vì giao hàng cho khách trễ. Bên bán cho rằng thiếu nguyên liệu là trở ngại khách quan nên không phải chịu trách nhiệm.\n\nHợp đồng có các điều khoản về thời hạn giao hàng, phạt vi phạm 5% giá trị phần nghĩa vụ bị vi phạm, bồi thường thiệt hại thực tế và bất khả kháng. Bên mua yêu cầu Bên bán trả khoản phạt và bồi thường toàn bộ thiệt hại đã chứng minh.",
+      "legalIssues": [
+        "Vi phạm nghĩa vụ giao hàng đúng hạn",
+        "Điều kiện miễn trách nhiệm do bất khả kháng",
+        "Áp dụng đồng thời phạt vi phạm và bồi thường thiệt hại"
+      ],
+      "clauses": [
+        {
+          "id": "cl-1-1",
+          "code": "Điều 1",
+          "title": "Đối tượng và thời hạn giao hàng",
+          "text": "Bên bán giao đủ 500 kg hạt điều loại A, đúng chất lượng, chậm nhất vào ngày 15/8/2026.",
+          "ruleId": 8,
+          "risk": "Cao",
+          "suggested": {
+            "violated": true,
+            "party": "partyA",
+            "explanation": "Bên bán giao ngày 27/8/2026, trễ 12 ngày so với hạn 15/8/2026. Đây là hành vi thực hiện không đúng thời hạn nghĩa vụ giao hàng.",
+            "liabilities": [
+              "Phạt vi phạm",
+              "Bồi thường thiệt hại"
+            ]
+          },
+          "liabilities": [
+            "Phạt vi phạm",
+            "Bồi thường thiệt hại"
+          ],
+          "extraRuleIds": []
+        },
+        {
+          "id": "cl-1-2",
+          "code": "Điều 2",
+          "title": "Tạm ứng và thanh toán",
+          "text": "Bên mua tạm ứng 30% giá trị hợp đồng trong 5 ngày kể từ ngày ký và thanh toán 70% còn lại trong 7 ngày sau khi nhận đủ hàng.",
+          "ruleId": 9,
+          "risk": "Thấp",
+          "suggested": {
+            "violated": false,
+            "party": "none",
+            "explanation": "Bên mua đã tạm ứng đúng hạn; nghĩa vụ thanh toán 70% chưa phát sinh vì Bên bán chưa giao đủ hàng.",
+            "liabilities": []
+          },
+          "liabilities": [],
+          "extraRuleIds": []
+        },
+        {
+          "id": "cl-1-3",
+          "code": "Điều 3",
+          "title": "Phạt vi phạm do giao trễ",
+          "text": "Nếu Bên bán giao hàng trễ hạn, Bên bán phải trả khoản phạt bằng 5% giá trị phần nghĩa vụ hợp đồng bị vi phạm. Khoản phạt này không loại trừ quyền yêu cầu bồi thường thiệt hại của Bên mua.",
+          "ruleId": 11,
+          "extraRuleIds": [
+            17,
+            18
+          ],
+          "risk": "Cao",
+          "suggested": {
+            "violated": true,
+            "party": "partyA",
+            "explanation": "Hợp đồng có thỏa thuận phạt 5% và không loại trừ bồi thường. Bên bán giao trễ nên phải chịu khoản phạt; trong hợp đồng thương mại mức phạt không quá 8% giá trị phần nghĩa vụ bị vi phạm.",
+            "liabilities": [
+              "Phạt vi phạm 5%"
+            ]
+          },
+          "liabilities": [
+            "Phạt vi phạm 5%"
+          ]
+        },
+        {
+          "id": "cl-1-4",
+          "code": "Điều 4",
+          "title": "Bồi thường thiệt hại thực tế",
+          "text": "Bên vi phạm phải bồi thường toàn bộ thiệt hại thực tế, hợp lý do vi phạm gây ra, gồm chênh lệch giá mua hàng thay thế và tiền phạt mà Bên mua phải chịu với đối tác, nếu Bên mua chứng minh được.",
+          "ruleId": 12,
+          "extraRuleIds": [
+            10,
+            19,
+            22
+          ],
+          "risk": "Cao",
+          "suggested": {
+            "violated": true,
+            "party": "partyA",
+            "explanation": "Bên bán phải bồi thường thiệt hại thực tế do giao trễ gây ra, gồm khoản chênh lệch giá mua hàng thay thế và tiền phạt đối tác mà Bên mua đã chứng minh.",
+            "liabilities": [
+              "Bồi thường thiệt hại"
+            ]
+          },
+          "liabilities": [
+            "Bồi thường thiệt hại"
+          ]
+        },
+        {
+          "id": "cl-1-5",
+          "code": "Điều 5",
+          "title": "Bất khả kháng",
+          "text": "Bên có nghĩa vụ được miễn trách nhiệm nếu không thực hiện đúng nghĩa vụ do sự kiện bất khả kháng và đã thông báo kịp thời cho bên kia.",
+          "ruleId": 8,
+          "risk": "Trung bình",
+          "suggested": {
+            "violated": false,
+            "party": "none",
+            "explanation": "Thiếu nguyên liệu do giá tăng không phải sự kiện khách quan không thể lường trước và không thể khắc phục. Bên bán không được miễn trách nhiệm theo khoản 2 Điều 351 BLDS 2015.",
+            "liabilities": []
+          },
+          "liabilities": [],
+          "extraRuleIds": [
+            20,
+            24
+          ]
+        }
+      ],
+      "sampleConclusion": "Hợp đồng có hiệu lực theo Điều 117 BLDS 2015. Bên bán vi phạm nghĩa vụ giao hàng đúng hạn tại Điều 1; việc thiếu nguyên liệu không phải bất khả kháng nên không được miễn trách nhiệm theo khoản 2 Điều 351 BLDS 2015. Bên bán phải chịu phạt vi phạm 5% giá trị phần nghĩa vụ bị vi phạm (Điều 3, Điều 418 BLDS 2015; Điều 300, 301 Luật Thương mại 2005) và bồi thường thiệt hại thực tế đã chứng minh (Điều 4, Điều 419 BLDS 2015; Điều 302 Luật Thương mại 2005). Khoản tiền phạt không thay thế nghĩa vụ bồi thường vì hợp đồng quy định rõ hai chế tài không loại trừ nhau.",
+      "createdAt": "2026-12-05T09:00:00+07:00",
+      "updatedAt": "2026-12-18T09:30:00+07:00",
+      "authorId": 2
+    },
+    {
+      "id": 2,
+      "title": "Mua xe máy bị lừa dối về chất lượng",
+      "type": "Hợp đồng dân sự",
+      "topicId": 2,
+      "branchId": "luat-dan-su",
+      "difficulty": "Cơ bản",
+      "status": "published",
+      "contractTitle": "Hợp đồng mua bán xe máy Honda SH 2022",
+      "parties": {
+        "partyA": "Chị Nguyễn Thu Hà (Bên bán)",
+        "partyB": "Anh Trần Văn Khoa (Bên mua)"
+      },
+      "summary": "Bên bán cam kết xe nguyên bản nhưng cố ý che giấu việc xe đã thay động cơ và tua đồng hồ. Bên mua yêu cầu tuyên bố giao dịch vô hiệu do bị lừa dối.",
+      "scenario": "Ngày 10/9/2026, anh Trần Văn Khoa mua chiếc xe máy Honda SH 2022 của chị Nguyễn Thu Hà với giá 85.000.000 đồng. Trong hợp đồng viết tay có chữ ký hai bên, chị Hà cam kết xe nguyên bản, chưa từng tai nạn, động cơ nguyên zin và đồng hồ km chính xác. Anh Khoa tin tưởng nên đã trả đủ tiền và nhận xe ngay trong ngày.\n\nMột tháng sau, khi mang xe đi bảo dưỡng, anh Khoa được kỹ thuật viên thông báo động cơ đã được thay, đồng hồ bị tua lại. Qua trao đổi với người quen, anh Khoa biết chị Hà đã biết rõ tình trạng xe trước khi bán nhưng vẫn cố tình cam kết sai sự thật. Chi phí sửa chữa để đưa xe về đúng tình trạng cam kết là 18.000.000 đồng.\n\nAnh Khoa đã yêu cầu Tòa án tuyên bố hợp đồng vô hiệu, buộc chị Hà nhận lại xe, hoàn trả 85.000.000 đồng và bồi thường thiệt hại. Yêu cầu được đưa ra trong thời hạn 02 năm kể từ ngày anh Khoa biết mình bị lừa dối.",
+      "legalIssues": [
+        "Giao dịch xác lập do bị lừa dối",
+        "Yêu cầu tuyên bố vô hiệu trong thời hiệu",
+        "Hậu quả pháp lý của giao dịch vô hiệu"
+      ],
+      "clauses": [
+        {
+          "id": "cl-2-1",
+          "code": "Điều 1",
+          "title": "Cam kết về tình trạng và chất lượng xe",
+          "text": "Bên bán cam kết xe nguyên bản, chưa từng tai nạn, động cơ nguyên zin, đồng hồ km chính xác và giấy tờ hợp lệ.",
+          "ruleId": 4,
+          "extraRuleIds": [
+            7,
+            23
+          ],
+          "risk": "Cao",
+          "suggested": {
+            "violated": true,
+            "party": "partyA",
+            "explanation": "Chị Hà biết xe đã thay động cơ, tua đồng hồ nhưng cố ý cam kết sai sự thật. Hành vi cố ý làm bên mua hiểu sai lệch về đối tượng giao dịch là lừa dối theo Điều 127 BLDS 2015.",
+            "liabilities": [
+              "Tuyên bố giao dịch vô hiệu",
+              "Bồi thường thiệt hại"
+            ]
+          },
+          "liabilities": [
+            "Tuyên bố giao dịch vô hiệu",
+            "Bồi thường thiệt hại"
+          ]
+        },
+        {
+          "id": "cl-2-2",
+          "code": "Điều 2",
+          "title": "Giá bán và thanh toán",
+          "text": "Giá bán là 85.000.000 đồng. Bên mua thanh toán một lần đầy đủ khi ký hợp đồng và nhận xe.",
+          "ruleId": 8,
+          "risk": "Thấp",
+          "suggested": {
+            "violated": false,
+            "party": "none",
+            "explanation": "Anh Khoa đã thanh toán đủ 85.000.000 đồng. Không có hành vi vi phạm nghĩa vụ thanh toán trong tình huống.",
+            "liabilities": []
+          },
+          "liabilities": [],
+          "extraRuleIds": []
+        },
+        {
+          "id": "cl-2-3",
+          "code": "Điều 3",
+          "title": "Chuyển giao xe và giấy tờ",
+          "text": "Bên bán giao xe cùng giấy đăng ký xe chính chủ cho Bên mua ngay trong ngày ký hợp đồng.",
+          "ruleId": 8,
+          "risk": "Thấp",
+          "suggested": {
+            "violated": false,
+            "party": "none",
+            "explanation": "Xe và giấy tờ đã được giao đúng thỏa thuận. Tranh chấp tập trung ở cam kết về chất lượng xe, không phải nghĩa vụ chuyển giao tài sản.",
+            "liabilities": []
+          },
+          "liabilities": [],
+          "extraRuleIds": []
+        },
+        {
+          "id": "cl-2-4",
+          "code": "Điều 4",
+          "title": "Hiệu lực và sửa đổi hợp đồng",
+          "text": "Hợp đồng có hiệu lực kể từ ngày ký. Mọi sửa đổi, bổ sung phải được lập thành văn bản và có chữ ký của cả hai bên.",
+          "ruleId": 2,
+          "extraRuleIds": [
+            1
+          ],
+          "risk": "Thấp",
+          "suggested": {
+            "violated": false,
+            "party": "none",
+            "explanation": "Hợp đồng được lập thành văn bản, có chữ ký hai bên. Việc giao dịch bị tuyên vô hiệu (nếu có) xuất phát từ lừa dối theo Điều 127, không phải do điều khoản hiệu lực bị vi phạm.",
+            "liabilities": []
+          },
+          "liabilities": []
+        }
+      ],
+      "sampleConclusion": "Giao dịch được xác lập do anh Khoa bị chị Hà lừa dối về tình trạng xe. Vì anh Khoa đã yêu cầu Tòa án tuyên bố vô hiệu trong thời hiệu, hợp đồng có thể bị tuyên vô hiệu theo Điều 127 BLDS 2015. Hậu quả theo Điều 131 BLDS 2015: anh Khoa hoàn trả xe, chị Hà hoàn trả 85.000.000 đồng; bên có lỗi gây thiệt hại (chị Hà) phải bồi thường các thiệt hại thực tế, hợp lý đã chứng minh.",
+      "createdAt": "2026-12-06T09:00:00+07:00",
+      "updatedAt": "2026-12-19T09:30:00+07:00",
+      "authorId": 2
+    },
+    {
+      "id": 3,
+      "title": "Chậm thanh toán tiền hàng và tranh chấp lãi suất",
+      "type": "Hợp đồng thương mại",
+      "topicId": 3,
+      "branchId": "luat-thuong-mai",
+      "difficulty": "Nâng cao",
+      "status": "published",
+      "contractTitle": "Hợp đồng mua bán 2 tấn cà phê nhân",
+      "parties": {
+        "partyA": "Công ty CP Đại Việt (Bên bán)",
+        "partyB": "Công ty TNHH Bình An (Bên mua)"
+      },
+      "summary": "Bên mua nhận đủ hàng nhưng chậm thanh toán 60 ngày. Hợp đồng có thỏa thuận lãi chậm trả 1,5%/tháng và phạt vi phạm 5% giá trị phần nghĩa vụ bị vi phạm.",
+      "scenario": "Công ty CP Đại Việt (Bên bán) và Công ty TNHH Bình An (Bên mua) ký hợp đồng mua bán 2 tấn cà phê nhân với giá 180.000.000 đồng. Hợp đồng quy định Bên bán giao hàng trong 7 ngày; Bên mua thanh toán đủ trong 15 ngày kể từ ngày nhận hàng. Điều 3 quy định: nếu chậm thanh toán, Bên mua chịu lãi 1,5%/tháng trên số tiền chậm trả kể từ ngày đến hạn. Điều 4 quy định Bên mua chịu phạt 5% giá trị phần nghĩa vụ hợp đồng bị vi phạm nếu chậm thanh toán.\n\nBên bán đã giao đủ hàng đúng chất lượng và đúng hạn. Tuy nhiên, sau 75 ngày kể từ ngày nhận hàng, Bên mua mới thanh toán toàn bộ tiền hàng, tức chậm 60 ngày so với thời hạn. Bên bán yêu cầu trả lãi chậm trả theo mức 1,5%/tháng và khoản phạt 5%. Bên mua cho rằng mức lãi 1,5%/tháng là quá cao và đề nghị chỉ trả lãi 10%/năm.",
+      "legalIssues": [
+        "Chậm thực hiện nghĩa vụ thanh toán",
+        "Giới hạn lãi suất thỏa thuận",
+        "Phạt vi phạm trong hợp đồng thương mại"
+      ],
+      "clauses": [
+        {
+          "id": "cl-3-1",
+          "code": "Điều 1",
+          "title": "Giao hàng và chất lượng",
+          "text": "Bên bán giao đủ 2 tấn cà phê nhân đạt tiêu chuẩn chất lượng đã thỏa thuận trong thời hạn 7 ngày kể từ ngày ký hợp đồng.",
+          "ruleId": 8,
+          "risk": "Thấp",
+          "suggested": {
+            "violated": false,
+            "party": "none",
+            "explanation": "Bên bán đã giao đủ hàng, đúng chất lượng và đúng thời hạn nên không vi phạm điều khoản này.",
+            "liabilities": []
+          },
+          "liabilities": [],
+          "extraRuleIds": []
+        },
+        {
+          "id": "cl-3-2",
+          "code": "Điều 2",
+          "title": "Thời hạn thanh toán",
+          "text": "Bên mua thanh toán đủ 180.000.000 đồng trong thời hạn 15 ngày kể từ ngày nhận hàng.",
+          "ruleId": 21,
+          "extraRuleIds": [
+            8,
+            9
+          ],
+          "risk": "Cao",
+          "suggested": {
+            "violated": true,
+            "party": "partyB",
+            "explanation": "Bên mua thanh toán sau 75 ngày, tức chậm 60 ngày so với thời hạn 15 ngày. Đây là hành vi chậm thực hiện nghĩa vụ trả tiền.",
+            "liabilities": [
+              "Lãi chậm trả"
+            ]
+          },
+          "liabilities": [
+            "Lãi chậm trả"
+          ]
+        },
+        {
+          "id": "cl-3-3",
+          "code": "Điều 3",
+          "title": "Lãi chậm trả",
+          "text": "Nếu chậm thanh toán, Bên mua phải trả lãi 1,5%/tháng trên số tiền chậm trả cho khoảng thời gian chậm trả, tính từ ngày đến hạn thanh toán.",
+          "ruleId": 21,
+          "extraRuleIds": [
+            9,
+            16
+          ],
+          "risk": "Trung bình",
+          "suggested": {
+            "violated": true,
+            "party": "partyB",
+            "explanation": "Hai công ty đã thỏa thuận mức 1,5%/tháng. Điều 306 Luật Thương mại 2005 cho phép thỏa thuận khác với lãi suất nợ quá hạn trung bình trên thị trường. Giả định mỗi tháng 30 ngày, lãi chậm trả là 180.000.000 × 1,5% × 2 = 5.400.000 đồng.",
+            "liabilities": [
+              "Lãi chậm trả 1,5%/tháng"
+            ]
+          },
+          "liabilities": [
+            "Lãi chậm trả 1,5%/tháng"
+          ]
+        },
+        {
+          "id": "cl-3-4",
+          "code": "Điều 4",
+          "title": "Phạt vi phạm nghĩa vụ thanh toán",
+          "text": "Bên mua chậm thanh toán phải chịu khoản phạt bằng 5% giá trị phần nghĩa vụ hợp đồng bị vi phạm.",
+          "ruleId": 11,
+          "extraRuleIds": [
+            17,
+            18
+          ],
+          "risk": "Trung bình",
+          "suggested": {
+            "violated": true,
+            "party": "partyB",
+            "explanation": "Hợp đồng có thỏa thuận phạt vi phạm do chậm thanh toán. Mức phạt 5% không vượt quá giới hạn 8% giá trị phần nghĩa vụ hợp đồng bị vi phạm theo Điều 301 Luật Thương mại 2005.",
+            "liabilities": [
+              "Phạt vi phạm 5%"
+            ]
+          },
+          "liabilities": [
+            "Phạt vi phạm 5%"
+          ]
+        }
+      ],
+      "sampleConclusion": "Bên mua đã trả đủ tiền hàng nhưng trễ 60 ngày. Theo thỏa thuận và Điều 306 Luật Thương mại 2005, lãi chậm trả minh họa là 5.400.000 đồng (quy ước 30 ngày/tháng). Phạt 5% của phần nghĩa vụ bị vi phạm là 9.000.000 đồng, trong giới hạn tại Điều 301. Giả sử không có căn cứ miễn trách nhiệm, tổng số tiền phải trả thêm là 14.400.000 đồng.",
+      "createdAt": "2026-12-08T09:00:00+07:00",
+      "updatedAt": "2026-12-20T09:30:00+07:00",
+      "authorId": 2
+    },
+    {
+      "id": 4,
+      "title": "Hợp đồng thiết kế website bàn giao không đúng nghiệm thu",
+      "type": "Hợp đồng dịch vụ",
+      "topicId": 2,
+      "branchId": "luat-dan-su",
+      "difficulty": "Trung bình",
+      "status": "draft",
+      "contractTitle": "Hợp đồng dịch vụ thiết kế website bán hàng",
+      "parties": {
+        "partyA": "Công ty TNHH Sáng Tạo Số (Bên cung cấp dịch vụ)",
+        "partyB": "Cửa hàng Trà Xanh (Bên thuê dịch vụ)"
+      },
+      "summary": "Bên cung cấp dịch vụ bàn giao website thiếu chức năng thanh toán và không đạt nghiệm thu. Hồ sơ đang được giảng viên biên soạn để đưa vào giảng dạy.",
+      "scenario": "Cửa hàng Trà Xanh ký hợp đồng với Công ty TNHH Sáng Tạo Số để thiết kế website bán hàng với giá 60.000.000 đồng, thời hạn bàn giao 45 ngày. Hợp đồng yêu cầu website có đầy đủ chức năng giỏ hàng, thanh toán trực tuyến và giao diện tương thích điện thoại. Sau 45 ngày, Công ty bàn giao sản phẩm nhưng chưa có chức năng thanh toán trực tuyến; nhiều lỗi hiển thị trên điện thoại. Cửa hàng từ chối nghiệm thu và yêu cầu khắc phục trong 10 ngày. Công ty cho rằng có thể bổ sung sau và đề nghị thanh toán 70% giá trị hợp đồng.",
+      "legalIssues": [
+        "Chất lượng dịch vụ không đúng thỏa thuận",
+        "Nghiệm thu và thanh toán",
+        "Trách nhiệm do thực hiện không đúng nghĩa vụ"
+      ],
+      "clauses": [
+        {
+          "id": "cl-4-1",
+          "code": "Điều 1",
+          "title": "Phạm vi công việc",
+          "text": "Bên cung cấp dịch vụ thiết kế website bán hàng đầy đủ chức năng giỏ hàng, thanh toán trực tuyến, quản trị sản phẩm và giao diện tương thích điện thoại.",
+          "ruleId": 8,
+          "risk": "Cao",
+          "suggested": {
+            "violated": true,
+            "party": "partyA",
+            "explanation": "Sản phẩm bàn giao thiếu chức năng thanh toán trực tuyến và chưa tương thích điện thoại, không đúng phạm vi công việc đã thỏa thuận. (Đáp án mẫu đang chờ giảng viên rà soát)",
+            "liabilities": [
+              "Bồi thường thiệt hại",
+              "Phạt vi phạm"
+            ]
+          },
+          "liabilities": [
+            "Bồi thường thiệt hại",
+            "Phạt vi phạm"
+          ],
+          "extraRuleIds": []
+        },
+        {
+          "id": "cl-4-2",
+          "code": "Điều 2",
+          "title": "Thời hạn và nghiệm thu",
+          "text": "Thời hạn bàn giao là 45 ngày kể từ ngày ký. Hai bên nghiệm thu theo danh mục chức năng tại Điều 1; Bên thuê dịch vụ có quyền từ chối nghiệm thu nếu sản phẩm không đạt yêu cầu.",
+          "ruleId": 8,
+          "risk": "Trung bình",
+          "suggested": {
+            "violated": true,
+            "party": "partyA",
+            "explanation": "Sản phẩm bàn giao không đạt yêu cầu nghiệm thu tại Điều 1 nên nghĩa vụ bàn giao sản phẩm đạt chuẩn chưa hoàn thành. (Đáp án mẫu đang chờ giảng viên rà soát)",
+            "liabilities": [
+              "Khắc phục trong thời hạn hợp lý"
+            ]
+          },
+          "liabilities": [
+            "Khắc phục trong thời hạn hợp lý"
+          ],
+          "extraRuleIds": []
+        },
+        {
+          "id": "cl-4-3",
+          "code": "Điều 3",
+          "title": "Thanh toán",
+          "text": "Bên thuê dịch vụ thanh toán 30% khi ký hợp đồng và 70% còn lại sau khi hai bên ký biên bản nghiệm thu.",
+          "ruleId": 8,
+          "risk": "Thấp",
+          "suggested": {
+            "violated": false,
+            "party": "none",
+            "explanation": "Chưa có biên bản nghiệm thu nên nghĩa vụ thanh toán 70% chưa đến hạn. (Đáp án mẫu đang chờ giảng viên rà soát)",
+            "liabilities": []
+          },
+          "liabilities": [],
+          "extraRuleIds": []
+        }
+      ],
+      "sampleConclusion": "Bản nháp: Bên cung cấp dịch vụ vi phạm nghĩa vụ bàn giao sản phẩm đúng phạm vi công việc và tiêu chuẩn nghiệm thu. Cần rà soát điều khoản phạt, bồi thường và thời hạn khắc phục trước khi phát hành chính thức.",
+      "createdAt": "2026-12-22T09:00:00+07:00",
+      "updatedAt": "2026-12-25T09:30:00+07:00",
+      "authorId": 2
+    }
+  ],
+  "decisionTrees": [
+    {
+      "id": "dt-preview",
+      "isPreview": true,
+      "status": "published",
+      "topicId": 4,
+      "caseId": 1,
+      "title": "Xem trước: Giao hàng trễ — Bên bán có phải chịu trách nhiệm?",
+      "description": "Cây quyết định rút gọn giúp bạn làm quen với cách CaseLaw dẫn dắt lập luận pháp lý từng bước.",
+      "scenario": "Công ty Minh Phát (Bên bán) ký hợp đồng giao 500 kg hạt điều cho Công ty An Lộc (Bên mua) chậm nhất ngày 15/8/2026. Bên bán giao hàng ngày 27/8/2026 vì thiếu nguyên liệu do giá hạt điều thô tăng mạnh. Hợp đồng có thỏa thuận phạt 5% giá trị phần nghĩa vụ bị vi phạm và bồi thường thiệt hại, không loại trừ nhau.",
+      "estimatedMinutes": 3,
+      "difficulty": "Cơ bản",
+      "updatedAt": "2026-12-20T09:00:00+07:00",
+      "authorId": 2,
+      "startNodeId": "p1",
+      "nodes": [
+        {
+          "id": "p1",
+          "type": "question",
+          "article": "Điều 351 BLDS 2015",
+          "text": "Bên bán giao hàng ngày 27/8/2026 trong khi hạn giao là ngày 15/8/2026. Bên bán có vi phạm nghĩa vụ giao hàng đúng hạn không?",
+          "hint": "Đối chiếu ngày giao hàng thực tế với thời hạn đã thỏa thuận trong hợp đồng.",
+          "options": [
+            {
+              "text": "Có — giao hàng sau thời hạn 12 ngày nên đã thực hiện không đúng nghĩa vụ.",
+              "nextId": "p2",
+              "correct": true,
+              "explanation": "Chính xác. Hợp đồng quy định hạn giao hàng là ngày 15/8/2026 nhưng Bên bán giao ngày 27/8/2026. Việc thực hiện không đúng thời hạn là vi phạm nghĩa vụ theo Điều 351 BLDS 2015."
+            },
+            {
+              "text": "Không — vì thiếu nguyên liệu là lý do chính đáng.",
+              "nextId": "pr1",
+              "correct": false,
+              "explanation": "Chưa đúng. Lý do thiếu nguyên liệu chỉ được xem xét ở bước xem có căn cứ miễn trách nhiệm hay không, không làm mất đi việc giao hàng đã trễ hạn."
+            },
+            {
+              "text": "Chỉ vi phạm nếu Bên mua chứng minh được thiệt hại.",
+              "nextId": "pr1",
+              "correct": false,
+              "explanation": "Chưa đúng. Nghĩa vụ giao đúng hạn đã bị vi phạm ngay khi quá hạn; thiệt hại là căn cứ để tính khoản bồi thường, không phải điều kiện để xác định hành vi vi phạm."
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "type": "question",
+          "article": "Khoản 1 Điều 156 BLDS 2015",
+          "text": "Bên bán lập luận rằng thiếu nguyên liệu do giá tăng mạnh là sự kiện bất khả kháng để xin miễn trách nhiệm. Lập luận này có phù hợp không?",
+          "hint": "Bất khả kháng phải đáp ứng đồng thời: khách quan, không thể lường trước và không thể khắc phục được.",
+          "options": [
+            {
+              "text": "Có — giá nguyên liệu tăng là sự kiện ngoài ý muốn của Bên bán.",
+              "nextId": "pr2",
+              "correct": false,
+              "explanation": "Chưa đủ căn cứ. Biến động giá thị trường thường được xem là rủi ro kinh doanh có thể lường trước; chỉ 'ngoài ý muốn' chưa thỏa mãn định nghĩa bất khả kháng."
+            },
+            {
+              "text": "Không — thiếu nguyên liệu do giá tăng không đáp ứng đủ ba dấu hiệu của bất khả kháng.",
+              "nextId": "pr3",
+              "correct": true,
+              "explanation": "Chính xác. Khoản 1 Điều 156 BLDS 2015 định nghĩa bất khả kháng là sự kiện xảy ra một cách khách quan, không thể lường trước và không thể khắc phục được dù đã áp dụng mọi biện pháp cần thiết và khả năng cho phép. Thiếu nguyên liệu do giá tăng thông thường không đáp ứng đủ các dấu hiệu này."
+            },
+            {
+              "text": "Có — miễn là Bên bán đã thông báo cho Bên mua.",
+              "nextId": "pr2",
+              "correct": false,
+              "explanation": "Chưa đúng. Thông báo là nghĩa vụ khi xảy ra sự kiện, nhưng sự kiện trước hết phải thực sự là bất khả kháng theo khoản 1 Điều 156 BLDS 2015."
+            }
+          ]
+        },
+        {
+          "id": "pr3",
+          "type": "result",
+          "outcome": "success",
+          "title": "Bên bán có trách nhiệm với Bên mua",
+          "summary": "Bên bán đã vi phạm nghĩa vụ giao hàng đúng hạn và không được miễn trách nhiệm vì không có bất khả kháng.",
+          "explanation": "Bên bán phải chịu trách nhiệm do vi phạm nghĩa vụ theo Điều 351 BLDS 2015. Vì hợp đồng có thỏa thuận phạt vi phạm 5% và bồi thường thiệt hại, không loại trừ nhau, Bên bán còn phải chịu các chế tài tương ứng theo Điều 418, 419 BLDS 2015 và Luật Thương mại 2005.",
+          "legalBasis": [
+            {
+              "article": "Điều 156, 351 BLDS 2015",
+              "content": "Trách nhiệm do vi phạm nghĩa vụ; bất khả kháng phải khách quan, không lường trước và không thể khắc phục."
+            },
+            {
+              "article": "Điều 418, 419 BLDS 2015",
+              "content": "Thỏa thuận phạt vi phạm và thiệt hại được bồi thường do vi phạm hợp đồng."
+            }
+          ],
+          "remedies": [
+            "Phạt vi phạm 5% giá trị phần nghĩa vụ bị vi phạm",
+            "Bồi thường thiệt hại thực tế đã chứng minh"
+          ],
+          "nextStep": "Đăng nhập để đi hết cây quyết định đầy đủ về tình huống này và lưu kết quả vào hồ sơ học tập."
+        },
+        {
+          "id": "pr1",
+          "type": "result",
+          "outcome": "retry",
+          "title": "Cần xác định lại hành vi vi phạm",
+          "summary": "Trước tiên phải xác định Bên bán có thực hiện đúng thời hạn giao hàng hay không.",
+          "explanation": "Bên bán giao ngày 27/8/2026, trễ 12 ngày so với hạn 15/8/2026. Lý do thiếu nguyên liệu chỉ là vấn đề miễn trách nhiệm, còn thiệt hại chỉ ảnh hưởng đến khoản bồi thường. Hãy quay lại và chọn đáp án xác định đúng hành vi vi phạm.",
+          "legalBasis": [
+            {
+              "article": "Điều 351 BLDS 2015",
+              "content": "Bên có nghĩa vụ không thực hiện hoặc thực hiện không đúng nghĩa vụ thì phải chịu trách nhiệm dân sự."
+            }
+          ],
+          "remedies": [],
+          "nextStep": "Chọn 'Làm lại cây quyết định' để thử lại."
+        },
+        {
+          "id": "pr2",
+          "type": "result",
+          "outcome": "retry",
+          "title": "Chưa đủ căn cứ miễn trách nhiệm",
+          "summary": "Thiếu nguyên liệu do giá tăng không phải là bất khả kháng theo khoản 1 Điều 156 BLDS 2015.",
+          "explanation": "Bất khả kháng cần đủ ba dấu hiệu: khách quan, không thể lường trước, không thể khắc phục. Biến động giá và thiếu nguyên liệu thường là rủi ro kinh doanh có thể lường trước; Bên bán chưa chứng minh được các dấu hiệu còn lại. Hãy thử lại và cân nhắc kỹ định nghĩa luật.",
+          "legalBasis": [
+            {
+              "article": "Khoản 1 Điều 156 BLDS 2015",
+              "content": "Bất khả kháng là sự kiện xảy ra một cách khách quan, không thể lường trước và không thể khắc phục được mặc dù đã áp dụng mọi biện pháp cần thiết và khả năng cho phép."
+            }
+          ],
+          "remedies": [],
+          "nextStep": "Chọn 'Làm lại cây quyết định' để thử lại."
+        }
+      ]
+    },
+    {
+      "id": "dt-1",
+      "isPreview": false,
+      "status": "published",
+      "topicId": 4,
+      "caseId": 1,
+      "title": "Giao hàng trễ — Bên bán có phải chịu trách nhiệm?",
+      "description": "Vận dụng Điều 351, 418, 419 BLDS 2015 và Luật Thương mại 2005 để xác định trách nhiệm khi giao hàng trễ.",
+      "scenario": "Công ty TNHH Minh Phát (Bên bán) ký hợp đồng bán cho Công ty CP An Lộc (Bên mua) 500 kg hạt điều loại A, giao chậm nhất ngày 15/8/2026. Bên mua đã tạm ứng đúng hạn. Do thiếu nguyên liệu vì giá hạt điều thô tăng mạnh, Bên bán giao hàng ngày 27/8/2026. Bên mua phải mua hàng thay thế đắt hơn 32.000.000 đồng và bị đối tác phạt 15.000.000 đồng. Hợp đồng có điều khoản phạt vi phạm 5% giá trị phần nghĩa vụ bị vi phạm và bồi thường thiệt hại thực tế, không loại trừ nhau.",
+      "estimatedMinutes": 6,
+      "difficulty": "Trung bình",
+      "updatedAt": "2026-12-19T09:00:00+07:00",
+      "authorId": 2,
+      "startNodeId": "q1",
+      "nodes": [
+        {
+          "id": "q1",
+          "type": "question",
+          "article": "Điều 117 BLDS 2015",
+          "text": "Trước khi xem xét trách nhiệm, cần xác định hợp đồng mua bán có hiệu lực. Yếu tố nào sau đây KHÔNG phải là điều kiện có hiệu lực của giao dịch dân sự theo Điều 117 BLDS 2015?",
+          "hint": "Điều 117 gồm năng lực chủ thể, tự nguyện, mục đích – nội dung hợp pháp và hình thức (khi luật có quy định).",
+          "options": [
+            {
+              "text": "Chủ thể có năng lực pháp luật và năng lực hành vi dân sự phù hợp.",
+              "nextId": "q1",
+              "correct": false,
+              "explanation": "Đây là điều kiện có hiệu lực theo khoản 1 Điều 117. Hãy chọn yếu tố không thuộc điều kiện có hiệu lực."
+            },
+            {
+              "text": "Giá trị hợp đồng phải được thanh toán toàn bộ trước khi giao kết.",
+              "nextId": "q2",
+              "correct": true,
+              "explanation": "Chính xác. Pháp luật không quy định thanh toán trước là điều kiện có hiệu lực của mọi giao dịch dân sự. Các điều kiện tại Điều 117 gồm năng lực chủ thể, tự nguyện, mục đích và nội dung hợp pháp, hình thức khi luật có quy định."
+            },
+            {
+              "text": "Chủ thể tham gia giao dịch hoàn toàn tự nguyện.",
+              "nextId": "q1",
+              "correct": false,
+              "explanation": "Đây là điều kiện có hiệu lực theo khoản 1 Điều 117. Hãy chọn yếu tố không thuộc điều kiện có hiệu lực."
+            },
+            {
+              "text": "Mục đích và nội dung không vi phạm điều cấm, không trái đạo đức xã hội.",
+              "nextId": "q1",
+              "correct": false,
+              "explanation": "Đây là điều kiện có hiệu lực theo khoản 1 Điều 117. Hãy chọn yếu tố không thuộc điều kiện có hiệu lực."
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "type": "question",
+          "article": "Điều 351 BLDS 2015",
+          "text": "Hợp đồng được ký kết hợp pháp giữa hai công ty. Bên bán giao hàng ngày 27/8/2026 thay vì ngày 15/8/2026. Hành vi nào mô tả đúng vi phạm của Bên bán?",
+          "hint": "So sánh thời điểm giao hàng thực tế với thời hạn đã cam kết.",
+          "options": [
+            {
+              "text": "Không giao hàng nên vi phạm nghĩa vụ giao tài sản.",
+              "nextId": "r-retry",
+              "correct": false,
+              "explanation": "Không chính xác. Bên bán vẫn giao hàng, chỉ giao sau thời hạn 12 ngày. Đây là thực hiện không đúng nghĩa vụ về thời hạn."
+            },
+            {
+              "text": "Giao hàng chậm 12 ngày so với hạn nên thực hiện không đúng nghĩa vụ giao hàng đúng hạn.",
+              "nextId": "q3",
+              "correct": true,
+              "explanation": "Chính xác. Nghĩa vụ giao hàng đúng hạn tại Điều 1 hợp đồng đã bị vi phạm. Bên có nghĩa vụ thực hiện không đúng nghĩa vụ phải chịu trách nhiệm dân sự theo Điều 351 BLDS 2015."
+            },
+            {
+              "text": "Không vi phạm vì Bên mua vẫn nhận hàng.",
+              "nextId": "r-retry",
+              "correct": false,
+              "explanation": "Không chính xác. Việc Bên mua nhận hàng không xóa bỏ hành vi giao trễ đã xảy ra; đây chỉ là cách xử lý sau vi phạm."
+            },
+            {
+              "text": "Vi phạm nghĩa vụ thanh toán vì Bên mua chưa trả 70%.",
+              "nextId": "r-retry",
+              "correct": false,
+              "explanation": "Không chính xác. Nghĩa vụ trả 70% chỉ đến hạn sau khi nhận đủ hàng, nên Bên mua chưa vi phạm."
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "type": "question",
+          "article": "Khoản 1 Điều 156 BLDS 2015",
+          "text": "Bên bán cho rằng thiếu nguyên liệu do giá hạt điều thô tăng mạnh là bất khả kháng. Lập luận nào sau đây đúng nhất?",
+          "hint": "Sự kiện phải khách quan, không thể lường trước và không thể khắc phục dù đã áp dụng mọi biện pháp cần thiết, khả năng cho phép.",
+          "options": [
+            {
+              "text": "Đúng, vì giá tăng là sự kiện khách quan ngoài ý muốn của Bên bán.",
+              "nextId": "r-retry",
+              "correct": false,
+              "explanation": "Chưa đủ. Chỉ có tính khách quan và ngoài ý muốn là chưa đủ; còn phải không thể lường trước và không thể khắc phục."
+            },
+            {
+              "text": "Đúng, miễn là Bên bán đã thông báo ngay cho Bên mua.",
+              "nextId": "r-retry",
+              "correct": false,
+              "explanation": "Chưa đúng. Thông báo chưa làm cho một sự kiện trở thành bất khả kháng nếu bản thân sự kiện không đáp ứng định nghĩa tại khoản 1 Điều 156."
+            },
+            {
+              "text": "Sai, vì thiếu nguyên liệu do biến động giá thông thường không đáp ứng đủ dấu hiệu của bất khả kháng.",
+              "nextId": "q4",
+              "correct": true,
+              "explanation": "Chính xác. Biến động giá và thiếu nguyên liệu thường là rủi ro kinh doanh có thể lường trước, có thể dự phòng hoặc tìm nguồn thay thế. Bên bán không được miễn trách nhiệm theo khoản 2 Điều 351 BLDS 2015."
+            },
+            {
+              "text": "Sai, vì bất khả kháng chỉ áp dụng cho thiên tai, dịch bệnh.",
+              "nextId": "q4",
+              "correct": false,
+              "explanation": "Kết luận 'không được miễn trách nhiệm' là đúng, nhưng lý do chưa chuẩn xác: bất khả kháng không chỉ gồm thiên tai, dịch bệnh mà là sự kiện đáp ứng đủ ba dấu hiệu luật định. Hãy chọn lý do chính xác nhất."
+            }
+          ]
+        },
+        {
+          "id": "q4",
+          "type": "question",
+          "article": "Điều 418, 419 BLDS 2015; Điều 300, 301, 302 Luật Thương mại 2005",
+          "text": "Hợp đồng có thỏa thuận phạt vi phạm 5% giá trị phần nghĩa vụ bị vi phạm và bồi thường thiệt hại thực tế, không loại trừ nhau. Bên mua có thể yêu cầu những khoản nào?",
+          "hint": "Xem xét thỏa thuận phạt vi phạm, thỏa thuận bồi thường và giới hạn mức phạt trong hợp đồng thương mại.",
+          "options": [
+            {
+              "text": "Chỉ một trong hai: hoặc phạt vi phạm, hoặc bồi thường thiệt hại.",
+              "nextId": "r-limited",
+              "correct": false,
+              "explanation": "Chưa đúng. Các bên có thể thỏa thuận vừa phạt vi phạm vừa bồi thường thiệt hại. Hợp đồng này quy định rõ hai chế tài không loại trừ nhau."
+            },
+            {
+              "text": "Cả phạt vi phạm 5% và bồi thường thiệt hại thực tế đã chứng minh, vì có thỏa thuận và mức phạt không vượt quá 8% giá trị phần nghĩa vụ bị vi phạm.",
+              "nextId": "r-liable",
+              "correct": true,
+              "explanation": "Chính xác. Hợp đồng thương mại có thỏa thuận phạt 5% — dưới giới hạn 8% theo Điều 301 Luật Thương mại 2005 — và có thỏa thuận bồi thường không loại trừ nhau. Bên bán phải chịu cả hai theo Điều 418, 419 BLDS 2015 và Điều 300, 301, 302 Luật Thương mại 2005."
+            },
+            {
+              "text": "Chỉ bồi thường thiệt hại vì khoản phạt 5% là quá cao.",
+              "nextId": "r-limited",
+              "correct": false,
+              "explanation": "Chưa đúng. Mức phạt 5% không vượt quá giới hạn 8% giá trị phần nghĩa vụ hợp đồng bị vi phạm theo Điều 301 Luật Thương mại 2005."
+            },
+            {
+              "text": "Không khoản nào vì thiếu nguyên liệu là rủi ro khách quan.",
+              "nextId": "r-limited",
+              "correct": false,
+              "explanation": "Chưa đúng. Thiếu nguyên liệu do giá tăng không phải bất khả kháng nên không làm mất trách nhiệm của Bên bán."
+            }
+          ]
+        },
+        {
+          "id": "r-liable",
+          "type": "result",
+          "outcome": "success",
+          "title": "Bên bán phải chịu phạt vi phạm và bồi thường thiệt hại",
+          "summary": "Hợp đồng có hiệu lực; Bên bán vi phạm nghĩa vụ giao đúng hạn và không được miễn trách nhiệm do bất khả kháng.",
+          "explanation": "Bên bán giao trễ 12 ngày, vi phạm nghĩa vụ tại Điều 1 hợp đồng và Điều 351 BLDS 2015. Việc thiếu nguyên liệu do giá tăng không phải bất khả kháng. Bên bán phải trả khoản phạt 5% giá trị phần nghĩa vụ bị vi phạm (Điều 3 hợp đồng; Điều 418 BLDS 2015; Điều 300, 301 Luật Thương mại 2005) và bồi thường thiệt hại thực tế đã chứng minh (Điều 4 hợp đồng; Điều 419 BLDS 2015; Điều 302 Luật Thương mại 2005).",
+          "legalBasis": [
+            {
+              "article": "Điều 351 BLDS 2015",
+              "content": "Bên có nghĩa vụ thực hiện không đúng nghĩa vụ phải chịu trách nhiệm, trừ trường hợp bất khả kháng hoặc hoàn toàn do lỗi của bên có quyền."
+            },
+            {
+              "article": "Điều 418, 419 BLDS 2015",
+              "content": "Các bên có thể thỏa thuận vừa phạt vi phạm vừa bồi thường thiệt hại; thiệt hại gồm tổn thất thực tế và lợi ích lẽ ra được hưởng."
+            },
+            {
+              "article": "Điều 300, 301, 302 Luật Thương mại 2005",
+              "content": "Phạt vi phạm theo thỏa thuận; tổng mức phạt không quá 8% giá trị phần nghĩa vụ hợp đồng bị vi phạm; bồi thường toàn bộ thiệt hại thực tế, hợp lý."
+            },
+            {
+              "article": "Điều 294, 303, 304, 307 Luật Thương mại 2005",
+              "content": "Cần xét căn cứ miễn trách nhiệm, chứng cứ về tổn thất trực tiếp và quan hệ nhân quả trước khi kết hợp phạt vi phạm và bồi thường."
+            }
+          ],
+          "remedies": [
+            "Phạt vi phạm 5% giá trị phần nghĩa vụ bị vi phạm",
+            "Bồi thường 32.000.000 đồng chênh lệch giá mua hàng thay thế và 15.000.000 đồng tiền phạt đối tác (nếu chứng minh hợp lý, thực tế)"
+          ],
+          "nextStep": "Bạn có thể chuyển sang phân tích hợp đồng chi tiết để gắn thẻ từng điều khoản."
+        },
+        {
+          "id": "r-retry",
+          "type": "result",
+          "outcome": "retry",
+          "title": "Lập luận cần được xem xét lại",
+          "summary": "Một bước lập luận trước đó chưa chính xác nên kết luận chưa đủ căn cứ.",
+          "explanation": "Hãy xác định rõ: hợp đồng có hiệu lực theo Điều 117; Bên bán giao trễ 12 ngày nên thực hiện không đúng nghĩa vụ giao đúng hạn; thiếu nguyên liệu do giá tăng không phải bất khả kháng theo khoản 1 Điều 156 BLDS 2015. Từ đó mới xét tiếp các chế tài.",
+          "legalBasis": [
+            {
+              "article": "Điều 117, 351 BLDS 2015",
+              "content": "Điều kiện có hiệu lực của giao dịch dân sự và trách nhiệm do vi phạm nghĩa vụ."
+            }
+          ],
+          "remedies": [],
+          "nextStep": "Chọn 'Làm lại từ đầu' để thử lại và theo dõi giải thích sau mỗi lựa chọn."
+        },
+        {
+          "id": "r-limited",
+          "type": "result",
+          "outcome": "warn",
+          "title": "Chế tài được áp dụng chưa đầy đủ",
+          "summary": "Bạn đã xác định đúng có vi phạm nhưng chưa áp dụng đúng thỏa thuận về phạt vi phạm và bồi thường.",
+          "explanation": "Theo Điều 418 BLDS 2015, các bên có thể thỏa thuận vừa phạt vi phạm vừa bồi thường thiệt hại. Hợp đồng quy định mức phạt 5% — không vượt 8% theo Điều 301 Luật Thương mại 2005 — và nêu rõ khoản phạt không loại trừ quyền yêu cầu bồi thường. Vì vậy Bên mua có thể yêu cầu cả hai khoản nếu chứng minh được thiệt hại.",
+          "legalBasis": [
+            {
+              "article": "Điều 418 BLDS 2015",
+              "content": "Các bên có thể thỏa thuận vừa phạt vi phạm vừa bồi thường thiệt hại."
+            },
+            {
+              "article": "Điều 301 Luật Thương mại 2005",
+              "content": "Tổng mức phạt vi phạm không quá 8% giá trị phần nghĩa vụ hợp đồng bị vi phạm."
+            }
+          ],
+          "remedies": [],
+          "nextStep": "Chọn 'Làm lại từ đầu' để thử lại câu hỏi về chế tài."
+        }
+      ]
+    },
+    {
+      "id": "dt-2",
+      "isPreview": false,
+      "status": "published",
+      "topicId": 2,
+      "caseId": 2,
+      "title": "Mua xe bị lừa dối — Giao dịch có thể bị tuyên vô hiệu?",
+      "description": "Phân tích điều kiện vô hiệu do bị lừa dối, thời hiệu yêu cầu và hậu quả pháp lý theo Điều 127, 131 BLDS 2015.",
+      "scenario": "Anh Trần Văn Khoa mua xe máy Honda SH 2022 của chị Nguyễn Thu Hà với giá 85.000.000 đồng. Chị Hà cố ý cam kết xe nguyên bản, chưa từng tai nạn, động cơ nguyên zin dù biết xe đã thay động cơ và tua đồng hồ. Một tháng sau khi mua, anh Khoa phát hiện sự thật và yêu cầu Tòa án tuyên bố giao dịch vô hiệu trong thời hạn 02 năm kể từ ngày biết bị lừa dối.",
+      "estimatedMinutes": 5,
+      "difficulty": "Cơ bản",
+      "updatedAt": "2026-12-18T09:00:00+07:00",
+      "authorId": 2,
+      "startNodeId": "d2q1",
+      "nodes": [
+        {
+          "id": "d2q1",
+          "type": "question",
+          "article": "Điều 127 BLDS 2015",
+          "text": "Dấu hiệu nào quyết định giao dịch mua bán xe có thể bị vô hiệu do bị lừa dối?",
+          "hint": "Lừa dối là hành vi cố ý làm cho bên kia hiểu sai lệch về chủ thể, tính chất, nội dung hoặc đối tượng của giao dịch.",
+          "options": [
+            {
+              "text": "Giá bán 85.000.000 đồng cao hơn giá thị trường.",
+              "nextId": "d2r-retry",
+              "correct": false,
+              "explanation": "Chưa đúng. Giá cao không tự nó là lừa dối; các bên được tự do thỏa thuận giá."
+            },
+            {
+              "text": "Chị Hà cố ý cam kết sai về tình trạng xe để anh Khoa hiểu sai lệch về đối tượng giao dịch.",
+              "nextId": "d2q2",
+              "correct": true,
+              "explanation": "Chính xác. Hành vi cố ý làm cho bên kia hiểu sai lệch về đối tượng giao dịch là lừa dối theo Điều 127 BLDS 2015. Giao dịch được xác lập do bị lừa dối có thể bị tuyên vô hiệu theo yêu cầu của bên bị lừa dối."
+            },
+            {
+              "text": "Hợp đồng viết tay không được công chứng, chứng thực.",
+              "nextId": "d2r-retry",
+              "correct": false,
+              "explanation": "Chưa đúng. Vấn đề hình thức là căn cứ khác (Điều 129); tình huống này tập trung vào sự lừa dối về tình trạng xe."
+            },
+            {
+              "text": "Anh Khoa đã thanh toán đủ tiền ngay khi nhận xe.",
+              "nextId": "d2r-retry",
+              "correct": false,
+              "explanation": "Chưa đúng. Thanh toán đủ tiền là thực hiện nghĩa vụ, không phải dấu hiệu của lừa dối."
+            }
+          ]
+        },
+        {
+          "id": "d2q2",
+          "type": "question",
+          "article": "Điều 132 BLDS 2015",
+          "text": "Anh Khoa muốn yêu cầu Tòa án tuyên bố giao dịch vô hiệu. Cần lưu ý điều kiện nào về thời hiệu?",
+          "hint": "Thời hiệu yêu cầu Tòa án tuyên bố giao dịch dân sự vô hiệu do bị lừa dối là 02 năm kể từ ngày bên bị lừa dối biết hoặc phải biết.",
+          "options": [
+            {
+              "text": "Không giới hạn thời gian vì giao dịch vô hiệu là đương nhiên.",
+              "nextId": "d2r-retry",
+              "correct": false,
+              "explanation": "Chưa đúng. Giao dịch vô hiệu do bị lừa dối không đương nhiên vô hiệu; Tòa án tuyên vô hiệu theo yêu cầu và phải trong thời hiệu 02 năm."
+            },
+            {
+              "text": "Yêu cầu trong thời hiệu 02 năm kể từ ngày anh Khoa biết mình bị lừa dối.",
+              "nextId": "d2q3",
+              "correct": true,
+              "explanation": "Chính xác. Theo Điều 132 BLDS 2015, thời hiệu yêu cầu Tòa án tuyên bố giao dịch dân sự vô hiệu do bị lừa dối là 02 năm kể từ ngày bên bị lừa dối biết hoặc phải biết giao dịch được xác lập do bị lừa dối. Anh Khoa yêu cầu trong thời hạn này."
+            },
+            {
+              "text": "Chỉ trong 30 ngày kể từ ngày giao kết hợp đồng.",
+              "nextId": "d2r-retry",
+              "correct": false,
+              "explanation": "Chưa đúng. Thời hiệu là 02 năm kể từ ngày bên bị lừa dối biết hoặc phải biết, không phải 30 ngày kể từ ngày giao kết."
+            }
+          ]
+        },
+        {
+          "id": "d2q3",
+          "type": "question",
+          "article": "Điều 131 BLDS 2015",
+          "text": "Nếu giao dịch bị tuyên vô hiệu, hậu quả pháp lý chính là gì?",
+          "hint": "Giao dịch vô hiệu không làm phát sinh quyền, nghĩa vụ kể từ thời điểm xác lập; các bên khôi phục tình trạng ban đầu.",
+          "options": [
+            {
+              "text": "Các bên khôi phục tình trạng ban đầu, hoàn trả cho nhau những gì đã nhận; bên có lỗi gây thiệt hại phải bồi thường.",
+              "nextId": "d2r-void",
+              "correct": true,
+              "explanation": "Chính xác. Theo Điều 131 BLDS 2015, giao dịch vô hiệu không làm phát sinh, thay đổi, chấm dứt quyền, nghĩa vụ kể từ thời điểm xác lập. Các bên khôi phục tình trạng ban đầu, hoàn trả cho nhau những gì đã nhận; bên có lỗi gây thiệt hại phải bồi thường."
+            },
+            {
+              "text": "Hợp đồng vẫn có hiệu lực nhưng chị Hà phải giảm giá xe.",
+              "nextId": "d2r-retry",
+              "correct": false,
+              "explanation": "Chưa đúng. Khi bị tuyên vô hiệu, giao dịch không có hiệu lực kể từ thời điểm xác lập; không phải chỉ điều chỉnh giá."
+            },
+            {
+              "text": "Chị Hà chỉ bị xử phạt hành chính, anh Khoa giữ xe và được hoàn tiền.",
+              "nextId": "d2r-retry",
+              "correct": false,
+              "explanation": "Chưa đúng. Hậu quả dân sự của giao dịch vô hiệu là hoàn trả cho nhau những gì đã nhận, không phải anh Khoa giữ xe mà vẫn được hoàn tiền."
+            }
+          ]
+        },
+        {
+          "id": "d2r-void",
+          "type": "result",
+          "outcome": "success",
+          "title": "Giao dịch có thể bị tuyên vô hiệu do bị lừa dối",
+          "summary": "Chị Hà đã lừa dối anh Khoa về tình trạng xe; anh Khoa yêu cầu trong thời hiệu 02 năm nên giao dịch có thể bị Tòa án tuyên vô hiệu.",
+          "explanation": "Giao dịch được xác lập do anh Khoa bị chị Hà lừa dối theo Điều 127 BLDS 2015. Yêu cầu tuyên vô hiệu được đưa ra trong thời hiệu 02 năm theo Điều 132. Khi bị tuyên vô hiệu, theo Điều 131, anh Khoa hoàn trả xe, chị Hà hoàn trả 85.000.000 đồng; bên có lỗi gây thiệt hại phải bồi thường các thiệt hại thực tế, hợp lý đã chứng minh.",
+          "legalBasis": [
+            {
+              "article": "Điều 127 BLDS 2015",
+              "content": "Bên bị lừa dối, đe dọa hoặc cưỡng ép có quyền yêu cầu Tòa án tuyên bố giao dịch vô hiệu."
+            },
+            {
+              "article": "Điều 131 BLDS 2015",
+              "content": "Giao dịch vô hiệu không làm phát sinh quyền, nghĩa vụ kể từ thời điểm xác lập; các bên hoàn trả cho nhau những gì đã nhận, bên có lỗi bồi thường thiệt hại."
+            },
+            {
+              "article": "Điều 132 BLDS 2015",
+              "content": "Thời hiệu yêu cầu Tòa án tuyên bố giao dịch vô hiệu do bị lừa dối là 02 năm kể từ ngày bên bị lừa dối biết hoặc phải biết."
+            }
+          ],
+          "remedies": [
+            "Anh Khoa hoàn trả xe cho chị Hà",
+            "Chị Hà hoàn trả 85.000.000 đồng",
+            "Chị Hà bồi thường thiệt hại thực tế, hợp lý do lỗi gây ra"
+          ],
+          "nextStep": "Bạn có thể mở phần Phân tích hợp đồng để gắn thẻ từng điều khoản của tình huống này."
+        },
+        {
+          "id": "d2r-retry",
+          "type": "result",
+          "outcome": "retry",
+          "title": "Cần xác định lại căn cứ pháp lý",
+          "summary": "Một lựa chọn chưa phản ánh đúng điều kiện của giao dịch vô hiệu do bị lừa dối.",
+          "explanation": "Cần nhớ: lừa dối là hành vi cố ý làm bên kia hiểu sai lệch về chủ thể, tính chất, nội dung hoặc đối tượng giao dịch (Điều 127); thời hiệu yêu cầu là 02 năm kể từ ngày bên bị lừa dối biết hoặc phải biết (Điều 132); hậu quả là khôi phục tình trạng ban đầu, hoàn trả những gì đã nhận và bồi thường thiệt hại do lỗi gây ra (Điều 131).",
+          "legalBasis": [
+            {
+              "article": "Điều 127, 131, 132 BLDS 2015",
+              "content": "Giao dịch vô hiệu do bị lừa dối, hậu quả pháp lý và thời hiệu yêu cầu tuyên bố vô hiệu."
+            }
+          ],
+          "remedies": [],
+          "nextStep": "Chọn 'Làm lại từ đầu' để thử lại."
+        }
+      ]
+    },
+    {
+      "id": "dt-3",
+      "isPreview": false,
+      "status": "published",
+      "topicId": 4,
+      "caseId": 3,
+      "title": "Chậm thanh toán — Lãi suất và khoản phạt nào được áp dụng?",
+      "description": "Xác định lãi chậm trả và khoản phạt vi phạm theo thỏa thuận trong hợp đồng thương mại.",
+      "scenario": "Công ty CP Đại Việt (Bên bán) giao đủ 2 tấn cà phê nhân cho Công ty TNHH Bình An (Bên mua) theo hợp đồng trị giá 180.000.000 đồng. Hợp đồng quy định Bên mua thanh toán trong 15 ngày kể từ ngày nhận hàng; nếu chậm thanh toán, Bên mua chịu lãi 1,5%/tháng trên số tiền chậm trả và phạt 5% giá trị phần nghĩa vụ hợp đồng bị vi phạm. Bên mua thanh toán sau 75 ngày, tức chậm 60 ngày.",
+      "estimatedMinutes": 6,
+      "difficulty": "Nâng cao",
+      "updatedAt": "2026-12-21T09:00:00+07:00",
+      "authorId": 2,
+      "startNodeId": "d3q1",
+      "nodes": [
+        {
+          "id": "d3q1",
+          "type": "question",
+          "article": "Điều 306 Luật Thương mại 2005",
+          "text": "Bên mua đã nhận đủ hàng nhưng thanh toán chậm 60 ngày. Cơ sở nào làm phát sinh nghĩa vụ trả lãi chậm trả?",
+          "hint": "Đọc điều khoản thanh toán và đối chiếu Điều 306 Luật Thương mại 2005.",
+          "options": [
+            {
+              "text": "Bên mua chậm thực hiện nghĩa vụ trả tiền so với thời hạn đã thỏa thuận.",
+              "nextId": "d3q2",
+              "correct": true,
+              "explanation": "Chính xác. Bên bán có quyền yêu cầu lãi tương ứng với số tiền hàng và thời gian chậm thanh toán theo Điều 306 Luật Thương mại 2005."
+            },
+            {
+              "text": "Chỉ khi Bên bán chứng minh được thiệt hại thực tế do chậm thanh toán.",
+              "nextId": "d3r-retry",
+              "correct": false,
+              "explanation": "Chưa đúng. Nghĩa vụ trả lãi chậm trả phát sinh từ việc chậm thực hiện nghĩa vụ trả tiền, không phụ thuộc vào việc chứng minh thiệt hại cụ thể."
+            },
+            {
+              "text": "Chỉ khi Bên bán đã khởi kiện ra Tòa án.",
+              "nextId": "d3r-retry",
+              "correct": false,
+              "explanation": "Chưa đúng. Nghĩa vụ trả lãi phát sinh kể từ khi chậm thực hiện nghĩa vụ trả tiền, không chờ đến khi khởi kiện."
+            }
+          ]
+        },
+        {
+          "id": "d3q2",
+          "type": "question",
+          "article": "Điều 306 Luật Thương mại 2005",
+          "text": "Hai công ty đã ghi rõ mức lãi chậm trả 1,5%/tháng. Có thể dùng mức này để tính lãi trong bài tập không?",
+          "hint": "Điều 306 ưu tiên thỏa thuận hợp lệ của các bên. Phân biệt tiền hàng chậm trả và tiền vay.",
+          "options": [
+            {
+              "text": "Không — mọi thỏa thuận lãi suất đều vô hiệu.",
+              "nextId": "d3r-retry",
+              "correct": false,
+              "explanation": "Chưa đúng. Pháp luật cho phép các bên thỏa thuận lãi suất trong giới hạn luật định."
+            },
+            {
+              "text": "Có, các bên đã thỏa thuận mức 1,5%/tháng trên số tiền chậm trả.",
+              "nextId": "d3q3",
+              "correct": true,
+              "explanation": "Chính xác. Theo Điều 306, chỉ cần tra lãi suất nợ quá hạn trung bình trên thị trường khi không có thỏa thuận khác và pháp luật không có quy định khác."
+            },
+            {
+              "text": "Không — phải áp dụng đúng 10%/năm vì không có thỏa thuận cụ thể.",
+              "nextId": "d3r-retry",
+              "correct": false,
+              "explanation": "Chưa đúng. Hợp đồng đã ấn định mức lãi. Không mặc nhiên lấy mức 10%/năm cho tiền hàng chậm trả trong giao dịch thương mại."
+            }
+          ]
+        },
+        {
+          "id": "d3q3",
+          "type": "question",
+          "article": "Điều 418 BLDS 2015; Điều 300, 301 Luật Thương mại 2005",
+          "text": "Ngoài lãi chậm trả, Bên mua có còn phải chịu khoản phạt vi phạm 5% đã thỏa thuận không?",
+          "hint": "Phạt vi phạm phát sinh khi có thỏa thuận và có hành vi vi phạm; trong hợp đồng thương mại mức phạt tối đa là 8% giá trị phần nghĩa vụ bị vi phạm.",
+          "options": [
+            {
+              "text": "Không — phạt vi phạm và lãi chậm trả không thể áp dụng cùng lúc.",
+              "nextId": "d3r-limited",
+              "correct": false,
+              "explanation": "Chưa đúng. Lãi chậm trả theo Điều 306 và khoản phạt theo Điều 300, 301 Luật Thương mại có thể cùng phát sinh khi đủ căn cứ."
+            },
+            {
+              "text": "Có, nếu hợp đồng thương mại có thỏa thuận phạt và mức 5% không vượt quá 8% giá trị phần nghĩa vụ bị vi phạm.",
+              "nextId": "d3r-done",
+              "correct": true,
+              "explanation": "Chính xác. Hợp đồng có thỏa thuận phạt 5%, Bên mua vi phạm nghĩa vụ thanh toán và mức phạt không vượt quá 8% theo Điều 301 Luật Thương mại 2005. Bên mua phải chịu cả lãi chậm trả và khoản phạt."
+            },
+            {
+              "text": "Chỉ khi Bên mua đồng ý trả thêm khoản phạt.",
+              "nextId": "d3r-retry",
+              "correct": false,
+              "explanation": "Chưa đúng. Nghĩa vụ phát sinh từ thỏa thuận trong hợp đồng và hành vi vi phạm, không phụ thuộc vào việc Bên mua có đồng ý hay không."
+            }
+          ]
+        },
+        {
+          "id": "d3r-done",
+          "type": "result",
+          "outcome": "success",
+          "title": "Bên mua phải trả lãi chậm trả và khoản phạt vi phạm",
+          "summary": "Bên mua chậm thanh toán 60 ngày nên phải trả lãi 1,5%/tháng trên số tiền chậm trả và chịu phạt 5% giá trị phần nghĩa vụ bị vi phạm.",
+          "explanation": "Bên mua đã trả đủ tiền hàng nhưng trễ 60 ngày. Theo thỏa thuận và Điều 306 Luật Thương mại 2005, lãi chậm trả minh họa là 5.400.000 đồng (quy ước 30 ngày/tháng). Phạt 5% của phần nghĩa vụ bị vi phạm là 9.000.000 đồng, trong giới hạn tại Điều 301. Giả sử không có căn cứ miễn trách nhiệm, tổng số tiền phải trả thêm là 14.400.000 đồng.",
+          "legalBasis": [
+            {
+              "article": "Điều 351, 357 BLDS 2015",
+              "content": "Trách nhiệm do vi phạm nghĩa vụ và trách nhiệm do chậm thực hiện nghĩa vụ trả tiền."
+            },
+            {
+              "article": "Điều 306 Luật Thương mại 2005",
+              "content": "Khi chậm thanh toán tiền hàng, thù lao dịch vụ hoặc chi phí hợp lý khác, bên bị vi phạm được yêu cầu lãi theo số tiền và thời gian chậm trả. Nếu không có thỏa thuận khác hoặc quy định khác, dùng lãi suất nợ quá hạn trung bình trên thị trường tại thời điểm thanh toán."
+            },
+            {
+              "article": "Điều 300, 301 Luật Thương mại 2005",
+              "content": "Phạt vi phạm theo thỏa thuận, tối đa 8% giá trị phần nghĩa vụ hợp đồng bị vi phạm."
+            }
+          ],
+          "remedies": [
+            "Trả đủ tiền hàng còn thiếu (nếu có)",
+            "Lãi chậm trả 1,5%/tháng trên số tiền chậm trả trong 60 ngày",
+            "Phạt vi phạm 5% giá trị phần nghĩa vụ bị vi phạm"
+          ],
+          "nextStep": "Bạn có thể luyện tập thêm trong phần Trắc nghiệm tình huống về trách nhiệm hợp đồng."
+        },
+        {
+          "id": "d3r-limited",
+          "type": "result",
+          "outcome": "warn",
+          "title": "Cần xem xét thêm khoản phạt vi phạm",
+          "summary": "Lãi chậm trả không loại trừ khoản phạt vi phạm đã có thỏa thuận trong hợp đồng.",
+          "explanation": "Khoản phạt vi phạm theo Điều 418 BLDS 2015 và Điều 300 Luật Thương mại 2005 phát sinh khi hợp đồng có thỏa thuận và có hành vi vi phạm. Mức 5% không vượt quá 8% giá trị phần nghĩa vụ bị vi phạm theo Điều 301. Vì vậy Bên mua còn phải chịu khoản phạt 5% bên cạnh lãi chậm trả.",
+          "legalBasis": [
+            {
+              "article": "Điều 418 BLDS 2015; Điều 300, 301 Luật Thương mại 2005",
+              "content": "Thỏa thuận phạt vi phạm và giới hạn mức phạt trong hợp đồng thương mại."
+            }
+          ],
+          "remedies": [],
+          "nextStep": "Chọn 'Làm lại từ đầu' để thử lại câu hỏi về khoản phạt."
+        },
+        {
+          "id": "d3r-retry",
+          "type": "result",
+          "outcome": "retry",
+          "title": "Cần xác định lại căn cứ về lãi và phạt",
+          "summary": "Một lựa chọn chưa phản ánh đúng quy định về chậm thực hiện nghĩa vụ trả tiền và thỏa thuận phạt vi phạm.",
+          "explanation": "Kiểm tra mức lãi đã thỏa thuận theo Điều 306, điều kiện phạt tại Điều 300 và giới hạn 8% giá trị phần nghĩa vụ bị vi phạm theo Điều 301 Luật Thương mại 2005.",
+          "legalBasis": [
+            {
+              "article": "Điều 300, 301, 306 Luật Thương mại 2005",
+              "content": "Lãi chậm trả và phạt vi phạm hợp đồng thương mại."
+            }
+          ],
+          "remedies": [],
+          "nextStep": "Chọn 'Làm lại từ đầu' để thử lại."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": 1,
+      "title": "Phân tích trách nhiệm do giao hàng trễ",
+      "caseId": 1,
+      "topicId": 4,
+      "status": "published",
+      "maxScore": 10,
+      "allowLate": false,
+      "dueDate": "2027-01-05T23:59:00+07:00",
+      "createdAt": "2026-12-20T08:00:00+07:00",
+      "updatedAt": "2026-12-20T08:00:00+07:00",
+      "authorId": 2,
+      "description": "Công ty Minh Phát giao hàng trễ 12 ngày do thiếu nguyên liệu vì giá hạt điều thô tăng mạnh. Hãy phân tích trách nhiệm của Bên bán theo hợp đồng và BLDS 2015; Luật Thương mại 2005.",
+      "requirements": [
+        "Xác định hợp đồng có hiệu lực và nghĩa vụ bị vi phạm của Bên bán.",
+        "Lập luận vì sao thiếu nguyên liệu do giá tăng không phải là bất khả kháng.",
+        "Xác định các chế tài Bên mua có thể yêu cầu và trích dẫn căn cứ pháp lý.",
+        "Nêu rõ khoản tiền Bên bán phải chịu nếu các thiệt hại đều được chứng minh hợp lệ."
+      ],
+      "rubric": [
+        {
+          "criterion": "Xác định đúng hợp đồng có hiệu lực và hành vi vi phạm giao đúng hạn",
+          "points": 2.5
+        },
+        {
+          "criterion": "Phân tích đúng dấu hiệu bất khả kháng theo khoản 1 Điều 156 BLDS 2015",
+          "points": 2.5
+        },
+        {
+          "criterion": "Áp dụng đúng quy định về phạt vi phạm (Điều 418 BLDS; Điều 300, 301 LTM 2005)",
+          "points": 2.5
+        },
+        {
+          "criterion": "Áp dụng đúng quy định về bồi thường thiệt hại (Điều 419 BLDS; Điều 302 LTM 2005) và kết luận rõ ràng",
+          "points": 2.5
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Xác định giao dịch vô hiệu do bị lừa dối",
+      "caseId": 2,
+      "topicId": 2,
+      "status": "published",
+      "maxScore": 10,
+      "allowLate": false,
+      "dueDate": "2027-01-12T23:59:00+07:00",
+      "createdAt": "2026-12-22T08:00:00+07:00",
+      "updatedAt": "2026-12-22T08:00:00+07:00",
+      "authorId": 2,
+      "description": "Chị Nguyễn Thu Hà cố ý cam kết sai về tình trạng xe máy Honda SH khi bán cho anh Trần Văn Khoa. Anh Khoa yêu cầu Tòa án tuyên bố giao dịch vô hiệu. Hãy phân tích căn cứ vô hiệu, thời hiệu và hậu quả pháp lý.",
+      "requirements": [
+        "Chứng minh hành vi của chị Hà có đủ dấu hiệu lừa dối theo Điều 127 BLDS 2015.",
+        "Xác định điều kiện về thời hiệu yêu cầu Tòa án tuyên bố giao dịch vô hiệu (Điều 132 BLDS 2015).",
+        "Trình bày hậu quả pháp lý của giao dịch vô hiệu theo Điều 131 BLDS 2015.",
+        "Đưa ra hướng giải quyết cụ thể đối với xe máy, số tiền 85.000.000 đồng và thiệt hại của anh Khoa."
+      ],
+      "rubric": [
+        {
+          "criterion": "Phân tích đúng dấu hiệu lừa dối theo Điều 127 BLDS 2015",
+          "points": 3.0
+        },
+        {
+          "criterion": "Xác định đúng thời hiệu 02 năm kể từ ngày bên bị lừa dối biết hoặc phải biết",
+          "points": 2.0
+        },
+        {
+          "criterion": "Trình bày đúng hậu quả pháp lý theo Điều 131 BLDS 2015",
+          "points": 3.0
+        },
+        {
+          "criterion": "Kết luận rõ ràng, có căn cứ và vận dụng đúng vào tình huống",
+          "points": 2.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Tính lãi chậm trả và khoản phạt vi phạm",
+      "caseId": 3,
+      "topicId": 4,
+      "status": "closed",
+      "maxScore": 10,
+      "allowLate": false,
+      "dueDate": "2026-12-20T23:59:00+07:00",
+      "createdAt": "2026-12-08T08:00:00+07:00",
+      "updatedAt": "2026-12-21T08:00:00+07:00",
+      "authorId": 2,
+      "description": "Công ty Bình An nhận đủ 2 tấn cà phê nhân nhưng chậm thanh toán 60 ngày. Hãy phân tích nghĩa vụ trả lãi chậm trả, tính số tiền lãi cụ thể và xác định khoản phạt vi phạm. Quy ước 30 ngày/tháng cho phép tính minh họa.",
+      "requirements": [
+        "Xác định nghĩa vụ thanh toán và thời điểm Bên mua vi phạm nghĩa vụ.",
+        "Tính số tiền lãi chậm trả theo mức 1,5%/tháng trên số tiền 180.000.000 đồng trong 60 ngày.",
+        "Đối chiếu thỏa thuận lãi chậm trả với Điều 306 Luật Thương mại 2005 và phân biệt với quy định dân sự chung.",
+        "Xác định khoản phạt 5% có hiệu lực không và tổng số tiền Bên mua phải trả thêm."
+      ],
+      "rubric": [
+        {
+          "criterion": "Xác định đúng hành vi chậm thực hiện nghĩa vụ trả tiền",
+          "points": 2.0
+        },
+        {
+          "criterion": "Tính đúng lãi chậm trả: 180.000.000 × 1,5% × 2 tháng = 5.400.000 đồng",
+          "points": 3.0
+        },
+        {
+          "criterion": "Xác định đúng căn cứ và mức lãi thỏa thuận theo Điều 306 Luật Thương mại 2005",
+          "points": 2.0
+        },
+        {
+          "criterion": "Xác định đúng khoản phạt 5% (9.000.000 đồng) theo Điều 301 Luật Thương mại 2005 và tổng số tiền 14.400.000 đồng",
+          "points": 3.0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Bài tập tổng hợp: Hợp đồng dịch vụ thiết kế website",
+      "caseId": 4,
+      "topicId": 2,
+      "status": "draft",
+      "maxScore": 10,
+      "allowLate": true,
+      "dueDate": "2027-01-20T23:59:00+07:00",
+      "createdAt": "2026-12-25T09:00:00+07:00",
+      "updatedAt": "2026-12-25T09:00:00+07:00",
+      "authorId": 2,
+      "description": "Bản nháp bài tập tổng hợp về nghiệm thu và chất lượng dịch vụ thiết kế website. Giảng viên đang rà soát trước khi phát hành.",
+      "requirements": [
+        "Xác định hành vi vi phạm nghĩa vụ của bên cung cấp dịch vụ.",
+        "Đề xuất hướng khắc phục và chế tài phù hợp."
+      ],
+      "rubric": [
+        {
+          "criterion": "Xác định đúng nghĩa vụ bị vi phạm",
+          "points": 4.0
+        },
+        {
+          "criterion": "Đề xuất chế tài và hướng khắc phục hợp lý",
+          "points": 4.0
+        },
+        {
+          "criterion": "Trình bày rõ ràng, có căn cứ pháp lý",
+          "points": 2.0
+        }
+      ]
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "title": "Giao dịch dân sự vô hiệu",
+      "topicId": 2,
+      "difficulty": "Cơ bản",
+      "estimatedMinutes": 6,
+      "status": "published",
+      "updatedAt": "2026-12-18T09:00:00+07:00",
+      "authorId": 2,
+      "description": "Nhận diện các trường hợp giao dịch dân sự vô hiệu và hậu quả pháp lý theo BLDS 2015.",
+      "questions": [
+        {
+          "id": "q1-1",
+          "ruleId": 5,
+          "scenario": "Anh A (17 tuổi) tự mình bán chiếc xe máy trị giá 40.000.000 đồng cho anh B mà không có sự đồng ý của cha mẹ. Giao dịch không phục vụ nhu cầu sinh hoạt hằng ngày của A.",
+          "question": "Giao dịch này thuộc trường hợp nào?",
+          "options": [
+            "Có thể bị Tòa án tuyên vô hiệu theo yêu cầu của người đại diện theo pháp luật của A.",
+            "Đương nhiên vô hiệu, không cần bất kỳ yêu cầu nào.",
+            "Có hiệu lực vì A đã đủ 15 tuổi.",
+            "Vô hiệu do bị lừa dối."
+          ],
+          "correctIndex": 0,
+          "explanation": "Theo Điều 125 BLDS 2015, giao dịch dân sự do người chưa thành niên tự xác lập không đúng quy định về người đại diện có thể bị Tòa án tuyên vô hiệu theo yêu cầu của người đại diện theo pháp luật, trừ giao dịch phục vụ nhu cầu sinh hoạt hằng ngày phù hợp với lứa tuổi. Giao dịch bán xe 40 triệu đồng không thuộc ngoại lệ này."
+        },
+        {
+          "id": "q1-2",
+          "ruleId": 6,
+          "scenario": "Hợp đồng mua bán nhà ở phải được công chứng, chứng thực nhưng hai bên chỉ lập giấy viết tay. Bên mua đã thanh toán 2/3 giá trị hợp đồng và đã nhận nhà.",
+          "question": "Theo khoản 2 Điều 129 BLDS 2015, Tòa án có thể làm gì?",
+          "options": [
+            "Tuyên bố giao dịch vô hiệu và buộc các bên hoàn trả cho nhau.",
+            "Công nhận hiệu lực của giao dịch theo yêu cầu của một bên hoặc các bên.",
+            "Chuyển hợp đồng mua bán thành hợp đồng thuê nhà.",
+            "Phạt vi phạm 8% giá trị hợp đồng."
+          ],
+          "correctIndex": 1,
+          "explanation": "Khoản 2 Điều 129 BLDS 2015: giao dịch đã xác lập theo quy định phải bằng văn bản nhưng không đúng quy định về công chứng, chứng thực mà một bên hoặc các bên đã thực hiện ít nhất hai phần ba nghĩa vụ thì theo yêu cầu của một bên hoặc các bên, Tòa án ra quyết định công nhận hiệu lực của giao dịch đó."
+        },
+        {
+          "id": "q1-3",
+          "ruleId": 4,
+          "scenario": "B bán xe cho C và cố tình che giấu việc xe đã bị thủy kượng, đồng thời cam kết xe chưa từng ngập nước.",
+          "question": "Hành vi của B phù hợp với khái niệm nào sau đây?",
+          "options": [
+            "Đe dọa.",
+            "Lừa dối — hành vi cố ý làm cho bên kia hiểu sai lệch về đối tượng của giao dịch.",
+            "Vi phạm điều kiện về hình thức.",
+            "Bất khả kháng."
+          ],
+          "correctIndex": 1,
+          "explanation": "Điều 127 BLDS 2015: lừa dối là hành vi cố ý làm cho bên kia hiểu sai lệch về chủ thể, tính chất, nội dung hoặc đối tượng của giao dịch. Che giấu tình trạng xe đã ngập nước và cam kết sai về đối tượng giao dịch là hành vi lừa dối."
+        },
+        {
+          "id": "q1-4",
+          "ruleId": 7,
+          "scenario": "Một giao dịch dân sự bị Tòa án tuyên bố vô hiệu. Bên mua đã nhận tài sản và trả tiền; bên bán có lỗi gây thiệt hại cho bên mua.",
+          "question": "Hậu quả pháp lý nào đúng theo Điều 131 BLDS 2015?",
+          "options": [
+            "Giao dịch vẫn làm phát sinh quyền, nghĩa vụ cho đến khi bản án có hiệu lực.",
+            "Các bên khôi phục tình trạng ban đầu, hoàn trả cho nhau những gì đã nhận; bên có lỗi gây thiệt hại phải bồi thường.",
+            "Bên mua được giữ tài sản và không phải hoàn trả tiền.",
+            "Chỉ bên bán bị phạt hành chính, giao dịch vẫn có hiệu lực."
+          ],
+          "correctIndex": 1,
+          "explanation": "Điều 131 BLDS 2015: giao dịch dân sự vô hiệu không làm phát sinh, thay đổi, chấm dứt quyền, nghĩa vụ dân sự của các bên kể từ thời điểm giao dịch được xác lập. Khi giao dịch vô hiệu, các bên khôi phục tình trạng ban đầu, hoàn trả cho nhau những gì đã nhận; bên có lỗi gây thiệt hại phải bồi thường."
+        },
+        {
+          "id": "q1-5",
+          "ruleId": 4,
+          "scenario": "A ký hợp đồng bán xe cho B vì B đe dọa sẽ tung thông tin xấu về gia đình A nếu A không ký. A muốn tuyên bố giao dịch vô hiệu.",
+          "question": "Nhận định nào sau đây đúng?",
+          "options": [
+            "Giao dịch đương nhiên vô hiệu, A không cần yêu cầu Tòa án.",
+            "Giao dịch có thể bị vô hiệu theo yêu cầu của A do bị đe dọa.",
+            "Giao dịch chỉ vô hiệu nếu B đồng ý.",
+            "A phải chứng minh thiệt hại tài sản thì mới được tuyên vô hiệu."
+          ],
+          "correctIndex": 1,
+          "explanation": "Điều 127 BLDS 2015: giao dịch dân sự được xác lập do bị lừa dối hoặc bị đe dọa thì vô hiệu theo yêu cầu của bên bị lừa dối hoặc bên bị đe dọa. Đây không phải trường hợp đương nhiên vô hiệu; A cần yêu cầu Tòa án tuyên bố vô hiệu trong thời hiệu luật định."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Trách nhiệm do vi phạm hợp đồng",
+      "topicId": 4,
+      "difficulty": "Trung bình",
+      "estimatedMinutes": 7,
+      "status": "published",
+      "updatedAt": "2026-12-19T09:00:00+07:00",
+      "authorId": 2,
+      "description": "Luyện tập bất khả kháng, phạt vi phạm, bồi thường thiệt hại và lãi chậm trả trong hợp đồng.",
+      "questions": [
+        {
+          "id": "q2-1",
+          "ruleId": 20,
+          "scenario": "Bên bán giao hàng trễ và cho rằng mình gặp 'bất khả kháng' vì nhà cung cấp nguyên liệu tăng giá.",
+          "question": "Điều kiện nào đúng nhất để một sự kiện được coi là bất khả kháng theo khoản 1 Điều 156 BLDS 2015?",
+          "options": [
+            "Sự kiện xảy ra ngoài ý muốn của bên có nghĩa vụ.",
+            "Sự kiện xảy ra một cách khách quan, không thể lường trước và không thể khắc phục được dù đã áp dụng mọi biện pháp cần thiết và khả năng cho phép.",
+            "Sự kiện làm bên có nghĩa vụ bị thiệt hại về tài chính.",
+            "Mọi biến động giá cả trên thị trường."
+          ],
+          "correctIndex": 1,
+          "explanation": "Khoản 1 Điều 156 BLDS 2015 định nghĩa: bất khả kháng là sự kiện xảy ra một cách khách quan, không thể lường trước và không thể khắc phục được mặc dù đã áp dụng mọi biện pháp cần thiết và khả năng cho phép. Thiếu nguyên liệu do giá tăng thông thường không đáp ứng đủ các dấu hiệu này."
+        },
+        {
+          "id": "q2-2",
+          "ruleId": 11,
+          "scenario": "Hai cá nhân giao kết hợp đồng mua bán dân sự, chỉ thỏa thuận phạt 5% khi giao trễ và không thỏa thuận áp dụng đồng thời phạt và bồi thường. Bên bán giao hàng trễ, không thuộc trường hợp miễn trách nhiệm.",
+          "question": "Theo khoản 3 Điều 418 BLDS 2015, Bên bán phải chịu khoản nào?",
+          "options": [
+            "Chỉ phải chịu phạt vi phạm 5%.",
+            "Vừa chịu phạt vi phạm 5% vừa bồi thường toàn bộ thiệt hại.",
+            "Chỉ phải bồi thường thiệt hại, không chịu phạt.",
+            "Không phải chịu khoản nào nếu chưa có thiệt hại."
+          ],
+          "correctIndex": 0,
+          "explanation": "Khoản 3 Điều 418 BLDS 2015: trường hợp các bên có thỏa thuận về phạt vi phạm nhưng không có thỏa thuận về việc vừa phải chịu phạt vi phạm vừa phải bồi thường thiệt hại thì bên vi phạm chỉ phải chịu phạt vi phạm. Với hợp đồng thương mại, cần xem quy định riêng tại Điều 307 Luật Thương mại 2005."
+        },
+        {
+          "id": "q2-3",
+          "ruleId": 18,
+          "scenario": "Hai công ty ký hợp đồng mua bán hàng hóa (hợp đồng thương mại) và thỏa thuận mức phạt vi phạm 12% giá trị phần nghĩa vụ hợp đồng bị vi phạm.",
+          "question": "Theo Điều 301 Luật Thương mại 2005, tổng mức phạt trong tình huống mua bán này tối đa bằng bao nhiêu phần trăm giá trị phần nghĩa vụ bị vi phạm?",
+          "options": [
+            "5%",
+            "8%",
+            "10%",
+            "20%"
+          ],
+          "correctIndex": 1,
+          "explanation": "Điều 301 Luật Thương mại 2005: mức phạt vi phạm do các bên thỏa thuận nhưng tổng mức phạt vi phạm không được vượt quá 8% giá trị phần nghĩa vụ hợp đồng bị vi phạm. Thỏa thuận 12% vượt giới hạn này."
+        },
+        {
+          "id": "q2-4",
+          "ruleId": 9,
+          "scenario": "Trong hợp đồng dân sự không chịu quy định chuyên ngành khác, bên có nghĩa vụ chậm trả 500.000.000 đồng trong 30 ngày. Hai bên thỏa thuận lãi chậm trả 1,5%/tháng.",
+          "question": "Mức lãi suất thỏa thuận này có phù hợp giới hạn pháp luật không?",
+          "options": [
+            "Không, vì mọi thỏa thuận lãi suất đều phải bằng 10%/năm.",
+            "Có, vì 1,5%/tháng tương đương 18%/năm, không vượt quá 20%/năm theo khoản 1 Điều 468 BLDS 2015.",
+            "Không, vì lãi suất chậm trả tối đa là 10%/năm.",
+            "Có, vì các bên được tự do thỏa thuận lãi suất không giới hạn."
+          ],
+          "correctIndex": 1,
+          "explanation": "Khoản 2 Điều 357 và khoản 1 Điều 468 BLDS 2015: lãi suất thỏa thuận do chậm trả tiền không được vượt quá 20%/năm của khoản tiền chậm trả. 1,5%/tháng = 18%/năm nên phù hợp."
+        },
+        {
+          "id": "q2-5",
+          "ruleId": 12,
+          "scenario": "Bên bán giao hàng trễ 12 ngày. Bên mua phải mua hàng thay thế với giá cao hơn 32.000.000 đồng và bị đối tác bán lẻ phạt 15.000.000 đồng vì giao hàng cho khách trễ; các khoản này đều có hóa đơn, chứng từ hợp lệ.",
+          "question": "Theo Điều 419 BLDS 2015 và Điều 302 Luật Thương mại 2005, Bên mua có thể yêu cầu bồi thường khoản nào?",
+          "options": [
+            "Chỉ khoản chênh lệch giá 32.000.000 đồng.",
+            "Chỉ khoản tiền phạt đối tác 15.000.000 đồng.",
+            "Cả khoản chênh lệch giá mua hàng thay thế và tiền phạt đối tác nếu chứng minh được là thiệt hại thực tế, hợp lý do vi phạm gây ra.",
+            "Không khoản nào vì Bên mua vẫn nhận được hàng."
+          ],
+          "correctIndex": 2,
+          "explanation": "Bên mua cần chứng minh tổn thất thực tế, trực tiếp và mối quan hệ nhân quả với việc giao trễ. Chi phí mua hàng thay thế và khoản phạt phải trả cho đối tác có thể được xem xét nếu có đủ chứng cứ, đã hạn chế tổn thất và không tính trùng. Xem Điều 302–305 Luật Thương mại và Điều 419 BLDS."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Hệ thống pháp luật Việt Nam",
+      "topicId": 5,
+      "difficulty": "Cơ bản",
+      "estimatedMinutes": 5,
+      "status": "published",
+      "updatedAt": "2026-12-16T09:00:00+07:00",
+      "authorId": 2,
+      "description": "Phân biệt Luật công – Luật tư và nhận diện các ngành luật chủ yếu trong hệ thống pháp luật Việt Nam.",
+      "questions": [
+        {
+          "id": "q3-1",
+          "ruleId": null,
+          "scenario": "Khi phân loại các ngành luật thành Luật công và Luật tư, cần dựa trên những tiêu chí cơ bản nào?",
+          "question": "Chọn phương án mô tả đúng nhất.",
+          "options": [
+            "Số lượng điều luật trong mỗi ngành luật.",
+            "Quan hệ giữa các chủ thể và phương pháp điều chỉnh (quyền uy – phục tùng hay bình đẳng, tự thỏa thuận).",
+            "Cơ quan ban hành văn bản là Quốc hội hay Chính phủ.",
+            "Mức độ phổ biến của ngành luật trong đời sống."
+          ],
+          "correctIndex": 1,
+          "explanation": "Luật công điều chỉnh quan hệ giữa nhà nước với công dân, tổ chức hoặc giữa các cơ quan nhà nước, mang tính quyền uy – phục tùng. Luật tư điều chỉnh quan hệ giữa các chủ thể bình đẳng về địa vị pháp lý, dựa trên nguyên tắc tự do thỏa thuận."
+        },
+        {
+          "id": "q3-2",
+          "ruleId": null,
+          "scenario": "Trong các ngành luật sau, ngành nào thuộc nhóm Luật công?",
+          "question": "Chọn một đáp án.",
+          "options": [
+            "Luật Dân sự",
+            "Luật Thương mại",
+            "Luật Hành chính",
+            "Luật Hôn nhân và Gia đình"
+          ],
+          "correctIndex": 2,
+          "explanation": "Luật Hành chính điều chỉnh quan hệ quản lý nhà nước, mang tính quyền uy – phục tùng nên thuộc Luật công. Luật Dân sự, Luật Thương mại, Luật Hôn nhân và Gia đình thuộc nhóm Luật tư."
+        },
+        {
+          "id": "q3-3",
+          "ruleId": null,
+          "scenario": "Công ty X và Công ty Y bình đẳng về địa vị pháp lý, tự do thương lượng và ký hợp đồng mua bán 10 tấn cà phê.",
+          "question": "Quan hệ hợp đồng này chủ yếu chịu sự điều chỉnh của ngành luật nào?",
+          "options": [
+            "Luật Hình sự",
+            "Luật Thương mại",
+            "Luật Hiến pháp",
+            "Luật Tố tụng hình sự"
+          ],
+          "correctIndex": 1,
+          "explanation": "Quan hệ mua bán hàng hóa giữa các thương nhân nhằm mục đích sinh lợi chủ yếu do Luật Thương mại điều chỉnh — một ngành luật thuộc nhóm Luật tư. Nếu có tranh chấp, các bên cũng có thể áp dụng các quy định chung của BLDS 2015."
+        },
+        {
+          "id": "q3-4",
+          "ruleId": null,
+          "scenario": "Một văn bản quy phạm pháp luật có nội dung trái với Hiến pháp.",
+          "question": "Theo hệ thống pháp luật Việt Nam, văn bản nào có hiệu lực pháp lý cao nhất?",
+          "options": [
+            "Bộ luật Dân sự",
+            "Hiến pháp",
+            "Nghị định của Chính phủ",
+            "Thông tư của Bộ trưởng"
+          ],
+          "correctIndex": 1,
+          "explanation": "Hiến pháp là luật cơ bản của nước Cộng hòa xã hội chủ nghĩa Việt Nam, có hiệu lực pháp lý cao nhất. Mọi văn bản quy phạm pháp luật khác phải phù hợp với Hiến pháp."
+        },
+        {
+          "id": "q3-5",
+          "ruleId": null,
+          "scenario": "Một sinh viên cho rằng: 'Luật công chỉ điều chỉnh quan hệ giữa các cơ quan nhà nước với nhau'.",
+          "question": "Nhận định nào sau đây đúng nhất về Luật công?",
+          "options": [
+            "Luật công chỉ điều chỉnh quan hệ giữa các cơ quan nhà nước với nhau.",
+            "Luật công điều chỉnh quan hệ có sự tham gia của nhà nước với tư cách chủ thể công quyền, mang tính quyền uy – phục tùng.",
+            "Luật công điều chỉnh quan hệ giữa các doanh nghiệp bình đẳng với nhau.",
+            "Luật công chỉ gồm Luật Hình sự."
+          ],
+          "correctIndex": 1,
+          "explanation": "Luật công điều chỉnh quan hệ giữa nhà nước với công dân, tổ chức hoặc giữa các cơ quan nhà nước, trong đó nhà nước tham gia với tư cách chủ thể công quyền và áp dụng phương pháp quyền uy – phục tùng. Luật công gồm nhiều ngành như Hiến pháp, Hành chính, Hình sự, Tố tụng, Tài chính..."
+        }
+      ]
+    }
+  ],
+  "submissions": [
+    {
+      "id": 1,
+      "exerciseId": 1,
+      "studentId": 3,
+      "status": "graded",
+      "score": 8.5,
+      "late": false,
+      "submittedAt": "2026-12-22T20:15:00+07:00",
+      "gradedAt": "2026-12-24T10:30:00+07:00",
+      "gradedBy": 2,
+      "updatedAt": "2026-12-24T10:30:00+07:00",
+      "feedback": "Lập luận tốt, xác định đúng hành vi vi phạm và căn cứ pháp lý. Phần bất khả kháng cần phân tích rõ hơn yếu tố 'không thể lường trước' và 'không thể khắc phục'. Khoản bồi thường nên nêu rõ yêu cầu chứng minh thiệt hại thực tế, hợp lý. Điểm: 8.5/10.",
+      "content": "1. Tóm tắt sự kiện pháp lý:\nNgày 01/8/2026, Công ty Minh Phát (Bên bán) ký hợp đồng bán 500 kg hạt điều loại A cho Công ty An Lộc (Bên mua), hạn giao hàng là ngày 15/8/2026. Bên mua đã tạm ứng đúng hạn. Do thiếu nguyên liệu vì giá hạt điều thô tăng mạnh, Bên bán chỉ giao hàng vào ngày 27/8/2026, trễ 12 ngày. Hợp đồng có thỏa thuận phạt vi phạm 5% giá trị phần nghĩa vụ bị vi phạm và bồi thường thiệt hại thực tế, không loại trừ nhau.\n\n2. Vấn đề pháp lý cần giải quyết:\nBên bán có vi phạm nghĩa vụ giao hàng đúng hạn không? Thiếu nguyên liệu do giá tăng có phải là bất khả kháng để miễn trách nhiệm không? Bên mua có thể yêu cầu đồng thời phạt vi phạm và bồi thường thiệt hại không?\n\n3. Căn cứ pháp lý và lập luận:\nHợp đồng được giao kết giữa hai công ty có đủ năng lực chủ thể, hoàn toàn tự nguyện, nội dung hợp pháp và được lập thành văn bản nên có hiệu lực theo Điều 117 BLDS 2015. Theo Điều 1 hợp đồng và Điều 351 BLDS 2015, Bên bán phải giao hàng đúng hạn; việc giao ngày 27/8/2026 là thực hiện không đúng nghĩa vụ. Về bất khả kháng, khoản 1 Điều 156 BLDS 2015 yêu cầu sự kiện khách quan, không thể lường trước và không thể khắc phục dù đã áp dụng mọi biện pháp cần thiết. Thiếu nguyên liệu do giá tăng là rủi ro kinh doanh thông thường, có thể dự phòng hoặc tìm nguồn thay thế, nên không được miễn trách nhiệm. Về chế tài, Điều 418 BLDS 2015 cho phép các bên thỏa thuận vừa phạt vi phạm vừa bồi thường thiệt hại; hợp đồng đã quy định rõ. Mức phạt 5% không vượt quá 8% giá trị phần nghĩa vụ bị vi phạm theo Điều 301 Luật Thương mại 2005. Bên bán phải bồi thường thiệt hại thực tế, hợp lý theo Điều 419 BLDS 2015 và Điều 302 Luật Thương mại 2005.\n\n4. Kết luận:\nBên bán phải chịu trách nhiệm do vi phạm nghĩa vụ giao hàng đúng hạn. Bên bán không được miễn trách nhiệm vì không có bất khả kháng. Bên mua có thể yêu cầu Bên bán trả khoản phạt 5% giá trị phần nghĩa vụ bị vi phạm và bồi thường 32.000.000 đồng chênh lệch giá mua hàng thay thế cùng 15.000.000 đồng tiền phạt đối tác nếu chứng minh được các thiệt hại này là thực tế, hợp lý."
+    },
+    {
+      "id": 2,
+      "exerciseId": 2,
+      "studentId": 3,
+      "status": "draft",
+      "score": null,
+      "late": false,
+      "submittedAt": null,
+      "gradedAt": null,
+      "gradedBy": null,
+      "updatedAt": "2026-12-25T21:10:00+07:00",
+      "feedback": "",
+      "content": "1. Tóm tắt sự kiện pháp lý:\nAnh Trần Văn Khoa mua xe máy Honda SH 2022 của chị Nguyễn Thu Hà với giá 85.000.000 đồng. Chị Hà cam kết xe nguyên bản, động cơ nguyên zin nhưng thực tế xe đã thay động cơ và tua đồng hồ. Một tháng sau anh Khoa phát hiện và yêu cầu Tòa án tuyên bố giao dịch vô hiệu.\n\n2. Vấn đề pháp lý cần giải quyết:\nGiao dịch có bị vô hiệu do bị lừa dối không? Yêu cầu của anh Khoa có đúng thời hiệu không?\n\n3. Căn cứ pháp lý và lập luận:\nChị Hà đã cố ý cam kết sai sự thật về tình trạng xe để anh Khoa tin tưởng giao kết, đây là hành vi lừa dối theo Điều 127 BLDS 2015. (Đang tiếp tục phân tích thời hiệu theo Điều 132 và hậu quả pháp lý theo Điều 131 BLDS 2015.)\n\n4. Kết luận:\n"
+    },
+    {
+      "id": 3,
+      "exerciseId": 3,
+      "studentId": 3,
+      "status": "submitted",
+      "score": null,
+      "late": false,
+      "submittedAt": "2026-12-19T22:05:00+07:00",
+      "gradedAt": null,
+      "gradedBy": null,
+      "updatedAt": "2026-12-19T22:05:00+07:00",
+      "feedback": "",
+      "content": "1. Tóm tắt sự kiện pháp lý:\nCông ty CP Đại Việt giao đủ 2 tấn cà phê nhân cho Công ty TNHH Bình An theo hợp đồng trị giá 180.000.000 đồng. Hợp đồng quy định Bên mua thanh toán trong 15 ngày kể từ ngày nhận hàng. Bên mua thanh toán sau 75 ngày, tức chậm 60 ngày so với thời hạn. Hợp đồng có thỏa thuận lãi chậm trả 1,5%/tháng và phạt vi phạm 5% giá trị phần nghĩa vụ bị vi phạm.\n\n2. Vấn đề pháp lý cần giải quyết:\nBên mua có phải trả lãi chậm trả không? Mức lãi 1,5%/tháng có hợp pháp không? Khoản phạt 5% có được áp dụng cùng lãi chậm trả không?\n\n3. Căn cứ pháp lý và lập luận:\nTheo Điều 2 hợp đồng và Điều 351 BLDS 2015, Bên mua có nghĩa vụ thanh toán đúng hạn 15 ngày. Việc thanh toán sau 75 ngày là chậm thực hiện nghĩa vụ trả tiền. Khoản 1 Điều 357 BLDS 2015 quy định bên chậm trả tiền phải trả lãi trên số tiền chậm trả tương ứng thời gian chậm trả. Lãi suất thỏa thuận 1,5%/tháng tương đương 18%/năm, không vượt quá 20%/năm theo khoản 1 Điều 468 BLDS 2015 nên được áp dụng. Số tiền lãi là: 180.000.000 × 1,5% × 2 tháng = 5.400.000 đồng. Ngoài ra, khoản phạt vi phạm 5% đã được thỏa thuận và Bên mua vi phạm nghĩa vụ thanh toán; mức phạt 5% không vượt quá 8% giá trị phần nghĩa vụ bị vi phạm theo Điều 301 Luật Thương mại 2005 nên có hiệu lực. Khoản phạt là 180.000.000 × 5% = 9.000.000 đồng.\n\n4. Kết luận:\nBên mua phải trả lãi chậm trả 5.400.000 đồng và tiền phạt vi phạm 9.000.000 đồng, tổng cộng 14.400.000 đồng ngoài tiền hàng. Khoản phạt và lãi chậm trả không loại trừ nhau vì phát sinh từ các căn cứ khác nhau theo Điều 357, 418 BLDS 2015 và Điều 300, 301 Luật Thương mại 2005."
+    },
+    {
+      "id": 4,
+      "exerciseId": 1,
+      "studentId": 4,
+      "status": "submitted",
+      "score": null,
+      "late": false,
+      "submittedAt": "2026-12-23T09:12:00+07:00",
+      "gradedAt": null,
+      "gradedBy": null,
+      "updatedAt": "2026-12-23T09:12:00+07:00",
+      "feedback": "",
+      "content": "1. Tóm tắt sự kiện pháp lý:\nBên bán Minh Phát ký hợp đồng giao 500 kg hạt điều cho Bên mua An Lộc chậm nhất ngày 15/8/2026 nhưng thực tế giao ngày 27/8/2026. Nguyên nhân là thiếu nguyên liệu do giá hạt điều thô tăng mạnh. Hợp đồng có thỏa thuận phạt vi phạm 5% và bồi thường thiệt hại thực tế.\n\n2. Vấn đề pháp lý cần giải quyết:\nBên bán có vi phạm nghĩa vụ không và có được miễn trách nhiệm do bất khả kháng không?\n\n3. Căn cứ pháp lý và lập luận:\nHợp đồng có hiệu lực theo Điều 117 BLDS 2015 vì hai bên có đủ năng lực, tự nguyện, nội dung hợp pháp. Bên bán giao trễ 12 ngày nên thực hiện không đúng nghĩa vụ theo Điều 351 BLDS 2015. Về bất khả kháng, khoản 1 Điều 156 yêu cầu sự kiện khách quan, không thể lường trước và không thể khắc phục. Việc giá nguyên liệu tăng là biến động thị trường mà doanh nghiệp có thể lường trước và dự phòng nên không phải bất khả kháng. Bên bán không được miễn trách nhiệm. Về chế tài, hợp đồng có thỏa thuận phạt 5% và bồi thường nên Bên mua có thể yêu cầu cả hai theo Điều 418, 419 BLDS 2015; mức phạt 5% phù hợp giới hạn 8% theo Luật Thương mại 2005.\n\n4. Kết luận:\nBên bán phải chịu phạt vi phạm 5% giá trị phần nghĩa vụ bị vi phạm và bồi thường các thiệt hại thực tế đã chứng minh."
+    },
+    {
+      "id": 5,
+      "exerciseId": 2,
+      "studentId": 4,
+      "status": "draft",
+      "score": null,
+      "late": false,
+      "submittedAt": null,
+      "gradedAt": null,
+      "gradedBy": null,
+      "updatedAt": "2026-12-25T14:40:00+07:00",
+      "feedback": "",
+      "content": "Mở bài: Xác định quan hệ hợp đồng mua bán xe máy giữa anh Trần Văn Khoa và chị Nguyễn Thu Hà. Nêu vấn đề: giao dịch được xác lập do bị lừa dối về tình trạng xe. (Phần lập luận về Điều 127, 131, 132 BLDS 2015 đang hoàn thiện.)"
+    },
+    {
+      "id": 6,
+      "exerciseId": 1,
+      "studentId": 5,
+      "status": "graded",
+      "score": 7.5,
+      "late": false,
+      "submittedAt": "2026-12-21T16:30:00+07:00",
+      "gradedAt": "2026-12-23T14:20:00+07:00",
+      "gradedBy": 2,
+      "updatedAt": "2026-12-23T14:20:00+07:00",
+      "feedback": "Xác định đúng hành vi vi phạm và các chế tài. Phần phân tích bất khả kháng còn ngắn, chưa làm rõ vì sao biến động giá không đáp ứng đủ ba dấu hiệu. Cần nêu rõ căn cứ pháp lý cho từng kết luận. Điểm: 7.5/10.",
+      "content": "1. Tóm tắt sự kiện pháp lý:\nBên bán giao hàng ngày 27/8/2026 thay vì ngày 15/8/2026 vì thiếu nguyên liệu do giá tăng. Hợp đồng quy định phạt vi phạm 5% và bồi thường thiệt hại thực tế.\n\n2. Vấn đề pháp lý cần giải quyết:\nTrách nhiệm của Bên bán khi giao hàng trễ và lập luận bất khả kháng.\n\n3. Căn cứ pháp lý và lập luận:\nHợp đồng có hiệu lực và Bên bán đã vi phạm nghĩa vụ giao hàng đúng hạn theo Điều 351 BLDS 2015 vì giao trễ 12 ngày. Bên bán cho rằng thiếu nguyên liệu là bất khả kháng nhưng không chứng minh được sự kiện khách quan, không thể lường trước, không thể khắc phục. Do đó Bên bán vẫn phải chịu trách nhiệm. Hợp đồng có thỏa thuận phạt 5% và bồi thường thiệt hại; mức phạt 5% không trái giới hạn 8% theo Điều 301 Luật Thương mại 2005. Bên bán phải chịu phạt theo Điều 418 BLDS 2015 và bồi thường theo Điều 419 BLDS 2015.\n\n4. Kết luận:\nBên bán phải trả khoản phạt 5% và bồi thường thiệt hại thực tế cho Bên mua."
+    },
+    {
+      "id": 7,
+      "exerciseId": 2,
+      "studentId": 5,
+      "status": "submitted",
+      "score": null,
+      "late": false,
+      "submittedAt": "2026-12-24T20:05:00+07:00",
+      "gradedAt": null,
+      "gradedBy": null,
+      "updatedAt": "2026-12-24T20:05:00+07:00",
+      "feedback": "",
+      "content": "1. Tóm tắt sự kiện pháp lý:\nAnh Khoa mua xe Honda SH của chị Hà giá 85.000.000 đồng. Chị Hà biết xe đã thay động cơ, tua đồng hồ nhưng cố ý cam kết xe nguyên bản. Sau một tháng anh Khoa phát hiện và yêu cầu Tòa án tuyên bố giao dịch vô hiệu trong thời hạn 02 năm.\n\n2. Vấn đề pháp lý cần giải quyết:\nGiao dịch có bị vô hiệu do bị lừa dối không và hậu quả pháp lý là gì?\n\n3. Căn cứ pháp lý và lập luận:\nTheo Điều 127 BLDS 2015, lừa dối là hành vi cố ý làm cho bên kia hiểu sai lệch về chủ thể, tính chất, nội dung hoặc đối tượng của giao dịch. Chị Hà cố ý cam kết sai về tình trạng xe, làm anh Khoa hiểu sai về đối tượng giao dịch nên giao dịch được xác lập do bị lừa dối. Giao dịch này vô hiệu theo yêu cầu của bên bị lừa dối. Theo Điều 132 BLDS 2015, thời hiệu yêu cầu là 02 năm kể từ ngày anh Khoa biết hoặc phải biết bị lừa dối, nên yêu cầu của anh Khoa còn trong thời hiệu. Theo Điều 131 BLDS 2015, giao dịch vô hiệu không làm phát sinh quyền, nghĩa vụ kể từ thời điểm xác lập; các bên khôi phục tình trạng ban đầu, hoàn trả cho nhau những gì đã nhận; bên có lỗi gây thiệt hại phải bồi thường.\n\n4. Kết luận:\nTòa án có thể tuyên bố giao dịch vô hiệu theo yêu cầu của anh Khoa. Anh Khoa hoàn trả xe, chị Hà hoàn trả 85.000.000 đồng và bồi thường thiệt hại thực tế, hợp lý do lỗi của mình gây ra."
+    },
+    {
+      "id": 8,
+      "exerciseId": 3,
+      "studentId": 5,
+      "status": "submitted",
+      "score": null,
+      "late": false,
+      "submittedAt": "2026-12-20T10:00:00+07:00",
+      "gradedAt": null,
+      "gradedBy": null,
+      "updatedAt": "2026-12-20T10:00:00+07:00",
+      "feedback": "",
+      "content": "1. Tóm tắt sự kiện pháp lý:\nBên mua nhận đủ hàng nhưng thanh toán sau 75 ngày thay vì 15 ngày, chậm 60 ngày. Hợp đồng quy định lãi chậm trả 1,5%/tháng và phạt 5% giá trị phần nghĩa vụ bị vi phạm. Giá trị hợp đồng là 180.000.000 đồng.\n\n2. Vấn đề pháp lý cần giải quyết:\nXác định lãi chậm trả, tính số tiền lãi và khoản phạt vi phạm.\n\n3. Căn cứ pháp lý và lập luận:\nBên mua vi phạm nghĩa vụ thanh toán đúng hạn theo Điều 351 BLDS 2015. Theo Điều 357 BLDS 2015, bên chậm trả tiền phải trả lãi trên số tiền chậm trả tương ứng với thời gian chậm trả. Lãi suất 1,5%/tháng = 18%/năm, thấp hơn giới hạn 20%/năm tại khoản 1 Điều 468 BLDS 2015 nên hợp pháp. Tiền lãi = 180.000.000 × 1,5% × 2 tháng = 5.400.000 đồng. Hợp đồng thương mại có thỏa thuận phạt 5%; mức này không vượt quá 8% giá trị phần nghĩa vụ bị vi phạm theo Điều 301 Luật Thương mại 2005 nên khoản phạt có hiệu lực. Tiền phạt = 180.000.000 × 5% = 9.000.000 đồng.\n\n4. Kết luận:\nBên mua phải trả thêm tổng cộng 14.400.000 đồng, gồm 5.400.000 đồng lãi chậm trả và 9.000.000 đồng tiền phạt vi phạm."
+    },
+    {
+      "id": 9,
+      "exerciseId": 1,
+      "studentId": 6,
+      "status": "graded",
+      "score": 9.0,
+      "late": false,
+      "submittedAt": "2026-12-21T10:20:00+07:00",
+      "gradedAt": "2026-12-22T11:00:00+07:00",
+      "gradedBy": 2,
+      "updatedAt": "2026-12-22T11:00:00+07:00",
+      "feedback": "Bài làm rất tốt, lập luận chặt chẽ, trích dẫn đúng điều luật và vận dụng tốt vào tình huống. Cần lưu ý làm rõ hơn yêu cầu chứng minh thiệt hại thực tế, hợp lý đối với khoản tiền phạt đối tác. Điểm: 9.0/10.",
+      "content": "1. Tóm tắt sự kiện pháp lý:\nCông ty Minh Phát (Bên bán) ký hợp đồng bán 500 kg hạt điều loại A cho Công ty An Lộc (Bên mua), hạn giao hàng ngày 15/8/2026. Bên mua tạm ứng đúng hạn. Do thiếu nguyên liệu vì giá hạt điều thô tăng mạnh, Bên bán giao ngày 27/8/2026, trễ 12 ngày. Hợp đồng quy định phạt vi phạm 5% giá trị phần nghĩa vụ bị vi phạm và bồi thường thiệt hại thực tế, không loại trừ nhau.\n\n2. Vấn đề pháp lý cần giải quyết:\nTrách nhiệm của Bên bán do giao hàng trễ; hiệu lực của lập luận bất khả kháng; các khoản Bên mua có thể yêu cầu.\n\n3. Căn cứ pháp lý và lập luận:\nThứ nhất, hợp đồng có hiệu lực theo Điều 117 BLDS 2015 vì chủ thể có năng lực, tự nguyện, mục đích và nội dung hợp pháp. Bên bán có nghĩa vụ giao hàng đúng hạn theo Điều 1 hợp đồng. Việc giao hàng ngày 27/8/2026 là thực hiện không đúng nghĩa vụ theo Điều 351 BLDS 2015. Thứ hai, khoản 1 Điều 156 BLDS 2015 quy định bất khả kháng phải là sự kiện khách quan, không thể lường trước và không thể khắc phục dù đã áp dụng mọi biện pháp cần thiết và khả năng cho phép. Thiếu nguyên liệu do giá tăng là biến động thị trường doanh nghiệp có thể lường trước, dự phòng và tìm nguồn thay thế nên không phải bất khả kháng; Bên bán không được miễn trách nhiệm. Thứ ba, theo Điều 418 BLDS 2015 các bên có thể thỏa thuận vừa phạt vi phạm vừa bồi thường thiệt hại. Hợp đồng quy định phạt 5% và không loại trừ bồi thường; mức phạt 5% không vượt quá 8% giá trị phần nghĩa vụ bị vi phạm theo Điều 301 Luật Thương mại 2005. Theo Điều 419 BLDS 2015 và Điều 302 Luật Thương mại 2005, Bên bán phải bồi thường toàn bộ thiệt hại thực tế, hợp lý gồm chênh lệch giá mua hàng thay thế và tiền phạt đối tác mà Bên mua phải chịu.\n\n4. Kết luận:\nBên bán phải chịu phạt vi phạm 5% giá trị phần nghĩa vụ bị vi phạm và bồi thường 47.000.000 đồng thiệt hại thực tế nếu Bên mua chứng minh hợp lệ. Bên bán không được miễn trách nhiệm do không có bất khả kháng."
+    },
+    {
+      "id": 10,
+      "exerciseId": 2,
+      "studentId": 6,
+      "status": "graded",
+      "score": 8.0,
+      "late": false,
+      "submittedAt": "2026-12-23T15:10:00+07:00",
+      "gradedAt": "2026-12-24T16:00:00+07:00",
+      "gradedBy": 2,
+      "updatedAt": "2026-12-24T16:00:00+07:00",
+      "feedback": "Phân tích đúng dấu hiệu lừa dối và hậu quả pháp lý. Phần thời hiệu cần nêu rõ mốc 'kể từ ngày bên bị lừa dối biết hoặc phải biết' và giải thích vì sao yêu cầu của anh Khoa phù hợp. Điểm: 8.0/10.",
+      "content": "1. Tóm tắt sự kiện pháp lý:\nAnh Trần Văn Khoa mua xe Honda SH 2022 của chị Nguyễn Thu Hà giá 85.000.000 đồng. Chị Hà cam kết xe nguyên bản, động cơ nguyên zin nhưng thực tế xe đã thay động cơ và tua đồng hồ. Sau một tháng anh Khoa phát hiện và yêu cầu Tòa án tuyên bố giao dịch vô hiệu trong thời hạn 02 năm. Chi phí sửa chữa để đưa xe về tình trạng cam kết là 18.000.000 đồng.\n\n2. Vấn đề pháp lý cần giải quyết:\nGiao dịch mua bán xe có bị vô hiệu do bị lừa dối không? Thời hiệu yêu cầu và hậu quả pháp lý?\n\n3. Căn cứ pháp lý và lập luận:\nTheo Điều 127 BLDS 2015, lừa dối là hành vi cố ý làm cho bên kia hiểu sai lệch về chủ thể, tính chất, nội dung hoặc đối tượng của giao dịch. Chị Hà biết rõ xe đã thay động cơ, tua đồng hồ nhưng vẫn cố ý cam kết sai sự thật, khiến anh Khoa hiểu sai về tình trạng xe là đối tượng giao dịch. Do đó giao dịch được xác lập do bị lừa dối và có thể bị Tòa án tuyên vô hiệu theo yêu cầu của anh Khoa (Điều 127). Về thời hiệu, Điều 132 BLDS 2015 quy định thời hiệu yêu cầu Tòa án tuyên bố giao dịch vô hiệu do bị lừa dối là 02 năm kể từ ngày bên bị lừa dối biết hoặc phải biết. Anh Khoa yêu cầu trong thời hạn 02 năm kể từ ngày biết bị lừa dối nên đúng thời hiệu. Theo Điều 131 BLDS 2015, giao dịch vô hiệu không làm phát sinh, thay đổi, chấm dứt quyền, nghĩa vụ kể từ thời điểm xác lập; các bên khôi phục tình trạng ban đầu, hoàn trả cho nhau những gì đã nhận; bên có lỗi gây thiệt hại phải bồi thường.\n\n4. Kết luận:\nAnh Khoa hoàn trả xe, chị Hà hoàn trả 85.000.000 đồng và bồi thường thiệt hại thực tế, hợp lý do lỗi gây ra. Chi phí sửa chữa 18.000.000 đồng có thể được xem xét nếu chứng minh được là thiệt hại thực tế, hợp lý."
+    },
+    {
+      "id": 11,
+      "exerciseId": 3,
+      "studentId": 6,
+      "status": "submitted",
+      "score": null,
+      "late": false,
+      "submittedAt": "2026-12-19T11:25:00+07:00",
+      "gradedAt": null,
+      "gradedBy": null,
+      "updatedAt": "2026-12-19T11:25:00+07:00",
+      "feedback": "",
+      "content": "1. Tóm tắt sự kiện pháp lý:\nCông ty Bình An nhận đủ 2 tấn cà phê nhân trị giá 180.000.000 đồng nhưng thanh toán sau 75 ngày, chậm 60 ngày so với thời hạn 15 ngày. Hợp đồng quy định lãi chậm trả 1,5%/tháng và phạt vi phạm 5% giá trị phần nghĩa vụ bị vi phạm.\n\n2. Vấn đề pháp lý cần giải quyết:\nXác định và tính các khoản tiền Bên mua phải trả thêm do chậm thanh toán.\n\n3. Căn cứ pháp lý và lập luận:\nBên mua chậm thực hiện nghĩa vụ trả tiền nên theo khoản 1 Điều 357 BLDS 2015 phải trả lãi trên số tiền chậm trả tương ứng với thời gian chậm trả. Mức lãi 1,5%/tháng tương đương 18%/năm, không vượt quá 20%/năm theo khoản 1 Điều 468 BLDS 2015 nên được áp dụng. Thời gian chậm trả là 60 ngày = 2 tháng. Tiền lãi chậm trả = 180.000.000 × 1,5% × 2 = 5.400.000 đồng. Đối với khoản phạt, hợp đồng thương mại có thỏa thuận phạt 5% và Bên mua đã vi phạm nghĩa vụ thanh toán. Theo Điều 300 và Điều 301 Luật Thương mại 2005, mức phạt do các bên thỏa thuận nhưng không quá 8% giá trị phần nghĩa vụ bị vi phạm; 5% là phù hợp. Tiền phạt = 180.000.000 × 5% = 9.000.000 đồng.\n\n4. Kết luận:\nBên mua phải trả 5.400.000 đồng lãi chậm trả và 9.000.000 đồng tiền phạt, tổng cộng 14.400.000 đồng."
+    },
+    {
+      "id": 12,
+      "exerciseId": 1,
+      "studentId": 7,
+      "status": "submitted",
+      "score": null,
+      "late": false,
+      "submittedAt": "2026-12-24T18:45:00+07:00",
+      "gradedAt": null,
+      "gradedBy": null,
+      "updatedAt": "2026-12-24T18:45:00+07:00",
+      "feedback": "",
+      "content": "1. Tóm tắt sự kiện pháp lý:\nBên bán Minh Phát giao hàng cho Bên mua An Lộc trễ 12 ngày vì thiếu nguyên liệu do giá hạt điều thô tăng mạnh. Hợp đồng có điều khoản phạt vi phạm 5% và bồi thường thiệt hại thực tế, không loại trừ nhau. Bên mua đã tạm ứng đúng hạn.\n\n2. Vấn đề pháp lý cần giải quyết:\nBên bán có phải chịu trách nhiệm không? Các khoản Bên mua có thể yêu cầu?\n\n3. Căn cứ pháp lý và lập luận:\nHợp đồng có hiệu lực theo Điều 117 BLDS 2015. Bên bán giao hàng ngày 27/8/2026 trong khi hạn là ngày 15/8/2026 nên đã thực hiện không đúng nghĩa vụ theo Điều 351 BLDS 2015. Bên bán viện lý do thiếu nguyên liệu do giá tăng, nhưng đây không phải bất khả kháng theo khoản 1 Điều 156 vì không đáp ứng đầy đủ điều kiện khách quan, không thể lường trước, không thể khắc phục. Bên bán không được miễn trách nhiệm. Về phạt vi phạm, Điều 418 BLDS 2015 cho phép các bên thỏa thuận vừa phạt vi phạm vừa bồi thường thiệt hại; hợp đồng đã thỏa thuận rõ. Mức phạt 5% không vượt quá 8% theo Điều 301 Luật Thương mại 2005. Bên mua có thể yêu cầu bồi thường theo Điều 419 BLDS 2015 và Điều 302 Luật Thương mại 2005.\n\n4. Kết luận:\nBên bán phải chịu phạt vi phạm 5% giá trị phần nghĩa vụ bị vi phạm và bồi thường thiệt hại thực tế cho Bên mua."
+    },
+    {
+      "id": 13,
+      "exerciseId": 3,
+      "studentId": 7,
+      "status": "submitted",
+      "score": null,
+      "late": false,
+      "submittedAt": "2026-12-20T15:30:00+07:00",
+      "gradedAt": null,
+      "gradedBy": null,
+      "updatedAt": "2026-12-20T15:30:00+07:00",
+      "feedback": "",
+      "content": "1. Tóm tắt sự kiện pháp lý:\nBên mua nhận đủ hàng trị giá 180.000.000 đồng nhưng chậm thanh toán 60 ngày. Hợp đồng quy định lãi chậm trả 1,5%/tháng và phạt vi phạm 5% giá trị phần nghĩa vụ bị vi phạm.\n\n2. Vấn đề pháp lý cần giải quyết:\nBên mua phải trả những khoản nào do chậm thanh toán?\n\n3. Căn cứ pháp lý và lập luận:\nBên mua có nghĩa vụ thanh toán trong 15 ngày kể từ ngày nhận hàng. Thanh toán sau 75 ngày là chậm 60 ngày, vi phạm nghĩa vụ theo Điều 351 BLDS 2015. Theo Điều 357 BLDS 2015, Bên mua phải trả lãi trên số tiền chậm trả. Lãi suất 1,5%/tháng = 18%/năm, phù hợp giới hạn 20%/năm tại khoản 1 Điều 468 BLDS 2015. Tiền lãi chậm trả = 180.000.000 × 1,5% × 2 tháng = 5.400.000 đồng. Hợp đồng thương mại có thỏa thuận phạt 5% nên Bên mua phải chịu phạt theo Điều 300 Luật Thương mại 2005; mức phạt 5% không quá 8% theo Điều 301 Luật Thương mại 2005. Tiền phạt = 9.000.000 đồng.\n\n4. Kết luận:\nBên mua phải trả thêm 14.400.000 đồng, gồm lãi chậm trả 5.400.000 đồng và phạt vi phạm 9.000.000 đồng."
+    },
+    {
+      "id": 14,
+      "exerciseId": 1,
+      "studentId": 8,
+      "status": "graded",
+      "score": 6.5,
+      "late": false,
+      "submittedAt": "2026-12-22T11:00:00+07:00",
+      "gradedAt": "2026-12-23T09:00:00+07:00",
+      "gradedBy": 2,
+      "updatedAt": "2026-12-23T09:00:00+07:00",
+      "feedback": "Xác định được hành vi giao hàng trễ và các chế tài cơ bản. Phần bất khả kháng còn mô tả chung, chưa phân tích đủ ba dấu hiệu theo khoản 1 Điều 156. Cần dẫn chiếu thêm Điều 418, 419 BLDS 2015 và Điều 301, 302 Luật Thương mại 2005; lập luận còn sơ sài. Điểm: 6.5/10.",
+      "content": "1. Tóm tắt sự kiện pháp lý:\nBên bán giao hàng trễ 12 ngày so với hợp đồng vì thiếu nguyên liệu do giá tăng. Hợp đồng quy định phạt vi phạm 5% và bồi thường thiệt hại thực tế.\n\n2. Vấn đề pháp lý cần giải quyết:\nBên bán có vi phạm và có phải chịu phạt, bồi thường không?\n\n3. Căn cứ pháp lý và lập luận:\nBên bán giao hàng ngày 27/8/2026 trong khi hợp đồng quy định ngày 15/8/2026 nên đã giao trễ. Theo Điều 351 BLDS 2015, bên có nghĩa vụ thực hiện không đúng nghĩa vụ phải chịu trách nhiệm. Bên bán cho rằng thiếu nguyên liệu là bất khả kháng nhưng đây là khó khăn trong kinh doanh nên không được miễn trách nhiệm. Hợp đồng có thỏa thuận phạt 5% và bồi thường thiệt hại; Bên bán phải chịu phạt vi phạm theo thỏa thuận và bồi thường thiệt hại thực tế cho Bên mua.\n\n4. Kết luận:\nBên bán phải chịu phạt vi phạm 5% và bồi thường thiệt hại cho Bên mua."
+    }
+  ],
+  "quizAttempts": [
+    {
+      "id": 1,
+      "quizId": 1,
+      "studentId": 3,
+      "score": 8.0,
+      "correct": 4,
+      "total": 5,
+      "passed": true,
+      "answers": [
+        {
+          "questionId": "q1-1",
+          "selectedIndex": 0,
+          "correct": true
+        },
+        {
+          "questionId": "q1-2",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q1-3",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q1-4",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q1-5",
+          "selectedIndex": 2,
+          "correct": false
+        }
+      ],
+      "startedAt": "2026-12-18T19:00:00+07:00",
+      "completedAt": "2026-12-18T19:06:00+07:00",
+      "passScore": 5
+    },
+    {
+      "id": 2,
+      "quizId": 2,
+      "studentId": 3,
+      "score": 6.0,
+      "correct": 3,
+      "total": 5,
+      "passed": true,
+      "answers": [
+        {
+          "questionId": "q2-1",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q2-2",
+          "selectedIndex": 0,
+          "correct": true
+        },
+        {
+          "questionId": "q2-3",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q2-4",
+          "selectedIndex": 2,
+          "correct": false
+        },
+        {
+          "questionId": "q2-5",
+          "selectedIndex": 3,
+          "correct": false
+        }
+      ],
+      "startedAt": "2026-12-21T20:00:00+07:00",
+      "completedAt": "2026-12-21T20:07:00+07:00",
+      "passScore": 5
+    },
+    {
+      "id": 3,
+      "quizId": 2,
+      "studentId": 3,
+      "score": 8.0,
+      "correct": 4,
+      "total": 5,
+      "passed": true,
+      "answers": [
+        {
+          "questionId": "q2-1",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q2-2",
+          "selectedIndex": 0,
+          "correct": true
+        },
+        {
+          "questionId": "q2-3",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q2-4",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q2-5",
+          "selectedIndex": 3,
+          "correct": false
+        }
+      ],
+      "startedAt": "2026-12-22T21:10:00+07:00",
+      "completedAt": "2026-12-22T21:17:00+07:00",
+      "passScore": 5
+    },
+    {
+      "id": 4,
+      "quizId": 3,
+      "studentId": 3,
+      "score": 10.0,
+      "correct": 5,
+      "total": 5,
+      "passed": true,
+      "answers": [
+        {
+          "questionId": "q3-1",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q3-2",
+          "selectedIndex": 2,
+          "correct": true
+        },
+        {
+          "questionId": "q3-3",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q3-4",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q3-5",
+          "selectedIndex": 1,
+          "correct": true
+        }
+      ],
+      "startedAt": "2026-12-23T10:00:00+07:00",
+      "completedAt": "2026-12-23T10:05:00+07:00",
+      "passScore": 5
+    },
+    {
+      "id": 5,
+      "quizId": 1,
+      "studentId": 4,
+      "score": 6.0,
+      "correct": 3,
+      "total": 5,
+      "passed": true,
+      "answers": [
+        {
+          "questionId": "q1-1",
+          "selectedIndex": 0,
+          "correct": true
+        },
+        {
+          "questionId": "q1-2",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q1-3",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q1-4",
+          "selectedIndex": 2,
+          "correct": false
+        },
+        {
+          "questionId": "q1-5",
+          "selectedIndex": 2,
+          "correct": false
+        }
+      ],
+      "startedAt": "2026-12-19T14:00:00+07:00",
+      "completedAt": "2026-12-19T14:07:00+07:00",
+      "passScore": 5
+    },
+    {
+      "id": 6,
+      "quizId": 2,
+      "studentId": 4,
+      "score": 4.0,
+      "correct": 2,
+      "total": 5,
+      "passed": false,
+      "answers": [
+        {
+          "questionId": "q2-1",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q2-2",
+          "selectedIndex": 0,
+          "correct": true
+        },
+        {
+          "questionId": "q2-3",
+          "selectedIndex": 2,
+          "correct": false
+        },
+        {
+          "questionId": "q2-4",
+          "selectedIndex": 2,
+          "correct": false
+        },
+        {
+          "questionId": "q2-5",
+          "selectedIndex": 3,
+          "correct": false
+        }
+      ],
+      "startedAt": "2026-12-22T15:00:00+07:00",
+      "completedAt": "2026-12-22T15:08:00+07:00",
+      "passScore": 5
+    },
+    {
+      "id": 7,
+      "quizId": 3,
+      "studentId": 4,
+      "score": 8.0,
+      "correct": 4,
+      "total": 5,
+      "passed": true,
+      "answers": [
+        {
+          "questionId": "q3-1",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q3-2",
+          "selectedIndex": 2,
+          "correct": true
+        },
+        {
+          "questionId": "q3-3",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q3-4",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q3-5",
+          "selectedIndex": 2,
+          "correct": false
+        }
+      ],
+      "startedAt": "2026-12-23T16:00:00+07:00",
+      "completedAt": "2026-12-23T16:05:00+07:00",
+      "passScore": 5
+    },
+    {
+      "id": 8,
+      "quizId": 1,
+      "studentId": 5,
+      "score": 10.0,
+      "correct": 5,
+      "total": 5,
+      "passed": true,
+      "answers": [
+        {
+          "questionId": "q1-1",
+          "selectedIndex": 0,
+          "correct": true
+        },
+        {
+          "questionId": "q1-2",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q1-3",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q1-4",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q1-5",
+          "selectedIndex": 1,
+          "correct": true
+        }
+      ],
+      "startedAt": "2026-12-18T09:00:00+07:00",
+      "completedAt": "2026-12-18T09:05:00+07:00",
+      "passScore": 5
+    },
+    {
+      "id": 9,
+      "quizId": 2,
+      "studentId": 5,
+      "score": 8.0,
+      "correct": 4,
+      "total": 5,
+      "passed": true,
+      "answers": [
+        {
+          "questionId": "q2-1",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q2-2",
+          "selectedIndex": 0,
+          "correct": true
+        },
+        {
+          "questionId": "q2-3",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q2-4",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q2-5",
+          "selectedIndex": 3,
+          "correct": false
+        }
+      ],
+      "startedAt": "2026-12-20T10:00:00+07:00",
+      "completedAt": "2026-12-20T10:07:00+07:00",
+      "passScore": 5
+    },
+    {
+      "id": 10,
+      "quizId": 3,
+      "studentId": 5,
+      "score": 8.0,
+      "correct": 4,
+      "total": 5,
+      "passed": true,
+      "answers": [
+        {
+          "questionId": "q3-1",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q3-2",
+          "selectedIndex": 2,
+          "correct": true
+        },
+        {
+          "questionId": "q3-3",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q3-4",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q3-5",
+          "selectedIndex": 2,
+          "correct": false
+        }
+      ],
+      "startedAt": "2026-12-24T11:00:00+07:00",
+      "completedAt": "2026-12-24T11:05:00+07:00",
+      "passScore": 5
+    },
+    {
+      "id": 11,
+      "quizId": 1,
+      "studentId": 6,
+      "score": 10.0,
+      "correct": 5,
+      "total": 5,
+      "passed": true,
+      "answers": [
+        {
+          "questionId": "q1-1",
+          "selectedIndex": 0,
+          "correct": true
+        },
+        {
+          "questionId": "q1-2",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q1-3",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q1-4",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q1-5",
+          "selectedIndex": 1,
+          "correct": true
+        }
+      ],
+      "startedAt": "2026-12-17T20:00:00+07:00",
+      "completedAt": "2026-12-17T20:06:00+07:00",
+      "passScore": 5
+    },
+    {
+      "id": 12,
+      "quizId": 2,
+      "studentId": 6,
+      "score": 10.0,
+      "correct": 5,
+      "total": 5,
+      "passed": true,
+      "answers": [
+        {
+          "questionId": "q2-1",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q2-2",
+          "selectedIndex": 0,
+          "correct": true
+        },
+        {
+          "questionId": "q2-3",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q2-4",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q2-5",
+          "selectedIndex": 2,
+          "correct": true
+        }
+      ],
+      "startedAt": "2026-12-19T20:00:00+07:00",
+      "completedAt": "2026-12-19T20:07:00+07:00",
+      "passScore": 5
+    },
+    {
+      "id": 13,
+      "quizId": 3,
+      "studentId": 6,
+      "score": 10.0,
+      "correct": 5,
+      "total": 5,
+      "passed": true,
+      "answers": [
+        {
+          "questionId": "q3-1",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q3-2",
+          "selectedIndex": 2,
+          "correct": true
+        },
+        {
+          "questionId": "q3-3",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q3-4",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q3-5",
+          "selectedIndex": 1,
+          "correct": true
+        }
+      ],
+      "startedAt": "2026-12-22T20:00:00+07:00",
+      "completedAt": "2026-12-22T20:05:00+07:00",
+      "passScore": 5
+    },
+    {
+      "id": 14,
+      "quizId": 1,
+      "studentId": 7,
+      "score": 4.0,
+      "correct": 2,
+      "total": 5,
+      "passed": false,
+      "answers": [
+        {
+          "questionId": "q1-1",
+          "selectedIndex": 0,
+          "correct": true
+        },
+        {
+          "questionId": "q1-2",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q1-3",
+          "selectedIndex": 2,
+          "correct": false
+        },
+        {
+          "questionId": "q1-4",
+          "selectedIndex": 2,
+          "correct": false
+        },
+        {
+          "questionId": "q1-5",
+          "selectedIndex": 2,
+          "correct": false
+        }
+      ],
+      "startedAt": "2026-12-20T18:00:00+07:00",
+      "completedAt": "2026-12-20T18:07:00+07:00",
+      "passScore": 5
+    },
+    {
+      "id": 15,
+      "quizId": 2,
+      "studentId": 7,
+      "score": 6.0,
+      "correct": 3,
+      "total": 5,
+      "passed": true,
+      "answers": [
+        {
+          "questionId": "q2-1",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q2-2",
+          "selectedIndex": 0,
+          "correct": true
+        },
+        {
+          "questionId": "q2-3",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q2-4",
+          "selectedIndex": 2,
+          "correct": false
+        },
+        {
+          "questionId": "q2-5",
+          "selectedIndex": 3,
+          "correct": false
+        }
+      ],
+      "startedAt": "2026-12-23T18:00:00+07:00",
+      "completedAt": "2026-12-23T18:08:00+07:00",
+      "passScore": 5
+    },
+    {
+      "id": 16,
+      "quizId": 3,
+      "studentId": 7,
+      "score": 6.0,
+      "correct": 3,
+      "total": 5,
+      "passed": true,
+      "answers": [
+        {
+          "questionId": "q3-1",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q3-2",
+          "selectedIndex": 2,
+          "correct": true
+        },
+        {
+          "questionId": "q3-3",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q3-4",
+          "selectedIndex": 2,
+          "correct": false
+        },
+        {
+          "questionId": "q3-5",
+          "selectedIndex": 2,
+          "correct": false
+        }
+      ],
+      "startedAt": "2026-12-24T18:00:00+07:00",
+      "completedAt": "2026-12-24T18:06:00+07:00",
+      "passScore": 5
+    },
+    {
+      "id": 17,
+      "quizId": 1,
+      "studentId": 8,
+      "score": 8.0,
+      "correct": 4,
+      "total": 5,
+      "passed": true,
+      "answers": [
+        {
+          "questionId": "q1-1",
+          "selectedIndex": 0,
+          "correct": true
+        },
+        {
+          "questionId": "q1-2",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q1-3",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q1-4",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q1-5",
+          "selectedIndex": 2,
+          "correct": false
+        }
+      ],
+      "startedAt": "2026-12-19T21:00:00+07:00",
+      "completedAt": "2026-12-19T21:06:00+07:00",
+      "passScore": 5
+    },
+    {
+      "id": 18,
+      "quizId": 2,
+      "studentId": 8,
+      "score": 4.0,
+      "correct": 2,
+      "total": 5,
+      "passed": false,
+      "answers": [
+        {
+          "questionId": "q2-1",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q2-2",
+          "selectedIndex": 0,
+          "correct": true
+        },
+        {
+          "questionId": "q2-3",
+          "selectedIndex": 2,
+          "correct": false
+        },
+        {
+          "questionId": "q2-4",
+          "selectedIndex": 2,
+          "correct": false
+        },
+        {
+          "questionId": "q2-5",
+          "selectedIndex": 3,
+          "correct": false
+        }
+      ],
+      "startedAt": "2026-12-22T21:00:00+07:00",
+      "completedAt": "2026-12-22T21:07:00+07:00",
+      "passScore": 5
+    },
+    {
+      "id": 19,
+      "quizId": 2,
+      "studentId": 8,
+      "score": 6.0,
+      "correct": 3,
+      "total": 5,
+      "passed": true,
+      "answers": [
+        {
+          "questionId": "q2-1",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q2-2",
+          "selectedIndex": 0,
+          "correct": true
+        },
+        {
+          "questionId": "q2-3",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q2-4",
+          "selectedIndex": 2,
+          "correct": false
+        },
+        {
+          "questionId": "q2-5",
+          "selectedIndex": 3,
+          "correct": false
+        }
+      ],
+      "startedAt": "2026-12-25T20:00:00+07:00",
+      "completedAt": "2026-12-25T20:07:00+07:00",
+      "passScore": 5
+    },
+    {
+      "id": 20,
+      "quizId": 3,
+      "studentId": 8,
+      "score": 6.0,
+      "correct": 3,
+      "total": 5,
+      "passed": true,
+      "answers": [
+        {
+          "questionId": "q3-1",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q3-2",
+          "selectedIndex": 2,
+          "correct": true
+        },
+        {
+          "questionId": "q3-3",
+          "selectedIndex": 1,
+          "correct": true
+        },
+        {
+          "questionId": "q3-4",
+          "selectedIndex": 2,
+          "correct": false
+        },
+        {
+          "questionId": "q3-5",
+          "selectedIndex": 2,
+          "correct": false
+        }
+      ],
+      "startedAt": "2026-12-24T21:00:00+07:00",
+      "completedAt": "2026-12-24T21:05:00+07:00",
+      "passScore": 5
+    }
+  ],
+  "progress": [
+    {
+      "id": 1,
+      "studentId": 3,
+      "topicId": 1,
+      "percent": 100,
+      "completed": true,
+      "lastReadAt": "2026-12-10T20:00:00+07:00"
+    },
+    {
+      "id": 2,
+      "studentId": 3,
+      "topicId": 2,
+      "percent": 100,
+      "completed": true,
+      "lastReadAt": "2026-12-14T20:00:00+07:00"
+    },
+    {
+      "id": 3,
+      "studentId": 3,
+      "topicId": 3,
+      "percent": 100,
+      "completed": true,
+      "lastReadAt": "2026-12-18T20:00:00+07:00"
+    },
+    {
+      "id": 4,
+      "studentId": 3,
+      "topicId": 4,
+      "percent": 85,
+      "completed": false,
+      "lastReadAt": "2026-12-22T20:00:00+07:00"
+    },
+    {
+      "id": 5,
+      "studentId": 3,
+      "topicId": 5,
+      "percent": 70,
+      "completed": false,
+      "lastReadAt": "2026-12-24T20:00:00+07:00"
+    },
+    {
+      "id": 6,
+      "studentId": 3,
+      "topicId": 6,
+      "percent": 45,
+      "completed": false,
+      "lastReadAt": "2026-12-25T20:00:00+07:00"
+    },
+    {
+      "id": 7,
+      "studentId": 4,
+      "topicId": 1,
+      "percent": 100,
+      "completed": true,
+      "lastReadAt": "2026-12-12T20:00:00+07:00"
+    },
+    {
+      "id": 8,
+      "studentId": 4,
+      "topicId": 2,
+      "percent": 80,
+      "completed": false,
+      "lastReadAt": "2026-12-15T20:00:00+07:00"
+    },
+    {
+      "id": 9,
+      "studentId": 4,
+      "topicId": 3,
+      "percent": 60,
+      "completed": false,
+      "lastReadAt": "2026-12-18T20:00:00+07:00"
+    },
+    {
+      "id": 10,
+      "studentId": 4,
+      "topicId": 4,
+      "percent": 40,
+      "completed": false,
+      "lastReadAt": "2026-12-21T20:00:00+07:00"
+    },
+    {
+      "id": 11,
+      "studentId": 4,
+      "topicId": 5,
+      "percent": 20,
+      "completed": false,
+      "lastReadAt": "2026-12-23T20:00:00+07:00"
+    },
+    {
+      "id": 12,
+      "studentId": 4,
+      "topicId": 6,
+      "percent": 0,
+      "completed": false,
+      "lastReadAt": null
+    },
+    {
+      "id": 13,
+      "studentId": 5,
+      "topicId": 1,
+      "percent": 100,
+      "completed": true,
+      "lastReadAt": "2026-12-08T20:00:00+07:00"
+    },
+    {
+      "id": 14,
+      "studentId": 5,
+      "topicId": 2,
+      "percent": 100,
+      "completed": true,
+      "lastReadAt": "2026-12-12T20:00:00+07:00"
+    },
+    {
+      "id": 15,
+      "studentId": 5,
+      "topicId": 3,
+      "percent": 90,
+      "completed": false,
+      "lastReadAt": "2026-12-15T20:00:00+07:00"
+    },
+    {
+      "id": 16,
+      "studentId": 5,
+      "topicId": 4,
+      "percent": 75,
+      "completed": false,
+      "lastReadAt": "2026-12-19T20:00:00+07:00"
+    },
+    {
+      "id": 17,
+      "studentId": 5,
+      "topicId": 5,
+      "percent": 55,
+      "completed": false,
+      "lastReadAt": "2026-12-22T20:00:00+07:00"
+    },
+    {
+      "id": 18,
+      "studentId": 5,
+      "topicId": 6,
+      "percent": 30,
+      "completed": false,
+      "lastReadAt": "2026-12-24T20:00:00+07:00"
+    },
+    {
+      "id": 19,
+      "studentId": 6,
+      "topicId": 1,
+      "percent": 100,
+      "completed": true,
+      "lastReadAt": "2026-12-06T20:00:00+07:00"
+    },
+    {
+      "id": 20,
+      "studentId": 6,
+      "topicId": 2,
+      "percent": 100,
+      "completed": true,
+      "lastReadAt": "2026-12-09T20:00:00+07:00"
+    },
+    {
+      "id": 21,
+      "studentId": 6,
+      "topicId": 3,
+      "percent": 100,
+      "completed": true,
+      "lastReadAt": "2026-12-12T20:00:00+07:00"
+    },
+    {
+      "id": 22,
+      "studentId": 6,
+      "topicId": 4,
+      "percent": 100,
+      "completed": true,
+      "lastReadAt": "2026-12-16T20:00:00+07:00"
+    },
+    {
+      "id": 23,
+      "studentId": 6,
+      "topicId": 5,
+      "percent": 95,
+      "completed": false,
+      "lastReadAt": "2026-12-20T20:00:00+07:00"
+    },
+    {
+      "id": 24,
+      "studentId": 6,
+      "topicId": 6,
+      "percent": 80,
+      "completed": false,
+      "lastReadAt": "2026-12-23T20:00:00+07:00"
+    },
+    {
+      "id": 25,
+      "studentId": 7,
+      "topicId": 1,
+      "percent": 90,
+      "completed": false,
+      "lastReadAt": "2026-12-13T20:00:00+07:00"
+    },
+    {
+      "id": 26,
+      "studentId": 7,
+      "topicId": 2,
+      "percent": 60,
+      "completed": false,
+      "lastReadAt": "2026-12-17T20:00:00+07:00"
+    },
+    {
+      "id": 27,
+      "studentId": 7,
+      "topicId": 3,
+      "percent": 35,
+      "completed": false,
+      "lastReadAt": "2026-12-20T20:00:00+07:00"
+    },
+    {
+      "id": 28,
+      "studentId": 7,
+      "topicId": 4,
+      "percent": 20,
+      "completed": false,
+      "lastReadAt": "2026-12-22T20:00:00+07:00"
+    },
+    {
+      "id": 29,
+      "studentId": 7,
+      "topicId": 5,
+      "percent": 10,
+      "completed": false,
+      "lastReadAt": "2026-12-24T20:00:00+07:00"
+    },
+    {
+      "id": 30,
+      "studentId": 7,
+      "topicId": 6,
+      "percent": 0,
+      "completed": false,
+      "lastReadAt": null
+    },
+    {
+      "id": 31,
+      "studentId": 8,
+      "topicId": 1,
+      "percent": 100,
+      "completed": true,
+      "lastReadAt": "2026-12-11T20:00:00+07:00"
+    },
+    {
+      "id": 32,
+      "studentId": 8,
+      "topicId": 2,
+      "percent": 70,
+      "completed": false,
+      "lastReadAt": "2026-12-16T20:00:00+07:00"
+    },
+    {
+      "id": 33,
+      "studentId": 8,
+      "topicId": 3,
+      "percent": 50,
+      "completed": false,
+      "lastReadAt": "2026-12-19T20:00:00+07:00"
+    },
+    {
+      "id": 34,
+      "studentId": 8,
+      "topicId": 4,
+      "percent": 30,
+      "completed": false,
+      "lastReadAt": "2026-12-22T20:00:00+07:00"
+    },
+    {
+      "id": 35,
+      "studentId": 8,
+      "topicId": 5,
+      "percent": 15,
+      "completed": false,
+      "lastReadAt": "2026-12-24T20:00:00+07:00"
+    },
+    {
+      "id": 36,
+      "studentId": 8,
+      "topicId": 6,
+      "percent": 10,
+      "completed": false,
+      "lastReadAt": "2026-12-25T20:00:00+07:00"
+    }
+  ],
+  "caseAnalyses": [
+    {
+      "id": 1,
+      "caseId": 1,
+      "studentId": 3,
+      "clauses": {
+        "cl-1-1": {
+          "violated": true,
+          "party": "partyA",
+          "liabilities": [
+            "Phạt vi phạm",
+            "Bồi thường thiệt hại"
+          ],
+          "note": "Đối chiếu dữ kiện với điều khoản và căn cứ pháp lý."
+        },
+        "cl-1-2": {
+          "violated": false,
+          "party": "none",
+          "liabilities": [],
+          "note": "Đối chiếu dữ kiện với điều khoản và căn cứ pháp lý."
+        }
+      },
+      "status": "in_progress",
+      "score": null,
+      "updatedAt": "2026-12-25T20:00:00+07:00",
+      "completedAt": null
+    },
+    {
+      "id": 2,
+      "caseId": 2,
+      "studentId": 3,
+      "clauses": {
+        "cl-2-1": {
+          "violated": true,
+          "party": "partyA",
+          "liabilities": [
+            "Tuyên bố giao dịch vô hiệu",
+            "Bồi thường thiệt hại"
+          ],
+          "note": "Đối chiếu dữ kiện với điều khoản và căn cứ pháp lý."
+        },
+        "cl-2-2": {
+          "violated": false,
+          "party": "none",
+          "liabilities": [],
+          "note": "Đối chiếu dữ kiện với điều khoản và căn cứ pháp lý."
+        },
+        "cl-2-3": {
+          "violated": false,
+          "party": "none",
+          "liabilities": [],
+          "note": "Đối chiếu dữ kiện với điều khoản và căn cứ pháp lý."
+        },
+        "cl-2-4": {
+          "violated": false,
+          "party": "none",
+          "liabilities": [],
+          "note": "Đối chiếu dữ kiện với điều khoản và căn cứ pháp lý."
+        }
+      },
+      "status": "completed",
+      "score": 100,
+      "updatedAt": "2026-12-23T20:30:00+07:00",
+      "completedAt": "2026-12-23T20:30:00+07:00"
+    },
+    {
+      "id": 3,
+      "caseId": 1,
+      "studentId": 4,
+      "clauses": {
+        "cl-1-1": {
+          "violated": true,
+          "party": "partyA",
+          "liabilities": [
+            "Phạt vi phạm",
+            "Bồi thường thiệt hại"
+          ],
+          "note": "Đối chiếu dữ kiện với điều khoản và căn cứ pháp lý."
+        },
+        "cl-1-2": {
+          "violated": true,
+          "party": "partyB",
+          "liabilities": [
+            "Bồi thường thiệt hại"
+          ],
+          "note": "Bên mua chưa thanh toán 70%."
+        },
+        "cl-1-3": {
+          "violated": true,
+          "party": "partyA",
+          "liabilities": [
+            "Phạt vi phạm 5%"
+          ],
+          "note": "Đối chiếu dữ kiện với điều khoản và căn cứ pháp lý."
+        },
+        "cl-1-4": {
+          "violated": true,
+          "party": "partyA",
+          "liabilities": [
+            "Bồi thường thiệt hại"
+          ],
+          "note": "Đối chiếu dữ kiện với điều khoản và căn cứ pháp lý."
+        },
+        "cl-1-5": {
+          "violated": true,
+          "party": "partyA",
+          "liabilities": [
+            "Bồi thường thiệt hại"
+          ],
+          "note": "Thiếu nguyên liệu nên không giao hàng được."
+        }
+      },
+      "status": "completed",
+      "score": 60,
+      "updatedAt": "2026-12-24T09:10:00+07:00",
+      "completedAt": "2026-12-24T09:10:00+07:00"
+    },
+    {
+      "id": 4,
+      "caseId": 1,
+      "studentId": 5,
+      "clauses": {
+        "cl-1-1": {
+          "violated": true,
+          "party": "partyA",
+          "liabilities": [
+            "Phạt vi phạm",
+            "Bồi thường thiệt hại"
+          ],
+          "note": "Đối chiếu dữ kiện với điều khoản và căn cứ pháp lý."
+        },
+        "cl-1-2": {
+          "violated": false,
+          "party": "none",
+          "liabilities": [],
+          "note": "Đối chiếu dữ kiện với điều khoản và căn cứ pháp lý."
+        },
+        "cl-1-3": {
+          "violated": true,
+          "party": "partyA",
+          "liabilities": [
+            "Phạt vi phạm 5%"
+          ],
+          "note": "Đối chiếu dữ kiện với điều khoản và căn cứ pháp lý."
+        },
+        "cl-1-4": {
+          "violated": true,
+          "party": "partyA",
+          "liabilities": [
+            "Bồi thường thiệt hại"
+          ],
+          "note": "Đối chiếu dữ kiện với điều khoản và căn cứ pháp lý."
+        },
+        "cl-1-5": {
+          "violated": false,
+          "party": "none",
+          "liabilities": [],
+          "note": "Đối chiếu dữ kiện với điều khoản và căn cứ pháp lý."
+        }
+      },
+      "status": "completed",
+      "score": 100,
+      "updatedAt": "2026-12-24T15:45:00+07:00",
+      "completedAt": "2026-12-24T15:45:00+07:00"
+    },
+    {
+      "id": 5,
+      "caseId": 2,
+      "studentId": 5,
+      "clauses": {
+        "cl-2-1": {
+          "violated": true,
+          "party": "partyA",
+          "liabilities": [
+            "Tuyên bố giao dịch vô hiệu"
+          ],
+          "note": "Đối chiếu dữ kiện với điều khoản và căn cứ pháp lý."
+        },
+        "cl-2-2": {
+          "violated": false,
+          "party": "none",
+          "liabilities": [],
+          "note": "Đối chiếu dữ kiện với điều khoản và căn cứ pháp lý."
+        },
+        "cl-2-3": {
+          "violated": false,
+          "party": "none",
+          "liabilities": [],
+          "note": "Đối chiếu dữ kiện với điều khoản và căn cứ pháp lý."
+        },
+        "cl-2-4": {
+          "violated": false,
+          "party": "none",
+          "liabilities": [],
+          "note": "Đối chiếu dữ kiện với điều khoản và căn cứ pháp lý."
+        }
+      },
+      "status": "completed",
+      "score": 96,
+      "updatedAt": "2026-12-25T11:20:00+07:00",
+      "completedAt": "2026-12-25T11:20:00+07:00"
+    },
+    {
+      "id": 6,
+      "caseId": 1,
+      "studentId": 6,
+      "clauses": {
+        "cl-1-1": {
+          "violated": true,
+          "party": "partyA",
+          "liabilities": [
+            "Phạt vi phạm",
+            "Bồi thường thiệt hại"
+          ],
+          "note": "Đối chiếu dữ kiện với điều khoản và căn cứ pháp lý."
+        },
+        "cl-1-2": {
+          "violated": false,
+          "party": "none",
+          "liabilities": [],
+          "note": "Đối chiếu dữ kiện với điều khoản và căn cứ pháp lý."
+        },
+        "cl-1-3": {
+          "violated": true,
+          "party": "partyA",
+          "liabilities": [
+            "Phạt vi phạm 5%"
+          ],
+          "note": "Đối chiếu dữ kiện với điều khoản và căn cứ pháp lý."
+        },
+        "cl-1-4": {
+          "violated": true,
+          "party": "partyA",
+          "liabilities": [
+            "Bồi thường thiệt hại"
+          ],
+          "note": "Đối chiếu dữ kiện với điều khoản và căn cứ pháp lý."
+        },
+        "cl-1-5": {
+          "violated": false,
+          "party": "none",
+          "liabilities": [],
+          "note": "Đối chiếu dữ kiện với điều khoản và căn cứ pháp lý."
+        }
+      },
+      "status": "completed",
+      "score": 100,
+      "updatedAt": "2026-12-22T10:15:00+07:00",
+      "completedAt": "2026-12-22T10:15:00+07:00"
+    },
+    {
+      "id": 7,
+      "caseId": 2,
+      "studentId": 6,
+      "clauses": {
+        "cl-2-1": {
+          "violated": true,
+          "party": "partyA",
+          "liabilities": [
+            "Tuyên bố giao dịch vô hiệu",
+            "Bồi thường thiệt hại"
+          ],
+          "note": "Đối chiếu dữ kiện với điều khoản và căn cứ pháp lý."
+        },
+        "cl-2-2": {
+          "violated": false,
+          "party": "none",
+          "liabilities": [],
+          "note": "Đối chiếu dữ kiện với điều khoản và căn cứ pháp lý."
+        },
+        "cl-2-3": {
+          "violated": false,
+          "party": "none",
+          "liabilities": [],
+          "note": "Đối chiếu dữ kiện với điều khoản và căn cứ pháp lý."
+        },
+        "cl-2-4": {
+          "violated": false,
+          "party": "none",
+          "liabilities": [],
+          "note": "Đối chiếu dữ kiện với điều khoản và căn cứ pháp lý."
+        }
+      },
+      "status": "completed",
+      "score": 100,
+      "updatedAt": "2026-12-23T10:00:00+07:00",
+      "completedAt": "2026-12-23T10:00:00+07:00"
+    },
+    {
+      "id": 8,
+      "caseId": 1,
+      "studentId": 7,
+      "clauses": {
+        "cl-1-1": {
+          "violated": true,
+          "party": "partyA",
+          "liabilities": [
+            "Phạt vi phạm",
+            "Bồi thường thiệt hại"
+          ],
+          "note": "Đối chiếu dữ kiện với điều khoản và căn cứ pháp lý."
+        }
+      },
+      "status": "in_progress",
+      "score": null,
+      "updatedAt": "2026-12-24T15:20:00+07:00",
+      "completedAt": null
+    },
+    {
+      "id": 9,
+      "caseId": 2,
+      "studentId": 8,
+      "clauses": {
+        "cl-2-1": {
+          "violated": true,
+          "party": "partyA",
+          "liabilities": [
+            "Tuyên bố giao dịch vô hiệu",
+            "Bồi thường thiệt hại"
+          ],
+          "note": "Đối chiếu dữ kiện với điều khoản và căn cứ pháp lý."
+        }
+      },
+      "status": "in_progress",
+      "score": null,
+      "updatedAt": "2026-12-25T09:45:00+07:00",
+      "completedAt": null
+    },
+    {
+      "id": 10,
+      "caseId": 3,
+      "studentId": 4,
+      "clauses": {
+        "cl-3-1": {
+          "violated": false,
+          "party": "none",
+          "liabilities": [],
+          "note": "Đối chiếu dữ kiện với điều khoản và căn cứ pháp lý."
+        },
+        "cl-3-2": {
+          "violated": true,
+          "party": "partyB",
+          "liabilities": [
+            "Lãi chậm trả"
+          ],
+          "note": "Đối chiếu dữ kiện với điều khoản và căn cứ pháp lý."
+        }
+      },
+      "status": "in_progress",
+      "score": null,
+      "updatedAt": "2026-12-25T21:05:00+07:00",
+      "completedAt": null
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "title": "Chào mừng bạn đến với CaseLaw",
+      "message": "Không gian học tập trực quan cho môn Pháp luật đại cương đã sẵn sàng. Hãy bắt đầu với cây quyết định hoặc phân tích hợp đồng.",
+      "type": "info",
+      "audience": "all",
+      "createdAt": "2026-12-20T08:00:00+07:00",
+      "link": "index.html",
+      "readBy": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Bài tập mới: Phân tích trách nhiệm do giao hàng trễ",
+      "message": "Giảng viên đã giao bài tập tình huống về giao hàng trễ. Hạn nộp: 23:59 ngày 05/01/2027.",
+      "type": "assignment",
+      "audience": "student",
+      "createdAt": "2026-12-21T08:30:00+07:00",
+      "link": "student-exercise.html?exercise=1",
+      "readBy": [
+        4,
+        6
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Bài tập của bạn đã được chấm điểm",
+      "message": "Bài “Phân tích trách nhiệm do giao hàng trễ” đạt 8.5/10. Xem nhận xét chi tiết của giảng viên trong mục Bài tập & nộp bài.",
+      "type": "grade",
+      "audience": "user",
+      "userId": 3,
+      "createdAt": "2026-12-24T10:35:00+07:00",
+      "link": "student-exercise.html?exercise=1",
+      "readBy": []
+    },
+    {
+      "id": 4,
+      "title": "Sắp đến hạn: Xác định giao dịch vô hiệu do bị lừa dối",
+      "message": "Còn ít ngày để hoàn thành bài tập về giao dịch vô hiệu do bị lừa dối. Hạn nộp: 23:59 ngày 12/01/2027.",
+      "type": "deadline",
+      "audience": "student",
+      "createdAt": "2026-12-25T09:00:00+07:00",
+      "link": "student-exercise.html?exercise=2",
+      "readBy": []
+    },
+    {
+      "id": 5,
+      "title": "7 bài nộp đang chờ chấm điểm",
+      "message": "Danh sách bài nộp mới từ sinh viên đang chờ bạn chấm điểm và gửi phản hồi.",
+      "type": "grading",
+      "audience": "teacher",
+      "createdAt": "2026-12-25T10:00:00+07:00",
+      "link": "teacher-exercise-build.html?tab=grading",
+      "readBy": []
+    },
+    {
+      "id": 6,
+      "title": "2 tài khoản mới đang chờ duyệt",
+      "message": "Có tài khoản sinh viên mới đăng ký cần quản trị viên xem xét, phê duyệt hoặc từ chối.",
+      "type": "account",
+      "audience": "admin",
+      "createdAt": "2026-12-26T07:45:00+07:00",
+      "link": "admin-user.html?status=pending",
+      "readBy": []
+    },
+    {
+      "id": 7,
+      "title": "Lịch bảo trì hệ thống",
+      "message": "CaseLaw sẽ bảo trì định kỳ từ 02:00 đến 03:00 ngày 28/12/2026. Vui lòng hoàn tất bài làm trước thời gian trên.",
+      "type": "warning",
+      "audience": "all",
+      "createdAt": "2026-12-25T17:00:00+07:00",
+      "link": "",
+      "readBy": [
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Báo cáo phân tích lớp học đã sẵn sàng",
+      "message": "Dữ liệu tiến độ đọc lý thuyết, kết quả trắc nghiệm và bài tập của lớp 67ANM1 đã được cập nhật.",
+      "type": "info",
+      "audience": "teacher",
+      "createdAt": "2026-12-25T18:20:00+07:00",
+      "link": "teacher-analysis.html",
+      "readBy": [
+        2
+      ]
+    }
+  ],
+  "activityLog": [
+    {
+      "id": 1,
+      "actorId": 3,
+      "actorName": "Hà Quốc Khánh",
+      "actorRole": "student",
+      "action": "Nộp bài tập “Tính lãi chậm trả và khoản phạt vi phạm”",
+      "type": "submission",
+      "createdAt": "2026-12-26T08:50:00+07:00"
+    },
+    {
+      "id": 2,
+      "actorId": 1,
+      "actorName": "Quản trị viên CaseLaw",
+      "actorRole": "admin",
+      "action": "Cập nhật cấu hình học phần Pháp luật đại cương",
+      "type": "config",
+      "createdAt": "2026-12-26T08:15:00+07:00"
+    },
+    {
+      "id": 3,
+      "actorId": 12,
+      "actorName": "Nguyễn Thảo Vy",
+      "actorRole": "student",
+      "action": "Đăng ký tài khoản sinh viên mới",
+      "type": "auth",
+      "createdAt": "2026-12-26T07:40:00+07:00"
+    },
+    {
+      "id": 4,
+      "actorId": 2,
+      "actorName": "TS. Nguyễn Minh Anh",
+      "actorRole": "teacher",
+      "action": "Cập nhật tình huống “Mua xe máy bị lừa dối về chất lượng”",
+      "type": "case",
+      "createdAt": "2026-12-25T16:05:00+07:00"
+    },
+    {
+      "id": 5,
+      "actorId": 8,
+      "actorName": "Trần Mai Chi",
+      "actorRole": "student",
+      "action": "Hoàn thành lượt trắc nghiệm “Trách nhiệm do vi phạm hợp đồng” (6.0/10)",
+      "type": "quiz",
+      "createdAt": "2026-12-25T20:07:00+07:00"
+    },
+    {
+      "id": 6,
+      "actorId": 2,
+      "actorName": "TS. Nguyễn Minh Anh",
+      "actorRole": "teacher",
+      "action": "Chấm điểm bài tập của Phạm Thu Trang (8.0/10)",
+      "type": "submission",
+      "createdAt": "2026-12-24T16:00:00+07:00"
+    },
+    {
+      "id": 7,
+      "actorId": 7,
+      "actorName": "Nguyễn Đức Anh",
+      "actorRole": "student",
+      "action": "Lưu nháp phân tích hợp đồng “Giao hàng trễ làm mất cơ hội kinh doanh”",
+      "type": "analysis",
+      "createdAt": "2026-12-24T15:20:00+07:00"
+    },
+    {
+      "id": 8,
+      "actorId": 2,
+      "actorName": "TS. Nguyễn Minh Anh",
+      "actorRole": "teacher",
+      "action": "Xuất bản bài tập “Xác định giao dịch vô hiệu do bị lừa dối”",
+      "type": "exercise",
+      "createdAt": "2026-12-22T08:00:00+07:00"
+    },
+    {
+      "id": 9,
+      "actorId": 1,
+      "actorName": "Quản trị viên CaseLaw",
+      "actorRole": "admin",
+      "action": "Bổ sung Điều 302 Luật Thương mại 2005 vào kho văn bản",
+      "type": "rule",
+      "createdAt": "2026-12-21T14:30:00+07:00"
+    },
+    {
+      "id": 10,
+      "actorId": 6,
+      "actorName": "Phạm Thu Trang",
+      "actorRole": "student",
+      "action": "Hoàn thành lượt trắc nghiệm “Hệ thống pháp luật Việt Nam” (10.0/10)",
+      "type": "quiz",
+      "createdAt": "2026-12-22T20:05:00+07:00"
+    },
+    {
+      "id": 11,
+      "actorId": 2,
+      "actorName": "TS. Nguyễn Minh Anh",
+      "actorRole": "teacher",
+      "action": "Cập nhật chương “Kỹ năng phân tích tình huống pháp lý”",
+      "type": "topic",
+      "createdAt": "2026-12-21T10:15:00+07:00"
+    },
+    {
+      "id": 12,
+      "actorId": 1,
+      "actorName": "Quản trị viên CaseLaw",
+      "actorRole": "admin",
+      "action": "Phê duyệt tài khoản của Bùi Quốc Bảo",
+      "type": "user",
+      "createdAt": "2026-12-25T10:30:00+07:00"
+    }
+  ],
+  "treeAttempts": []
+}

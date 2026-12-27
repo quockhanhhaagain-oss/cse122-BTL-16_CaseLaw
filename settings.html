@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tùy biến giao diện sáng/tối, cỡ chữ, giảm chuyển động, giao diện gọn, tùy chọn thông báo và đổi mật khẩu.">
+  <meta name="theme-color" content="#0f2a47">
+  <title>Cài đặt — CaseLaw</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <script src="js/theme.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=Lora:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="app-page" data-page="settings" data-auth="required" data-role="student,teacher,admin">
+  <a class="skip-link" href="#pageRoot">Bỏ qua điều hướng, đến nội dung chính</a>
+  <div id="boot" class="boot-screen" role="status" aria-live="polite">
+    <div class="boot-card">
+      <span class="brand-mark"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg></span>
+      <strong>CaseLaw</strong>
+      <span>Đang tải không gian làm việc…</span>
+      <div class="spinner" aria-hidden="true"></div>
+    </div>
+  </div>
+  <div id="appShell" class="app-shell" hidden>
+    <aside id="sidebar" class="sidebar" aria-label="Thanh điều hướng"></aside>
+    <div id="sidebarBackdrop" class="sidebar-backdrop"></div>
+    <div class="app-main">
+      <header id="topbar" class="topbar"></header>
+      <main id="pageRoot" class="page-content" tabindex="-1">
+        <div class="loading-state" role="status" aria-live="polite"><div class="spinner" aria-hidden="true"></div><p>Đang tải nội dung…</p></div>
+      </main>
+      <footer class="app-footer">
+        <span>© 2026 CaseLaw · Đồ án học phần CSE122 — BTL-16 · Pháp luật đại cương</span>
+        <span>Dữ liệu mô phỏng được lưu cục bộ trên trình duyệt.</span>
+      </footer>
+    </div>
+  </div>
+  <noscript><div class="boot-error-inline">CaseLaw cần JavaScript để hoạt động. Vui lòng bật JavaScript và tải lại trang.</div></noscript>
+  <script src="js/seed-fallback.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/account.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

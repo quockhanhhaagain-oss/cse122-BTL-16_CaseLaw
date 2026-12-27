@@ -1,0 +1,272 @@
+/* ==========================================================================
+   CaseLaw — Thích ứng màn hình & tiện ích hiển thị
+   ========================================================================== */
+
+/* Compact UI */
+.compact-ui .page-content { padding-top: 18px; }
+.compact-ui .card-body { padding: 14px 18px 18px; }
+.compact-ui .stat-card { padding: 14px 16px; }
+.compact-ui .list-item { padding: 10px 0; }
+.compact-ui .table td { padding: 9px 12px; }
+.compact-ui .table th { padding: 10px 12px; }
+
+/* Font scale */
+html[data-font="large"] .table, html[data-font="large"] .table td, html[data-font="large"] .table th { font-size: .9rem; }
+html[data-font="small"] body { font-size: .9rem; }
+
+/* ≤ 1240px */
+@media (max-width: 1240px) {
+  .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid-3 { gap: 14px; }
+  .hero-grid { gap: 34px; }
+  .hero-float { left: -12px; }
+  .hero-float.top { right: -6px; }
+  .footer-grid { gap: 26px; }
+}
+
+/* ≤ 1100px */
+@media (max-width: 1100px) {
+  .tree-layout, .law-layout { grid-template-columns: minmax(0, 1fr); }
+  .tree-side, .law-detail { position: static; }
+  .law-detail { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); align-items: start; }
+  .law-detail .law-steps { grid-template-columns: 1fr; }
+  .contract-layout { grid-template-columns: minmax(0, 1.15fr) minmax(0, .95fr); }
+  .teacher-2col, .analysis-grid, .settings-grid, .profile-grid { grid-template-columns: minmax(0, 1fr); }
+  .grid-2-1, .grid-1-2, .grid-1-3 { grid-template-columns: minmax(0, 1fr); }
+  .dash-grid { grid-template-columns: minmax(0, 1fr); }
+  .config-grid-2 { grid-template-columns: minmax(0, 1fr); }
+  .exercise-layout { grid-template-columns: minmax(0, .85fr) minmax(0, 1.25fr); }
+}
+
+/* ≤ 1024px: sidebar off-canvas */
+@media (max-width: 1024px) {
+  .sidebar { transform: translateX(-100%); transition: transform .25s var(--ease); box-shadow: var(--shadow-lg); }
+  .sidebar-open .sidebar { transform: translateX(0); }
+  .sidebar-close { display: inline-grid; }
+  .sidebar-backdrop { display: block; position: fixed; inset: 0; z-index: 65; background: rgba(5, 14, 25, .55); backdrop-filter: blur(2px); opacity: 0; visibility: hidden; transition: opacity .22s, visibility .22s; }
+  .sidebar-open .sidebar-backdrop { opacity: 1; visibility: visible; }
+  .sidebar-open { overflow: hidden; }
+  .app-main { margin-left: 0; width: 100%; }
+  .topbar-menu { display: inline-grid; }
+  .topbar { gap: 10px; padding: 0 18px; }
+  .topbar-crumbs { font-size: .76rem; }
+  .topbar-crumbs .crumb-root, .topbar-crumbs .crumb-section, .topbar-crumbs > .icon { display: none; }
+  .auth-shell { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); }
+  .auth-side { padding: 32px 30px; }
+  .auth-side-body h1 { font-size: 1.95rem; }
+  .method-grid { gap: 15px; }
+  .landing-section { padding: 64px 0; }
+  .steps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .quiz-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tree-picker-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .continue-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* ≤ 900px */
+.law-scroll-hint { display: none; }
+@media (max-width: 900px) {
+  .law-scroll-hint { display: block; margin-bottom: 8px; }
+  .guest-nav { position: absolute; left: 14px; right: 14px; top: 74px; flex-direction: column; align-items: stretch; gap: 3px; padding: 10px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow-lg); opacity: 0; visibility: hidden; transform: translateY(-8px); transition: opacity .2s, transform .2s, visibility .2s; margin: 0; z-index: 20; }
+  .guest-nav.open { opacity: 1; visibility: visible; transform: translateY(0); }
+  .guest-nav a { color: var(--ink-2); padding: 10px 12px; }
+  .guest-nav a.is-active { color: var(--link); }
+  .guest-header.is-overlay .guest-nav a { color: var(--ink-2); }
+  .guest-header.is-overlay .guest-nav a:is(.is-active, :hover) { color: var(--link); background: var(--brand-soft); }
+  .guest-menu-btn { display: inline-grid; }
+  .guest-header { height: 68px; }
+  .guest-header .brand-text em { display: none; }
+  .guest-actions .btn-ghost { display: none; }
+  .guest-actions .guest-user-chip { display: none; }
+  .hero { padding: 122px 0 76px; }
+  .hero-grid { grid-template-columns: minmax(0, 1fr); }
+  .hero-copy { max-width: 660px; }
+  .hero-visual { max-width: 520px; margin: 48px auto 10px; width: 100%; }
+  .hero-float { left: -8px; }
+  .hero-float.top { right: -8px; }
+  .stats-strip-inner { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 0; padding: 20px 0; }
+  .strip-stat:nth-child(2) { border-right: 0; }
+  .audience-grid { grid-template-columns: minmax(0, 1fr); }
+  .audience-card { padding: 20px; }
+  .cta-band { grid-template-columns: minmax(0, 1fr); }
+  .cta-band .cta-actions { justify-content: flex-start; }
+  .landing-head { margin-bottom: 28px; }
+  .auth-shell { grid-template-columns: minmax(0, 1fr); }
+  .auth-side { display: none; }
+  .auth-topbar .brand { display: inline-flex; }
+  .auth-main { padding: 22px 22px 30px; }
+  .auth-card { margin-top: 26px; }
+  .welcome-band { grid-template-columns: minmax(0, 1fr); }
+  .welcome-progress { max-width: 430px; }
+  .contract-layout { grid-template-columns: minmax(0, 1fr); }
+  .case-editor { position: static; scroll-margin-top: 82px; }
+  .lesson-progress-box .row { flex-wrap: wrap; }
+  .exercise-layout { grid-template-columns: minmax(0, 1fr); }
+  .law-detail { grid-template-columns: minmax(0, 1fr); }
+  .tree-result-actions .btn { flex: 1 1 auto; }
+  .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grade-view-grid { grid-template-columns: minmax(0, 1fr); }
+  .demo-accounts { grid-template-columns: minmax(0, 1fr); }
+  .demo-account { flex-direction: row; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .demo-account .da-mail { margin-left: auto; }
+  .data-summary-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* ≤ 720px */
+@media (max-width: 720px) {
+  .container { width: min(1200px, 100% - 32px); }
+  .page-content { padding: 18px 14px 34px; }
+  .topbar { padding: 0 12px; height: 60px; }
+  .user-menu-name { display: none; }
+  .topbar-crumbs strong { font-size: .8rem; }
+  .page-head { margin-bottom: 16px; gap: 12px; }
+  .page-head h1 { font-size: 1.5rem; }
+  .page-head-actions { width: 100%; }
+  .page-head-actions .btn { flex: 1 1 auto; }
+  .grid-2, .grid-3 { grid-template-columns: minmax(0, 1fr); }
+  .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .method-grid { grid-template-columns: minmax(0, 1fr); }
+  .method-card { padding: 22px; }
+  .stats-strip-inner { gap: 12px 0; }
+  .strip-stat strong { font-size: 1.4rem; }
+  .strip-stat span { font-size: .7rem; }
+  .strip-stat { gap: 9px; padding: 0 8px; }
+  .step-card { padding: 16px 14px; }
+  .quiz-grid { grid-template-columns: minmax(0, 1fr); }
+  .tree-picker-grid { grid-template-columns: minmax(0, 1fr); }
+  .continue-strip { grid-template-columns: minmax(0, 1fr); }
+  .form-grid, .form-grid.cols-3 { grid-template-columns: minmax(0, 1fr); }
+  .span-2 { grid-column: auto; }
+  .rule-check-list { grid-template-columns: minmax(0, 1fr); }
+  .tabs:has([data-ex-tab], [data-cfg-tab]) { align-items: stretch; }
+  [data-ex-tab], [data-cfg-tab] { flex: 1 1 0; white-space: normal; justify-content: center; padding: 10px 4px; font-size: .8rem; gap: 4px; }
+  .dashboard-exercise .ms-body { flex-basis: calc(100% - 56px); }
+  .dashboard-exercise .tag { max-width: 100%; white-space: normal; }
+  .dashboard-exercise .ms-body span { display: flex; gap: 5px; align-items: center; }
+  .tree-body { padding: 16px; }
+  .tree-hint { padding-left: 0; }
+  .tree-stage-head { padding: 12px 14px; }
+  .tree-progress-dots { display: none; }
+  .law-detail-banner, .law-detail-body { padding: 15px; }
+  .law-board { padding: 10px; border-radius: 16px; }
+  .law-compare { grid-template-columns: minmax(0, 1fr); }
+  .law-steps { grid-template-columns: minmax(0, 1fr); }
+  .welcome-band { border-radius: 18px; padding: 20px; }
+  .welcome-progress { padding: 14px; gap: 14px; }
+  .contract-doc { padding: 16px; }
+  .contract-parties { grid-template-columns: minmax(0, 1fr); }
+  .check-grid { grid-template-columns: minmax(0, 1fr); }
+  .review-answer-row { grid-template-columns: minmax(0, 1fr); }
+  .review-clause-head { flex-direction: column; }
+  .quiz-play-top { align-items: flex-start; }
+  .quiz-card-play { padding: 18px 15px; border-radius: 18px; }
+  .quiz-result-hero { padding: 24px 16px; border-radius: 18px; }
+  .quiz-score-big strong { font-size: 2.8rem; }
+  .result-score-hero { padding: 15px; gap: 13px; }
+  .result-score-hero .score-circle { width: 70px; height: 70px; }
+  .result-score-hero .score-circle strong { font-size: 1.4rem; }
+  .exercise-detail { padding: 16px; border-radius: 16px; }
+  .profile-card { padding: 38px 18px 20px; }
+  .notif-item { padding: 13px 12px; gap: 10px; }
+  .notif-item.unread::before { display: none; }
+  .theme-options { grid-template-columns: repeat(3, 1fr); gap: 7px; }
+  .theme-option { padding: 7px 5px; font-size: .72rem; }
+  .modal-overlay { padding: 10px; align-items: flex-end; }
+  .modal { border-radius: 20px 20px 14px 14px; max-height: calc(100vh - 20px); width: 100%; }
+  .modal-head { padding: 16px 16px 12px; }
+  .modal-body { padding: 14px 16px; }
+  .modal-foot { padding: 12px 16px; border-radius: 0 0 20px 14px; }
+  .modal-foot .btn { flex: 1 1 auto; }
+  .toast-root { right: 12px; bottom: 12px; }
+  .manage-card { padding: 14px; flex-wrap: wrap; }
+  .manage-card .mc-actions { width: 100%; justify-content: flex-start; padding-top: 9px; border-top: 1px dashed var(--line); }
+  .manage-toolbar .search-box { max-width: none; flex-basis: 100%; }
+  .manage-toolbar .select { flex: 1 1 130px; min-width: 0; }
+  .admin-shortcuts, .backup-actions { grid-template-columns: minmax(0, 1fr); }
+  .hbar-row { grid-template-columns: minmax(90px, 1fr) minmax(0, 1.4fr) 38px; gap: 8px; font-size: .78rem; }
+  .analysis-table td .hbar-row { grid-template-columns: minmax(0, 1fr) 70px 38px; }
+  .chart-card, .config-card { padding: 16px; border-radius: 16px; }
+  .section-head { margin-bottom: 11px; }
+  .auth-main { padding: 18px 16px 26px; }
+  .auth-card.wide { width: 100%; }
+  .auth-card-head h2 { font-size: 1.55rem; }
+  .pending-strip { padding: 14px; }
+  .toolbar .search-box { max-width: none; flex-basis: 100%; }
+  .toolbar .select { flex: 1 1 130px; min-width: 0; }
+  .grade-paper .gp-content { max-height: 260px; }
+}
+
+/* ≤ 560px */
+@media (max-width: 560px) {
+  .hero { padding: 104px 0 62px; }
+  .hero-copy h1 { font-size: 2.05rem; }
+  .hero-copy > p { font-size: .9rem; }
+  .hero-actions .btn { flex: 1 1 100%; }
+  .hero-doc { padding: 16px; border-radius: 18px; }
+  .hero-visual { margin: 6px auto 0; }
+  .hero-float { display: none; }
+  .hero-trust { gap: 10px 14px; font-size: .73rem; }
+  .guest-header .brand-text strong { font-size: 1.15rem; }
+  .guest-actions .btn-primary { padding: 0 11px; font-size: .76rem; }
+  .landing-section { padding: 48px 0; }
+  .landing-head h2 { font-size: 1.65rem; }
+  .steps-grid { grid-template-columns: minmax(0, 1fr); }
+  .footer-grid { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .guest-footer { padding-top: 40px; }
+  .footer-bottom { margin-top: 26px; flex-direction: column; gap: 6px; }
+  .cta-band { padding: 24px 20px; border-radius: 20px; }
+  .cta-band .cta-actions .btn { flex: 1 1 100%; }
+  .stats-strip-inner { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .strip-stat { border-right: 0; }
+  .welcome-copy h1 { font-size: 1.5rem; }
+  .welcome-progress { flex-direction: column; align-items: flex-start; }
+  .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stat-card { padding: 13px 14px; border-radius: 14px; }
+  .stat-card .stat-value { font-size: 1.38rem; }
+  .stat-label { font-size: .72rem; }
+  .stat-meta { font-size: .7rem; }
+  .eyebrow { font-size: .67rem; }
+  .section-head h2 { font-size: 1rem; }
+  .contract-doc-top { flex-direction: column; }
+  .contract-stamp { align-self: flex-start; }
+  .case-pill { flex: 1 1 100%; justify-content: flex-start; }
+  .tree-options .tree-option { font-size: .85rem; padding: 11px 12px; }
+  .tree-question h2 { font-size: 1.1rem; }
+  .tree-result-banner { padding: 13px; }
+  .tree-result-banner h2 { font-size: 1.14rem; }
+  .quiz-q-text { font-size: 1.08rem; }
+  .quiz-opt { padding: 11px 12px; font-size: .85rem; }
+  .quiz-result-stats { gap: 14px; }
+  .notif-body-head { flex-direction: column; gap: 4px; }
+  .kv-grid { grid-template-columns: minmax(0, 1fr); }
+  .data-summary-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .editor-card { padding: 15px; }
+  .seg-radio { grid-template-columns: minmax(0, 1fr); }
+  .tree-pick-card { padding: 16px; }
+  .bar-chart { height: 160px; gap: 6px; }
+  .bar-label { font-size: .66rem; }
+  .modal-head h2 { font-size: 1rem; }
+  .modal-overlay { padding: 0; }
+  .modal { border-radius: 20px 20px 0 0; max-height: 92vh; margin: auto 0 0; }
+  .modal-foot { border-radius: 0; }
+  .table-wrap { border-radius: 14px; }
+  .auth-row { align-items: flex-start; flex-direction: column; }
+  .auth-success { padding: 18px; }
+  .theme-preview { height: 48px; }
+}
+
+/* Very narrow */
+@media (max-width: 390px) {
+  .grid-4 { grid-template-columns: minmax(0, 1fr); }
+  .stats-strip-inner { grid-template-columns: minmax(0, 1fr); }
+  .strip-stat { border-right: 0; }
+  .topbar-bell { width: 36px; height: 36px; }
+  .hero-copy h1 { font-size: 1.85rem; }
+}
+
+/* Print */
+@media print {
+  .sidebar, .topbar, .guest-header, .guest-footer, .toast-root, .sidebar-backdrop, .page-head-actions, .btn { display: none !important; }
+  .app-main { margin: 0; width: 100%; }
+  body { background: #fff; }
+  .page-content { padding: 0; }
+}
