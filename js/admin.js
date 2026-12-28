@@ -202,7 +202,7 @@
      ========================================================================== */
   CL.registerPage('admin-user', async function (ctx) {
     const { root, user, api } = ctx;
-    const state = { users: [], filter: { search: '', role: 'all', status: 'all' } };
+    const state = { users: [], filter: { search: '', role: 'all', status: 'all', sort: 'default' } };
     const ROLES = ['student', 'teacher', 'admin'];
     const STATUSES = ['active', 'pending', 'locked', 'rejected'];
     const statusParam = ui.param('status');
@@ -231,12 +231,23 @@
     }
     function filtered() {
       const q = state.filter.search.trim().toLowerCase();
-      return state.users.filter((u) => {
+      const rows = state.users.filter((u) => {
         if (state.filter.role !== 'all' && u.role !== state.filter.role) return false;
         if (state.filter.status !== 'all' && u.status !== state.filter.status) return false;
         if (!q) return true;
         return [u.name, u.email, u.code, u.className, u.phone, u.bio].join(' ').toLowerCase().includes(q);
       });
+      if (state.filter.sort === 'az' || state.filter.sort === 'za') {
+        const dir = state.filter.sort === 'az' ? 1 : -1;
+        // Sắp xếp trên bản sao để state.users giữ nguyên thứ tự gốc cho lựa chọn "Mặc định".
+        // localeCompare với 'vi' xếp đúng tên có dấu/thanh điệu tiếng Việt, không xếp theo mã Unicode thô.
+        return rows.slice().sort((a, b) => {
+          const byName = String(a.name || '').localeCompare(String(b.name || ''), 'vi');
+          if (byName) return dir * byName;
+          return dir * String(a.email || '').localeCompare(String(b.email || ''), 'vi');
+        });
+      }
+      return rows;
     }
     function actionButtons(u) {
       const isSelf = u.id === user.id;
@@ -386,11 +397,12 @@
     async function onRootClick(e) {
       if (e.target.closest('#newUserBtn') || e.target.closest('[data-empty-new-user]')) { openUserModal(null); return; }
       if (e.target.closest('[data-clear-user-filter]')) {
-        state.filter = { search: '', role: 'all', status: 'all' };
+        state.filter = { search: '', role: 'all', status: 'all', sort: 'default' };
         setStatusFilter('all');
         const s = document.getElementById('userSearch'); if (s) s.value = '';
         const r = document.getElementById('userRoleFilter'); if (r) r.value = 'all';
         const st = document.getElementById('userStatusFilter'); if (st) st.value = 'all';
+        const so = document.getElementById('userSort'); if (so) so.value = 'default';
         renderTable();
         return;
       }
@@ -463,6 +475,7 @@
           '<div class="search-box"><span class="icon">' + ic('search') + '</span><input class="input" id="userSearch" type="search" placeholder="Tìm theo họ tên, email, mã sinh viên, lớp, số điện thoại…" aria-label="Tìm kiếm người dùng" autocomplete="off"></div>' +
           '<select class="select" id="userRoleFilter" aria-label="Lọc theo vai trò" style="width:auto">' + optionsHTML([['all', 'Tất cả vai trò']].concat(ROLES.map((r) => [r, ui.roleLabel(r)])), 'all') + '</select>' +
           '<select class="select" id="userStatusFilter" aria-label="Lọc theo trạng thái" style="width:auto">' + optionsHTML([['all', 'Tất cả trạng thái']].concat(STATUSES.map((s) => [s, (ui.USER_STATUS[s] || [s])[0]])), 'all') + '</select>' +
+          '<select class="select" id="userSort" aria-label="Sắp xếp theo tên người dùng" style="width:auto">' + optionsHTML([['default', 'Mặc định'], ['az', 'Tên A–Z'], ['za', 'Tên Z–A']], state.filter.sort) + '</select>' +
           '<span class="result-count" id="userResultCount"></span>' +
         '</div>' +
         '<div class="table-wrap"><table class="table"><thead><tr><th>Người dùng</th><th>Vai trò</th><th>Trạng thái</th><th>Mã SV / Lớp</th><th>Liên hệ</th><th>Hoạt động gần nhất</th><th class="right">Thao tác</th></tr></thead><tbody id="userTableBody"></tbody></table></div>' +
@@ -473,6 +486,7 @@
       const statusSelect = document.getElementById('userStatusFilter');
       statusSelect.value = state.filter.status;
       statusSelect.addEventListener('change', (e) => { setStatusFilter(e.target.value); renderTable(); });
+      document.getElementById('userSort').addEventListener('change', (e) => { state.filter.sort = e.target.value; renderTable(); });
       updateCounts();
       renderTable();
     }
