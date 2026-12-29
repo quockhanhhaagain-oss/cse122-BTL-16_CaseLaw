@@ -126,6 +126,82 @@ def run(page):
     fit(page, 'Quản trị viên phê duyệt tài khoản')
 
 
+def student_case(page):
+    """Theo cùng hợp đồng giao trễ từ cây quyết định đến đủ 5 điều khoản."""
+    def records():
+        return page.evaluate('''() => {
+            const db = JSON.parse(localStorage.getItem('caselaw.db.v1'));
+            return {
+                trees: db.treeAttempts.filter(a => a.userId === 3),
+                cases: db.caseAnalyses.filter(a => a.studentId === 3 && a.caseId === 1),
+                log: db.activityLog.filter(a => ['tree', 'analysis'].includes(a.type))
+            };
+        }''')
+
+    tree = next(t for t in DB['decisionTrees'] if t['id'] == 'dt-1')
+    result = next(n for n in tree['nodes'] if n.get('outcome') == 'success')
+    case = next(c for c in DB['cases'] if c['id'] == tree['caseId'])
+    page.goto('/student-decision-tree.html?tree=dt-1')
+    for answer in [1, 1, 2, 1]:
+        page.click(f'[data-tree-opt="{answer}"]')
+        expect(page.locator('.tree-feedback.good')).to_be_visible()
+        page.click('[data-tree-next]')
+    expect(page.locator('#treeSide')).to_contain_text(result['title'])
+    saved = records()
+    assert len(saved['trees']) == 1 and saved['trees'][0]['resultNodeId'] == result['id']
+    page.reload()
+    expect(page.locator('.tree-result')).to_contain_text(result['explanation'])
+    expect(page.locator('.tree-result .legal-basis-item strong')).to_have_text(
+        [rule['article'] for rule in result['legalBasis']])
+    assert records() == saved
+    fit(page, '05 Kết luận sau khi tải lại')
+    page.locator('[data-tree-reset]').click()
+    expect(page.locator('.tree-question')).to_be_visible()
+    assert 'attempt=' not in page.url
+    page.goto(f"/student-decision-tree.html?tree=dt-2&attempt={saved['trees'][0]['id']}")
+    expect(page.locator('.tree-question')).to_be_visible()
+    expect(page.locator('[data-pick-tree="dt-2"]')).to_have_attribute('aria-pressed', 'true')
+    assert 'attempt=' not in page.url
+    page.locator('#treeSide a[data-tree-attempt]').first.click()
+    expect(page.locator('.tree-result')).to_contain_text(result['title'])
+    page.click('#restartTreeBtn')
+    expect(page.locator('.tree-question')).to_be_visible()
+    assert 'attempt=' not in page.url
+    page.reload()
+    expect(page.locator('.tree-question')).to_be_visible()
+    page.locator('#treeSide a[data-tree-attempt]').first.click()
+    expect(page.locator('.tree-result')).to_contain_text(result['title'])
+    assert records() == saved
+    page.locator('.tree-result-actions a[href="student-contract-case.html?case=1"]').click()
+    expect(page.locator('.page-head-actions')).to_contain_text('Đã lưu 2/5')
+    for number, liability in [(3, 'Phạt vi phạm 5%'), (4, 'Bồi thường thiệt hại'), (5, None)]:
+        expect(page.locator(f'[data-clause="cl-1-{number}"].is-active')).to_be_visible()
+        if liability:
+            page.locator('label[for="violatedYes"]').click()
+            page.locator(f'label.check-pill:has(input[value="{liability}"])').click()
+        else:
+            page.locator('label[for="violatedNo"]').click()
+        page.click('#saveClauseBtn')
+        expect(page.locator('.page-head-actions')).to_contain_text(f'Đã lưu {number}/5')
+    page.click('#completeBtn')
+    expect(page.locator('.score-circle strong')).to_have_text('100')
+    completed = records()
+    assert completed['trees'] == saved['trees']
+    assert len(completed['cases']) == 1 and completed['cases'][0]['score'] == 100
+    page.reload()
+    expect(page.locator('.score-circle strong')).to_have_text('100')
+    expect(page.locator('.case-overview-card')).to_contain_text(case['sampleConclusion'])
+    for i, clause in enumerate(case['clauses']):
+        expect(page.locator('.review-clause').nth(i)).to_contain_text(clause['suggested']['explanation'])
+    assert records() == completed
+    fit(page, '06 Đối chiếu năm điều khoản')
+    page.click('#backToEditBtn')
+    expect(page.locator('[data-clause]').first).to_be_disabled()
+    page.click('#viewResultBtn')
+    expect(page.locator('.score-circle strong')).to_have_text('100')
+    assert records() == completed
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--browser', help='Đường dẫn đến tệp thực thi Brave hoặc Chrome')
@@ -142,6 +218,13 @@ def main():
             errors = []
             page.on('pageerror', lambda err: errors.append(str(err)))
             run(page)
+            # Tách dữ liệu khỏi luồng trước: hợp đồng mẫu bắt đầu với 2/5 điều khoản.
+            case_page = browser.new_page(base_url=f'http://127.0.0.1:{server.server_port}',
+                                         viewport=page.viewport_size, locale='vi-VN')
+            case_page.set_default_timeout(10000)
+            case_page.on('pageerror', lambda err: errors.append(str(err)))
+            demo(case_page, 3)
+            student_case(case_page)
             if errors:
                 raise AssertionError(errors)
             print(f'OK: {opts.width}px, không có ngoại lệ JavaScript')

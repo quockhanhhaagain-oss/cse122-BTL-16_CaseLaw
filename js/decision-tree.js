@@ -12,8 +12,18 @@
     let el = null;
     let state = null;
 
-    function reset() {
+    function reset(attempt) {
       state = { nodeId: tree.startNodeId, locked: false, selectedIndex: null, history: [], saved: {}, lastResult: null };
+      // Mở lại đúng nút kết luận đã lưu, không gọi handleResult lần nữa.
+      const result = attempt && findNode(tree, attempt.resultNodeId);
+      if (result && result.type === 'result' && result.outcome !== 'retry') {
+        state.nodeId = result.id;
+        state.lastResult = result;
+        state.saved[result.id] = true;
+        state.history = (attempt.path || []).map((h) => ({ question: h.q, selected: h.answer, correct: h.correct }));
+      } else if (o.onReset) {
+        o.onReset();
+      }
       render();
       notify();
     }
@@ -164,11 +174,11 @@
       }
     }
 
-    function mount(target) {
+    function mount(target, attempt) {
       el = target;
       el.classList.add('tree-stage');
       el.addEventListener('click', handleClick);
-      reset();
+      reset(attempt);
       return api;
     }
 
@@ -247,6 +257,16 @@
     let player = null;
     let currentTree = null;
 
+    function treeUrl(id, attemptId) {
+      const params = new URLSearchParams({ tree: id });
+      if (attemptId) params.set('attempt', attemptId);
+      return 'student-decision-tree.html?' + params;
+    }
+
+    function updateUrl(attemptId) {
+      try { history.replaceState(null, '', treeUrl(selectedId, attemptId)); } catch (err) { /* file:// */ }
+    }
+
     function attemptsHTML() {
       const rows = attempts.slice(0, 6);
       if (!rows.length) return '<p class="text-sm text-muted">Bạn chưa hoàn thành cây quyết định nào. Kết quả làm bài sẽ được lưu tự động khi bạn đi đến kết luận.</p>';
@@ -254,7 +274,10 @@
         const t = trees.find((tr) => tr.id === a.treeId);
         const tone = a.outcome === 'success' ? 'badge-green' : a.outcome === 'warn' ? 'badge-amber' : 'badge-slate';
         const label = a.outcome === 'success' ? 'Kết luận đầy đủ' : a.outcome === 'warn' ? 'Cần lưu ý' : 'Đã hoàn thành';
-        return '<div class="tree-history-item"><span class="th-step">' + ui.icon('check') + '</span><div class="th-body"><strong>' + ui.esc(a.resultTitle || (t ? t.title : 'Cây quyết định')) + '</strong><span>' + ui.esc((t ? t.title : '') ) + ' · ' + a.steps + ' bước · ' + ui.esc(ui.fmtRelative(a.completedAt)) + '</span><div class="mt-4"><span class="badge ' + tone + '">' + label + '</span></div></div></div>';
+        const node = t && findNode(t, a.resultNodeId);
+        const review = node && node.type === 'result' && node.outcome !== 'retry'
+          ? '<a class="link-btn mt-8" data-tree-attempt href="' + ui.esc(treeUrl(t.id, a.id)) + '#treeStageMount">Xem lại kết luận ' + ui.icon('arrowRight') + '</a>' : '';
+        return '<div class="tree-history-item"><span class="th-step">' + ui.icon('check') + '</span><div class="th-body"><strong>' + ui.esc(a.resultTitle || (t ? t.title : 'Cây quyết định')) + '</strong><span>' + ui.esc((t ? t.title : '') ) + ' · ' + a.steps + ' bước · ' + ui.esc(ui.fmtRelative(a.completedAt)) + '</span><div class="mt-4"><span class="badge ' + tone + '">' + label + '</span></div>' + review + '</div></div>';
       }).join('') + '</div>';
     }
 
@@ -312,7 +335,7 @@
 
       root.querySelectorAll('[data-pick-tree]').forEach((btn) => btn.addEventListener('click', () => {
         selectedId = btn.dataset.pickTree;
-        try { history.replaceState(null, '', 'student-decision-tree.html?tree=' + encodeURIComponent(selectedId)); } catch (err) { /* ignore */ }
+        updateUrl();
         render();
       }));
       const restart = document.getElementById('restartTreeBtn');
@@ -321,13 +344,18 @@
       player = createTreePlayer(currentTree, {
         user: user,
         onUpdate() { renderSide(); },
-        async onSaved(attempt) {
+        onReset() { if (ui.param('attempt')) updateUrl(); },
+        async onSaved(attempt, node) {
           attempts = await ctx.api.trees.attempts(user.id);
+          if (attempt.treeId === selectedId && player.getState().lastResult === node) updateUrl(attempt.id);
           renderSide();
           ui.toast('Đã lưu kết quả cây quyết định vào hồ sơ học tập.', 'success');
         }
       });
-      player.mount(document.getElementById('treeStageMount'));
+      const saved = attempts.find((a) => a.id === Number(ui.param('attempt')) && a.treeId === selectedId);
+      const stage = document.getElementById('treeStageMount');
+      player.mount(stage, saved);
+      if (saved && location.hash === '#treeStageMount') stage.scrollIntoView({ block: 'start' });
     }
     render();
   });

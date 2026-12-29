@@ -1,17 +1,18 @@
 # Checklist Phase 2 — Việc nhóm cần tự thực hiện
 
-> **Trạng thái: CHƯA THỰC HIỆN.** Toàn bộ Phase 1 (website, dữ liệu mẫu, kiểm thử, tài liệu kỹ thuật, đẩy mã nguồn) đã xong. Phase 2 dưới đây là hướng dẫn và danh sách việc **nhóm tự làm** khi đến lượt nộp minh chứng: giao việc, thiết kế Canva/Figma, slide thuyết trình và quay video OBS.
+> **Đang thực hiện, 29/12/2026.** Có bảng công việc và tệp Figma. Cần rà soát các PR, xác nhận danh sách màn hình được duyệt và tự thực hiện phần trình bày, OBS sau cùng.
 
 ## A. Giao việc & theo dõi
 
 - [ ] Họp nhóm, chốt phân công theo `docs/team-assignment.md`.
-- [ ] Lập bảng theo dõi (mẫu bên dưới) và biên bản họp thật.
+- [x] Lập bảng Trello và giao 9 việc trên VietCodeDi.
+- [ ] Bổ sung biên bản họp thật nếu có.
 - [ ] Chốt danh sách màn hình được duyệt để quay video.
 - [ ] Chốt lịch kiểm tra chéo giữa các thành viên.
 
 ## B. Canva / Figma / PowerPoint
 
-- [ ] Tạo mockup trên Canva hoặc Figma (tối thiểu các màn hình trọng tâm: trang chủ, bảng điều khiển sinh viên, cây quyết định, phân tích hợp đồng, trắc nghiệm, quản lý giảng viên, quản trị).
+- [x] [Figma](https://www.figma.com/design/NmFjbVRsrJYx1AzN3IwXj5/CaseLaw---BTL-16) có sơ đồ, 24 wireframe và ảnh tham chiếu hai kích thước. Xem [phạm vi hỗ trợ AI](ai-usage-report.md).
 - [ ] Dùng đúng hệ thống thiết kế trong `design/design-notes.md` (màu, chữ, bo góc).
 - [ ] Xuất ảnh PNG vào `design/` nếu cần minh chứng; dán liên kết thật vào `design/figma-link.txt`.
 - [ ] Làm slide thuyết trình (PowerPoint hoặc Canva) theo cấu trúc gợi ý ở mục D.
