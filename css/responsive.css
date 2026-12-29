@@ -160,6 +160,9 @@ html[data-font="small"] body { font-size: .9rem; }
   .quiz-play-top { align-items: flex-start; }
   .quiz-card-play { padding: 18px 15px; border-radius: 18px; }
   .quiz-result-hero { padding: 24px 16px; border-radius: 18px; }
+  .quiz-review-options { width: 100%; }
+  .quiz-review-options button { flex: 1 1 auto; padding-inline: 8px; min-height: 44px; }
+  .quiz-review-options button:first-child { flex-shrink: 0; }
   .quiz-score-big strong { font-size: 2.8rem; }
   .result-score-hero { padding: 15px; gap: 13px; }
   .result-score-hero .score-circle { width: 70px; height: 70px; }
