@@ -8,7 +8,7 @@
 
 - **Trợ lý lập trình AI trong OpenCode** (mô hình ngôn ngữ lớn): hỗ trợ sinh mã nguồn HTML/CSS/JavaScript, soạn dữ liệu mẫu JSON, viết kịch bản kiểm thử Playwright, soạn thảo tài liệu và rà soát lỗi.
 - **Trình duyệt tự động (Playwright + Brave)** do kịch bản kiểm thử điều khiển: dùng để chạy kiểm thử giao diện, không dùng để tạo nội dung.
-- Không sử dụng AI để tạo liên kết Figma/Canva, video OBS, commit giả hay minh chứng cá nhân.
+- Trợ lý đã hỗ trợ dựng, nhập và chia sẻ [tệp Figma](https://www.figma.com/design/NmFjbVRsrJYx1AzN3IwXj5/CaseLaw---BTL-16) từ nguyên mẫu đã chạy. Chưa thực hiện video OBS trong đợt này.
 
 ## 2. Phạm vi sử dụng
 
@@ -20,7 +20,8 @@
 | Tài liệu `README.md`, `docs/`, `design/` | Có | AI soạn thảo từ yêu cầu và kết quả thực tế của dự án |
 | Ý tưởng giao diện, bảng màu, bố cục | Có | Nhóm chọn và điều chỉnh qua các vòng phản hồi |
 | Nội dung pháp lý | Có, **cần kiểm chứng** | Chỉ phục vụ học tập, xem mục 5 |
-| Video OBS, slide, mockup Canva/Figma, biên bản họp | Không | Nhóm tự thực hiện ở Phase 2 nếu được yêu cầu |
+| Figma | Có | Wireframe chỉnh sửa được, kèm ảnh tĩnh chụp hai kích thước. Tệp được dựng sau khi triển khai nguyên mẫu. |
+| Video OBS, slide, biên bản họp | Không | Chưa thực hiện trong đợt này |
 
 ## 3. Cách nhóm sử dụng và kiểm soát
 
@@ -39,7 +40,7 @@
 
 - Đọc, hiểu và có thể tự giải thích mọi dòng mã, dữ liệu, tài liệu trước khi bảo vệ.
 - Tự kiểm tra lại trên máy từng thành viên; không nộp sản phẩm nếu chưa hiểu.
-- Tự thực hiện Phase 2 (video OBS có mặt + giọng nói, slide, mockup, biên bản họp) — không để AI làm thay hoặc tạo minh chứng không có thật.
+- Tự thực hiện video OBS có mặt và giọng nói, trình bày và làm lại thao tác được yêu cầu, ghi nhận phần việc cá nhân đúng thực tế.
 - Chỉ rõ phần nào có hỗ trợ của AI khi giảng viên hỏi; báo cáo này là một phần của khai báo đó.
 
 ## 5. Lưu ý về nội dung pháp lý
@@ -53,6 +54,18 @@
   - Khoản 4 Điều 418 BLDS 2015 đã được sửa thành khoản 3 Điều 418 cho thỏa thuận phạt vi phạm.
 - Các dẫn chiếu còn lại (Điều 117, 122, 123, 125, 129, 131, 351, 357, 360, 419, 423, 425, 428, 468 BLDS 2015; Điều 300–302 Luật Thương mại 2005) nhóm vẫn cần đối chiếu văn bản gốc trước khi trình bày như kiến thức chuẩn.
 
-## 6. Cam kết
+## 6. Đợt công việc của SV1, ngày 29/12/2026
+
+Yêu cầu chính: tiếp tục xử lý các thẻ của Hà Quốc Khánh theo mô tả trên Trello. Trợ lý lập trình trong OpenCode đọc mã nguồn, viết các thay đổi, chạy kiểm thử tự động trên dữ liệu mẫu, chụp ảnh, ghi tài liệu và thực hiện thao tác Git/GitHub trên tài khoản của trưởng nhóm. Tác giả ghi trong Git phản ánh tài khoản sử dụng. Mức độ tự làm và khả năng giải thích của từng người cần được xác nhận riêng khi rà soát và bảo vệ.
+
+| Thẻ | Phần AI hỗ trợ và cách kiểm tra |
+|---|---|
+| TASK-04 | Tái hiện lỗi focus khi mở menu bằng Enter với hiệu ứng mặc định; sửa CSS và kiểm tra Tab, Enter, Escape, lựa chọn trên cây mẫu và sơ đồ. Đối chiếu 6 ảnh đầu trang với ảnh đã nhúng trong Figma. |
+| TASK-01 | Thiết kế điều khiển HTML, CSS, xử lý ẩn/hiện câu theo kết quả và nhãn bỏ trống. Dùng đồng hồ Playwright để tạo lượt hết giờ; so sánh điểm, thứ tự, lời giải, lịch sử và bản ghi bài tập trước/sau khi lọc. |
+| TASK-07 | Tái hiện lỗi tải lại mất kết luận, khôi phục lượt đã lưu và thêm liên kết xem lại. Đối chiếu kết luận, các căn cứ và năm lời giải mẫu trong `db.json`, kiểm tra số lượt và nhật ký khi tải lại. |
+
+Kiểm tra con người còn lại: đọc diff, tự chạy và giải thích vì sao lọc câu không thay đổi điểm, vì sao mở lại một lượt không được ghi thêm kết quả. Các phép đối chiếu dữ liệu chỉ kiểm tra sự nhất quán với ví dụ học tập; phần pháp lý cần được kiểm chứng với nguồn chính thức.
+
+## 7. Cam kết
 
 Nhóm cam kết báo cáo trung thực phạm vi sử dụng AI, không che giấu và không phóng đại phần việc cá nhân; mọi sản phẩm nộp kèm là sản phẩm nhóm chịu trách nhiệm cuối cùng.
