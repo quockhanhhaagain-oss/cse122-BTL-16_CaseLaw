@@ -39,20 +39,74 @@ def fit(page, name):
     print('OK:', name)
 
 
-def run(page):
+def tab_to(page, target):
+    """Đi theo thứ tự phím Tab thực tế, không đặt focus thẳng vào phần tử."""
+    for _ in range(35):
+        if target.evaluate('el => el === document.activeElement'):
+            return
+        page.keyboard.press('Tab')
+    expect(target).to_be_focused(timeout=500)
+
+
+def guest_link(page, destination):
+    menu = page.locator('#guestMenuBtn')
+    nav = page.locator('#guestNav')
+    if menu.is_visible():
+        tab_to(page, menu)
+        page.keyboard.press('Enter')
+        expect(menu).to_have_attribute('aria-expanded', 'true')
+        expect(nav.locator('a').first).to_be_focused()
+        page.keyboard.press('Escape')
+        expect(menu).to_be_focused()
+        expect(menu).to_have_attribute('aria-expanded', 'false')
+        page.keyboard.press('Enter')
+    tab_to(page, nav.locator(f'a[href="{destination}"]'))
+    page.keyboard.press('Enter')
+    page.wait_for_url('**/' + destination)
+
+
+def visitor_flow(page):
     page.goto('/index.html')
     expect(page.locator('.method-card')).to_have_count(4)
-    page.goto('/visitor-tree-preview.html')
+    fit(page, '01 Trang chủ')
+    guest_link(page, 'visitor-tree-preview.html')
+    expect(page.locator('#previewTreeStage .tree-option')).to_have_count(3)
+    fit(page, '02 Cây mẫu')
+    tab_to(page, page.locator('[data-tree-opt="1"]'))
+    page.keyboard.press('Enter')
+    expect(page.locator('.tree-feedback.bad')).to_contain_text('Chưa chính xác')
+    page.locator('[data-tree-next]').press('Enter')
+    page.locator('[data-tree-reset]').press('Enter')
+    expect(page.locator('#previewTreeSide .tree-history-item')).to_have_count(0)
     for choice in [0, 1]:
-        page.click(f'[data-tree-opt="{choice}"]')
-        page.click('[data-tree-next]')
+        page.locator(f'[data-tree-opt="{choice}"]').press('Enter')
+        expect(page.locator('.tree-feedback.good')).to_be_visible()
+        page.locator('[data-tree-next]').press('Enter')
     expect(page.locator('.tree-result')).to_contain_text('Căn cứ pháp lý')
-    fit(page, 'Cây quyết định mẫu')
-    page.goto('/visitor-law-overview.html')
+    expect(page.locator('#previewTreeSide .tree-history-item')).to_have_count(2)
+    fit(page, '02 Kết luận cây mẫu')
+    page.locator('#pageRoot a[href="index.html"]').press('Enter')
+    expect(page.locator('.method-card')).to_have_count(4)
+    guest_link(page, 'visitor-law-overview.html')
     expect(page.locator('[data-law-node]')).to_have_count(12)
-    page.locator('[data-law-node="luat-dan-su"]').press('Enter')
-    expect(page.locator('#lawDetailMount')).to_contain_text('Dân sự')
-    fit(page, 'Sơ đồ pháp luật bằng bàn phím')
+    expect(page.locator('.law-link')).to_have_count(11)
+    fit(page, '03 Sơ đồ pháp luật')
+    civil = page.locator('[data-law-node="luat-dan-su"]')
+    tab_to(page, civil)
+    page.keyboard.press('Enter')
+    expect(civil).to_be_focused()
+    expect(page.locator('.law-detail-banner h2')).to_have_text('Luật Dân sự')
+    page.reload()
+    expect(page.locator('.law-detail-banner h2')).to_have_text('Luật Dân sự')
+    page.locator('#lawQuickChips [data-law-chip="luat-thuong-mai"]').click()
+    expect(page.locator('.law-detail-banner h2')).to_have_text('Luật Thương mại')
+    fit(page, '03 Chọn ngành luật')
+    page.locator('#pageRoot a[href="index.html"]').press('Enter')
+    expect(page.locator('.method-card')).to_have_count(4)
+
+
+def run(page):
+    visitor_flow(page)
 
     demo(page, 3)
     page.locator('[data-open-topic="4"]').first.click()

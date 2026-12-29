@@ -66,7 +66,8 @@ html[data-font="small"] body { font-size: .9rem; }
 .law-scroll-hint { display: none; }
 @media (max-width: 900px) {
   .law-scroll-hint { display: block; margin-bottom: 8px; }
-  .guest-nav { position: absolute; left: 14px; right: 14px; top: 74px; flex-direction: column; align-items: stretch; gap: 3px; padding: 10px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow-lg); opacity: 0; visibility: hidden; transform: translateY(-8px); transition: opacity .2s, transform .2s, visibility .2s; margin: 0; z-index: 20; }
+  /* Mở khóa focus ngay khi mở menu, chỉ tạo hiệu ứng cho phần hiển thị. */
+  .guest-nav { position: absolute; left: 14px; right: 14px; top: 74px; flex-direction: column; align-items: stretch; gap: 3px; padding: 10px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow-lg); opacity: 0; visibility: hidden; transform: translateY(-8px); transition: opacity .2s, transform .2s; margin: 0; z-index: 20; }
   .guest-nav.open { opacity: 1; visibility: visible; transform: translateY(0); }
   .guest-nav a { color: var(--ink-2); padding: 10px 12px; }
   .guest-nav a.is-active { color: var(--link); }

@@ -1,9 +1,7 @@
-# Liên kết thiết kế Canva/Figma
+# CaseLaw · BTL-16 · Figma
 
-- **Trạng thái:** CHƯA CÓ — nhóm tự tạo mockup ở Phase 2 rồi dán liên kết thật vào đây.
-- **Canva:** (dán liên kết chia sẻ có quyền xem)
-- **Figma:** (dán liên kết có quyền xem)
-- **Ngày cập nhật:** 
-- **Người cập nhật:** 
+https://www.figma.com/design/NmFjbVRsrJYx1AzN3IwXj5/CaseLaw---BTL-16
 
-> Không điền liên kết giả hoặc liên kết không tồn tại. Hệ thống thiết kế bằng văn bản nằm trong `design/design-notes.md`; ảnh chụp sản phẩm thực tế nằm trong `design/screenshots/`.
+Trang 02: sơ đồ, luồng, kiểm kê, thành phần và trạng thái giao diện.
+Trang 03: 24 khung, mỗi khung có wireframe có thể chỉnh sửa và hai ảnh tham chiếu tĩnh ở 1440 × 1024 và 390 × 844.
+Thiết kế được dựng lại từ nguyên mẫu đã triển khai với sự hỗ trợ của AI ngày 28/12/2026.
