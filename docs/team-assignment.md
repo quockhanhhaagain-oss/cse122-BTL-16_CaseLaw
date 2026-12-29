@@ -77,7 +77,21 @@ Thẻ theo thứ tự kiểm tra ban đầu, cải tiến và tích hợp: SV1 n
 - [ ] Trước khi đẩy: chạy `python tools/check_project.py`, `python tools/sync_seed.py --check` và mở thử các màn hình phụ trách.
 - [ ] Ghi lại ngày/giờ quay, thời lượng video và người kiểm tra chéo.
 
-### 4.5. Trước khi nộp
+### 4.5. Khai báo BTL cá nhân (theo yêu cầu VietCodeDi)
+
+Mỗi thành viên chọn **01 trang được phân công (không tính trang chung)** và quay 01 video cá nhân; hạn chốt **23:59 ngày 03/01/2027**.
+
+| Thành viên | Trang khai báo cá nhân | Rà soát chéo |
+| --- | --- | --- |
+| Hà Quốc Khánh | `visitor-law-overview.html` — Trang Sơ đồ hệ thống pháp luật Việt Nam (công khai) | Lê Đình Tuyển |
+| Lê Đình Tuyển | `teacher-dashboard.html` — Trang Tổng quan lớp học của giảng viên (cần đăng nhập giảng viên) | Tô Thế Lộc |
+| Tô Thế Lộc | `admin-dashboard.html` — Trang Tổng quan hệ thống quản trị (cần đăng nhập quản trị) | Hà Quốc Khánh |
+
+- Tiêu chí chia: mỗi người 01 trang bắt buộc thuộc đúng vai trò mình, cùng dạng tổng quan/bản đồ, khối lượng mã tương đương (khoảng 171 / 112 / 148 dòng JS); không chọn trang dùng chung. Chi tiết, hướng dẫn quay video và mẫu ghi chú: [khai-bao-btl.md](khai-bao-btl.md).
+- [ ] Cả ba quay video, tải lên nơi xem được và tự gửi khai báo trên VietCodeDi (hiện cả ba **Chưa khai báo**).
+- [ ] Rà soát chéo video theo vòng trước khi chốt.
+
+### 4.6. Trước khi nộp
 
 - [ ] Đối chiếu lại văn bản pháp luật được trích dẫn (BLDS 2015, Luật Thương mại 2005) nếu giảng viên yêu cầu độ chính xác tuyệt đối.
 - [ ] Rà soát `docs/ai-usage-report.md`, bổ sung phần nhóm đã kiểm chứng/chỉnh sửa.
