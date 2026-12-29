@@ -17,6 +17,82 @@ class StaticFiles(SimpleHTTPRequestHandler):
         pass
 
 
+def quiz_review(page):
+    def stored():
+        return page.evaluate('''() => {
+            const db = JSON.parse(localStorage.getItem('caselaw.db.v1'));
+            return [db.quizAttempts, db.submissions];
+        }''')
+
+    initial = stored()
+    page.clock.install()
+    page.locator('#pageRoot a[href="student-quiz.html"]').click()
+    page.locator('[data-start-quiz="2"]').click()
+    questions = next(q['questions'] for q in DB['quizzes'] if q['id'] == 2)
+    # Câu 1 và 3 đúng, câu 2 sai. Hết giờ trước câu 4 và 5.
+    for i, question in enumerate(questions[:3]):
+        choice = question['correctIndex']
+        if i == 1:
+            choice = (choice + 1) % len(question['options'])
+        page.click(f'[data-quiz-opt="{choice}"]')
+        page.click('#quizNextBtn')
+    page.clock.fast_forward(10 * 60 * 1000)
+    score = page.locator('.quiz-score-big strong')
+    expect(score).to_have_text('4')
+    saved = stored()
+    assert len(saved[0]) == len(initial[0]) + 1 and saved[1] == initial[1]
+    missed = page.get_by_role('button', name='Câu sai và bỏ trống', exact=True)
+    show_all = page.get_by_role('button', name='Tất cả', exact=True)
+    visible = page.locator('.quiz-review-item:visible')
+    answers = visible.locator('.quiz-review-expl').all_text_contents()
+    expect(visible).to_have_count(5)
+    missed.press('Enter')
+    expect(missed).to_be_focused()
+    expect(missed).to_have_attribute('aria-pressed', 'true')
+    expect(visible.locator('.qri-num')).to_have_text(['2', '4', '5'])
+    expect(visible.locator('.badge')).to_have_text(['Sai', 'Bỏ trống', 'Bỏ trống'])
+    expect(page.locator('#quizReviewCount')).to_have_text('Hiển thị 3/5 câu')
+    assert visible.locator('.quiz-review-expl').all_text_contents() == [answers[i] for i in (1, 3, 4)]
+    fit(page, '07 Lọc câu sai và bỏ trống')
+    show_all.press('Space')
+    expect(visible.locator('.qri-num')).to_have_text(['1', '2', '3', '4', '5'])
+    expect(score).to_have_text('4')
+    assert stored() == saved
+    page.reload()
+    expect(show_all).to_have_attribute('aria-pressed', 'true')
+    missed.click()
+    expect(visible).to_have_count(3)
+    assert stored() == saved
+    page.click('#resultRetakeBtn')
+    for question in questions:
+        page.click('[data-quiz-opt="%s"]' % question['correctIndex'])
+        expect(page.locator('.quiz-feedback.good')).to_contain_text('Giải thích')
+        fit(page, 'Trắc nghiệm ' + question['id'])
+        page.click('#quizNextBtn')
+    expect(score).to_have_text('10')
+    expect(visible).to_have_count(5)
+    missed.click()
+    expect(visible).to_have_count(0)
+    expect(page.locator('.quiz-review-empty')).to_be_visible()
+    fit(page, '07 Lượt toàn đúng')
+    show_all.click()
+    expect(visible).to_have_count(5)
+    expect(page.locator('.quiz-review-empty')).to_be_hidden()
+    page.reload()
+    expect(score).to_have_text('10')
+    page.click('#resultListBtn')
+    attempt_id = saved[0][-1]['id']
+    page.locator(f'[data-review-attempt="{attempt_id}"]').click()
+    missed.click()
+    expect(visible.locator('.qri-num')).to_have_text(['2', '4', '5'])
+    expect(score).to_have_text('4')
+    page.locator('.quiz-result-actions a[href="student-exercise.html"]').click()
+    expect(page.locator('[data-pick-ex]').first).to_be_visible()
+    final = stored()
+    assert len(final[0]) == len(initial[0]) + 2 and final[1] == initial[1]
+    fit(page, '08 Trạng thái bài tập sau khi xem lại')
+
+
 def demo(page, user_id):
     user = next(u for u in DB['users'] if u['id'] == user_id)
     page.goto('/login.html')
@@ -129,17 +205,8 @@ def run(page):
     page.click('#saveClauseBtn')
     expect(page.locator('.page-head-actions')).to_contain_text('Đã lưu 3/5')
     fit(page, 'Gắn nhãn điều khoản')
-    page.goto('/student-quiz.html?quiz=2')
-    quiz = next(q for q in DB['quizzes'] if q['id'] == 2)
-    for question in quiz['questions']:
-        page.click('[data-quiz-opt="%s"]' % question['correctIndex'])
-        expect(page.locator('.quiz-feedback.good')).to_contain_text('Giải thích')
-        fit(page, 'Trắc nghiệm ' + question['id'])
-        page.click('#quizNextBtn')
-    expect(page.locator('.quiz-score-big strong')).to_have_text('10')
-    fit(page, 'Tổng kết trắc nghiệm')
-    page.reload()
-    expect(page.locator('.quiz-score-big strong')).to_have_text('10')
+    page.goto('/student-dashboard.html')
+    quiz_review(page)
     page.goto('/admin-user.html')
     page.wait_for_url('**/403.html?from=admin-user.html')
     expect(page.locator('h1')).to_contain_text('không có quyền')
