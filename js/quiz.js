@@ -277,11 +277,13 @@
       const review = q.questions.map((item, idx) => {
         const ans = (a.answers || [])[idx] || { selectedIndex: -1, correct: false };
         const sel = ans.selectedIndex;
-        const isCorrect = !!ans.correct;
-        const selText = sel >= 0 && item.options[sel] != null ? item.options[sel] : 'Không trả lời (hết giờ hoặc bỏ trống)';
-        return '<article class="quiz-review-item">' +
-          '<div class="quiz-review-item-head"><div><strong><span class="qri-num">' + (idx + 1) + '</span>' + esc(item.question) + '</strong><div class="text-xs text-muted" style="margin-top:4px;line-height:1.6">' + esc(item.scenario) + '</div></div><span class="badge ' + (isCorrect ? 'badge-green' : 'badge-red') + '">' + (isCorrect ? 'Đúng' : 'Sai') + '</span></div>' +
-          '<div class="quiz-review-ans' + (isCorrect ? '' : ' wrong') + '"><strong>Bạn chọn:</strong> <b>' + esc((sel >= 0 ? LETTERS[sel] + '. ' : '') + selText) + '</b></div>' +
+        const blank = !Number.isInteger(sel) || sel < 0 || sel >= item.options.length;
+        const isCorrect = !blank && !!ans.correct;
+        const selText = blank ? 'Không trả lời (hết giờ hoặc bỏ trống)' : LETTERS[sel] + '. ' + item.options[sel];
+        const badge = blank ? ui.badge('Bỏ trống', 'amber') : isCorrect ? ui.badge('Đúng', 'green') : ui.badge('Sai', 'red');
+        return '<article class="quiz-review-item" data-correct="' + isCorrect + '">' +
+          '<div class="quiz-review-item-head"><div><strong><span class="qri-num">' + (idx + 1) + '</span>' + esc(item.question) + '</strong><div class="text-xs text-muted" style="margin-top:4px;line-height:1.6">' + esc(item.scenario) + '</div></div>' + badge + '</div>' +
+          '<div class="quiz-review-ans' + (isCorrect ? '' : ' wrong') + '"><strong>Bạn chọn:</strong> <b>' + esc(selText) + '</b></div>' +
           (isCorrect ? '' : '<div class="quiz-review-ans"><strong>Đáp án đúng:</strong> <b>' + LETTERS[item.correctIndex] + '. ' + esc(item.options[item.correctIndex]) + '</b></div>') +
           '<div class="quiz-review-expl"><strong>Giải thích:</strong> ' + esc(item.explanation || '') + '<br><span class="tag tag-gold" style="margin-top:6px">' + ic('scale') + esc(ruleText(item.ruleId)) + '</span></div>' +
         '</article>';
@@ -304,7 +306,8 @@
             '<button type="button" class="btn btn-outline" id="resultListBtn">' + ic('list') + 'Về danh sách bộ đề</button>' +
             '<a class="btn btn-outline" href="student-exercise.html">' + ic('exercise') + 'Luyện bài tập tình huống</a>' +
           '</div>' +
-          '<div class="quiz-review"><div class="quiz-review-title">' + ic('list') + 'Xem lại chi tiết ' + total + ' câu hỏi</div>' + review + '</div>' +
+          '<section class="quiz-review"><h3 class="quiz-review-title">' + ic('list') + 'Xem lại chi tiết ' + total + ' câu hỏi</h3>' +
+            '<div id="quizReviewItems">' + review + '</div></section>' +
         '</div>' +
       '</div>';
     }
@@ -394,6 +397,23 @@
     }
 
     function bindResultView() {
+      const list = root.querySelector('#quizReviewItems');
+      list.before(document.getElementById('quizReviewControls').content.cloneNode(true));
+      const filters = root.querySelectorAll('[data-review-filter]');
+      const items = list.querySelectorAll('.quiz-review-item');
+      function filterReview(mode) {
+        let shown = 0;
+        items.forEach((item) => {
+          item.hidden = mode === 'missed' && item.dataset.correct === 'true';
+          if (!item.hidden) shown++;
+        });
+        filters.forEach((btn) => btn.setAttribute('aria-pressed', String(btn.dataset.reviewFilter === mode)));
+        root.querySelector('#quizReviewCount').textContent = 'Hiển thị ' + shown + '/' + items.length + ' câu';
+        root.querySelector('.quiz-review-empty').hidden = shown !== 0;
+      }
+      filters.forEach((btn) => btn.addEventListener('click', () => filterReview(btn.dataset.reviewFilter)));
+      filterReview('all');
+
       const back1 = document.getElementById('resultBackBtn');
       const back2 = document.getElementById('resultListBtn');
       if (back1) back1.addEventListener('click', backToList);
