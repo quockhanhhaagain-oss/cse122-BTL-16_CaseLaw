@@ -1,6 +1,6 @@
 # Checklist Phase 2 — Việc nhóm cần tự thực hiện
 
-> **Đang thực hiện, 29/12/2026.** Có bảng công việc và tệp Figma. Cần rà soát các PR, xác nhận danh sách màn hình được duyệt và tự thực hiện phần trình bày, OBS sau cùng.
+> **Đang thực hiện, 29/12/2026.** PR #3/#4/#5 đã được hợp nhất vào `dev` và `main`; GitHub Pages đã cập nhật (chưa có review độc lập trên GitHub). Còn rà soát, slide và video khai báo cá nhân; xem [khai-bao-btl.md](khai-bao-btl.md).
 
 ## A. Giao việc & theo dõi
 
@@ -8,7 +8,8 @@
 - [x] Lập bảng Trello và giao 9 việc trên VietCodeDi.
 - [ ] Bổ sung biên bản họp thật nếu có.
 - [ ] Chốt danh sách màn hình được duyệt để quay video.
-- [ ] Chốt lịch kiểm tra chéo giữa các thành viên.
+- [x] Ghi nhận phân công khai báo BTL cá nhân theo yêu cầu VietCodeDi (mỗi người 01 trang, không tính trang chung): [khai-bao-btl.md](khai-bao-btl.md). Cả ba đang “Chưa khai báo”, chưa có video.
+- [ ] Chốt lịch kiểm tra chéo giữa các thành viên (đề xuất vòng: Tuyển soát Khánh, Lộc soát Tuyển, Khánh soát Lộc).
 
 ## B. Canva / Figma / PowerPoint
 
@@ -19,6 +20,8 @@
 - [ ] Ghi nguồn tài nguyên (ảnh, icon, font) và không dùng tài nguyên trái phép.
 
 ## C. Quay video OBS (bắt buộc: 01 video / màn hình được duyệt)
+
+> **Cập nhật 29/12/2026:** yêu cầu mới trong mục “Hoàn thành & khai báo BTL” trên VietCodeDi là **mỗi cá nhân khai báo 01 trang được phân công (không tính trang chung) và 01 video cho trang đó**, hạn 23:59 ngày 03/01/2027. Phân công, mã nguồn cần giải thích và mẫu ghi chú: [khai-bao-btl.md](khai-bao-btl.md). Các mục C.1–C.3 dưới đây vẫn dùng làm tiêu chí chất lượng cho video khai báo; bảng E giữ để theo dõi các màn hình khác nếu cần.
 
 ### C.1. Chuẩn bị
 
