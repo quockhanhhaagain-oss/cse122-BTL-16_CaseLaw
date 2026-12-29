@@ -445,6 +445,7 @@ details.fold .fold-body { padding: 14px 15px; font-size: .86rem; line-height: 1.
    ========================================================================== */
 .tree-layout { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 20px; align-items: start; }
 .tree-stage { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; overflow: hidden; box-shadow: var(--shadow-sm); }
+#treeStageMount { scroll-margin-top: 88px; }
 .tree-stage-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 16px 20px; background: var(--surface-2); border-bottom: 1px solid var(--line); }
 .tree-stage-title { display: flex; align-items: center; gap: 10px; min-width: 0; }
 .tree-stage-title strong { font-size: .92rem; display: block; line-height: 1.4; }

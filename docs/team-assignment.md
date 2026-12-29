@@ -1,6 +1,6 @@
-# Phân công đề xuất & kế hoạch Phase 2
+# Phân công và kế hoạch Phase 2
 
-> **Lưu ý trung thực:** đây là **phân công đề xuất** để nhóm thống nhất và ghi vào biên bản họp. Tài liệu không khẳng định commit hay sản phẩm cá nhân nào đã hoàn thành nếu nhóm chưa thực sự thực hiện. Mọi commit trên GitHub phải do đúng thành viên thực hiện bằng tài khoản của mình; không tạo minh chứng giả.
+> Bảng dưới ghi trách nhiệm theo Trello và VietCodeDi tại ngày 29/12/2026. Việc nhận thẻ không xác nhận tác giả của các màn hình đã triển khai trước đó. Xem [khai báo AI](ai-usage-report.md).
 
 ## 1. Thành viên
 
@@ -16,41 +16,41 @@
 - Nhóm cần tự rà soát lại toàn bộ mã nguồn, chạy thử trên máy từng thành viên và chịu trách nhiệm giải thích từng phần trước khi nộp.
 - Lịch sử commit hiện có trên kho là minh chứng cho các đợt cập nhật; nhóm cần bổ sung **biên bản họp thật** (ngày, người tham dự, nội dung, việc đã làm) nếu giảng viên yêu cầu.
 
-## 3. Phân công đề xuất theo màn hình
+## 3. Phân công theo màn hình
 
 Nguyên tắc: mỗi màn hình có **01 người phụ trách chính** (chịu trách nhiệm giải thích code + quay video OBS) và **01 người rà soát chéo**. Nhóm có thể đổi người phụ trách nhưng phải cập nhật lại bảng này trước khi quay video.
 
-| Màn hình | Người phụ trách đề xuất | Rà soát chéo | Nội dung cần nắm |
+| Màn hình | Người phụ trách | Rà soát chéo | Nội dung cần nắm |
 | --- | --- | --- | --- |
-| `index.html`, `visitor-tree-preview.html` | SV1 | SV3 | Hero, 4 thẻ phương pháp, menu mobile, engine cây quyết định xem trước |
+| `index.html`, `visitor-tree-preview.html` | SV1 | SV2 | Hero, 4 thẻ phương pháp, menu mobile, engine cây quyết định xem trước |
 | `visitor-law-overview.html` | SV1 | SV2 | Cây pháp luật 12 nhánh, điều khiển bàn phím, tìm kiếm/lọc |
 | `student-dashboard.html`, `student-exercise.html` | SV1 | SV2 | Tiến độ học, lesson, danh sách bài tập, nộp bài, trạng thái chấm |
-| `student-decision-tree.html`, `student-contract-case.html` | SV1 | SV3 | Lưu lượt làm cây; chấm điểm phân tích điều khoản; khoá sau hoàn thành |
-| `student-quiz.html` | SV2 | SV1 | Đồng hồ, giải thích tức thời, ngưỡng đạt, xem lại bài, tự nộp |
+| `student-decision-tree.html`, `student-contract-case.html` | SV1 | SV2 | Lưu lượt làm cây; chấm điểm phân tích điều khoản; khoá sau hoàn thành |
+| `student-quiz.html` | SV1 | SV2 | Đồng hồ, giải thích tức thời, ngưỡng đạt, xem lại bài, tự nộp |
 | `teacher-dashboard.html`, `teacher-analysis.html` | SV2 | SV3 | Thống kê lớp, biểu đồ HTML/SVG, focus student, xuất CSV BOM |
-| `teacher-topic-manage.html` | SV2 | SV1 | CRUD chương, kiểm tra biểu mẫu, chặn xoá khi có tham chiếu |
+| `teacher-topic-manage.html` | SV2 | SV3 | CRUD chương, kiểm tra biểu mẫu, chặn xoá khi có tham chiếu |
 | `teacher-case-manage.html` | SV2 | SV3 | CRUD tình huống, trình soạn điều khoản động, chuẩn hoá trách nhiệm gợi ý |
-| `teacher-exercise-build.html` | SV2 | SV1 | CRUD bài tập, rubric, hai thẻ Bài tập/Chấm bài, modal chấm điểm |
-| `admin-dashboard.html`, `admin-user.html` | SV3 | SV2 | Thống kê hệ thống, luồng duyệt/từ chối/khoá/mở, bảo vệ admin cuối |
+| `teacher-exercise-build.html` | SV2 | SV3 | CRUD bài tập, rubric, hai thẻ Bài tập/Chấm bài, modal chấm điểm |
+| `admin-dashboard.html`, `admin-user.html` | SV3 | SV1 | Thống kê hệ thống, luồng duyệt/từ chối/khoá/mở, bảo vệ admin cuối |
 | `admin-config.html` | SV3 | SV1 | Cấu hình chung, kho điều luật, chặn xoá điều luật đang dùng, sao lưu/khôi phục |
-| `login.html`, `register.html`, `forgot-password.html` | SV3 | SV2 | Xác thực mô phỏng, `?next=` an toàn, duyệt tài khoản, bảo trì |
-| `profile.html`, `settings.html`, `notifications.html` | SV1 | SV3 | Cập nhật hồ sơ, đổi mật khẩu, sáng/tối/cỡ chữ, đánh dấu đã đọc |
+| `login.html`, `register.html`, `forgot-password.html` | SV3 | SV1 | Xác thực mô phỏng, `?next=` an toàn, duyệt tài khoản, bảo trì |
+| `profile.html`, `settings.html`, `notifications.html` | SV2 | SV3 | Cập nhật hồ sơ, đổi mật khẩu, sáng/tối/cỡ chữ, đánh dấu đã đọc |
 | `403.html`, `404.html` + CSS dùng chung | SV3 | SV1 | Điều hướng lỗi, hệ thống biến CSS, responsive, dark mode |
 | `js/api.js`, `db.json`, `js/seed-fallback.js` | Cả nhóm | — | Mỗi thành viên phải giải thích được luồng dữ liệu của các màn hình mình phụ trách |
 
-## 4. Phase 2 — Checklist nhóm tự thực hiện (chưa triển khai)
+## 4. Phase 2 — Checklist nhóm
 
-Các việc dưới đây **chưa được làm** trong đợt này. Nhóm thực hiện sau khi chốt sản phẩm và phân công.
+Thẻ theo thứ tự kiểm tra ban đầu, cải tiến và tích hợp: SV1 nhận TASK-04/01/07; SV2 nhận TASK-05/02/08; SV3 nhận TASK-06/03/09. Mỗi người phụ trách 8 màn hình.
 
 ### 4.1. Họp giao việc & biên bản
 
 - [ ] Họp nhóm, chốt người phụ trách từng màn hình theo bảng trên (hoặc điều chỉnh).
 - [ ] Ghi biên bản: thời gian, thành viên, nội dung, việc được giao, hạn hoàn thành; lưu vào kho (ví dụ `docs/meeting-minutes/`) nếu cần.
-- [ ] Tạo bảng theo dõi tiến độ (Kanban/Excel/Notion) với ba cột: Chưa làm — Đang làm — Đã kiểm tra.
+- [x] Lập bảng Trello với năm danh sách theo đề và phân công trên VietCodeDi.
 
 ### 4.2. Mockup Canva/Figma & slide thuyết trình
 
-- [ ] Tạo bản thiết kế trên Canva hoặc Figma cho các màn hình chính (không bắt buộc vẽ lại đủ 24 trang nếu đề chỉ yêu cầu minh hoạ).
+- [x] Dựng lại thiết kế từ nguyên mẫu trên Figma, có ghi rõ phần AI hỗ trợ và ảnh tĩnh.
 - [ ] Dùng đúng bảng màu/typography của sản phẩm (xem `design/design-notes.md`) để mockup khớp với web.
 - [ ] Cập nhật liên kết thật vào `design/figma-link.txt` và ảnh chụp vào `design/` — **chỉ điền sau khi thực sự tạo xong**; không bịa liên kết.
 - [ ] Chuẩn bị slide thuyết trình (Canva/PowerPoint) theo gợi ý: giới thiệu nhóm & bài toán → 4 phương pháp → kiến trúc dữ liệu → demo theo vai trò → điểm nổi bật về giao diện/responsive → hạn chế & hướng phát triển → phân công & khai báo AI.
