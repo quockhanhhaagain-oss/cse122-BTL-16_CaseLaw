@@ -977,7 +977,7 @@
       tab: 'exercises',
       exercises: [], submissions: [], cases: [], topics: [], users: [],
       filter: { search: '', status: 'all' },
-      subFilter: { search: '', exerciseId: 'all', status: 'all' }
+      subFilter: { search: '', exerciseId: 'all', status: 'all', late: 'all' }
     };
     const caseMap = new Map(), topicMap = new Map(), userMap = new Map(), exMap = new Map();
     let deepSubId = null;
@@ -1318,6 +1318,8 @@
       let rows = state.submissions.filter(gradable);
       if (state.subFilter.exerciseId !== 'all') rows = rows.filter((s) => s.exerciseId === Number(state.subFilter.exerciseId));
       if (state.subFilter.status !== 'all') rows = rows.filter((s) => s.status === state.subFilter.status);
+      if (state.subFilter.late === 'ontime') rows = rows.filter((s) => !s.late);
+      else if (state.subFilter.late === 'late') rows = rows.filter((s) => !!s.late);
       if (q) {
         rows = rows.filter((s) => {
           const u = studentOf(s.studentId);
@@ -1344,7 +1346,7 @@
       return '<article class="submission-card' + (pending ? ' is-pending' : '') + '">' +
         '<div class="submission-card-head">' +
           '<div class="sc-user">' + ui.avatar(stu, 'sm') + '<div><strong>' + esc(stu.name) + '</strong><span>' + esc([stu.code || stu.email || '', exerciseTitle(s.exerciseId)].filter(Boolean).join(' · ')) + '</span></div></div>' +
-          '<div class="pill-row">' + ui.statusBadge(ui.SUBMISSION_STATUS, s.status) + (s.late ? ui.badge('Nộp muộn', 'amber') : '') + subScoreBadge(s, ex) + '</div>' +
+          '<div class="pill-row">' + ui.statusBadge(ui.SUBMISSION_STATUS, s.status) + (s.late ? ui.badge('Nộp muộn', 'amber') : ui.badge('Đúng hạn', 'green')) + subScoreBadge(s, ex) + '</div>' +
         '</div>' +
         '<div class="sc-meta"><span class="tag">' + ic('send') + ' Nộp: ' + esc(ui.fmtDateTime(s.submittedAt)) + '</span>' + (s.gradedAt ? '<span class="tag">' + ic('edit') + ' Chấm: ' + esc(ui.fmtDateTime(s.gradedAt)) + '</span>' : '') + '<span class="tag">' + ic('clock') + ' Cập nhật ' + esc(ui.fmtRelative(s.updatedAt || s.submittedAt)) + '</span>' + (ex ? '<span class="tag">' + ic('award') + ' Thang ' + esc(ui.fmtScore(ex.maxScore)) + ' điểm</span>' : '') + '</div>' +
         '<p class="sc-excerpt">' + esc(ui.truncate(s.content || '', 240)) + '</p>' +
@@ -1363,7 +1365,7 @@
         return;
       }
       if (!rows.length) {
-        listEl.innerHTML = ui.emptyState({ iconName: 'search', title: 'Không tìm thấy bài nộp phù hợp', text: 'Thử từ khóa khác hoặc xóa bộ lọc bài tập / trạng thái để xem toàn bộ bài nộp.', action: '<button type="button" class="btn btn-outline" data-clear-sub-filter>' + ic('refresh') + 'Xóa bộ lọc</button>' });
+        listEl.innerHTML = ui.emptyState({ iconName: 'search', title: 'Không tìm thấy bài nộp phù hợp', text: 'Thử từ khóa khác hoặc xóa bộ lọc bài tập, trạng thái và hạn nộp để xem toàn bộ bài nộp.', action: '<button type="button" class="btn btn-outline" data-clear-sub-filter>' + ic('refresh') + 'Xóa bộ lọc</button>' });
         return;
       }
       listEl.innerHTML = rows.map(subCardHTML).join('');
@@ -1374,17 +1376,25 @@
       content.innerHTML =
         '<div class="manage-toolbar">' +
           '<div class="search-box"><span class="icon">' + ic('search') + '</span><input class="input" id="subSearch" type="search" placeholder="Tìm theo tên sinh viên, mã số, email hoặc tên bài tập…" aria-label="Tìm kiếm bài nộp" value="' + esc(state.subFilter.search) + '"></div>' +
-          '<select class="select" id="subExerciseFilter" aria-label="Lọc bài nộp theo bài tập" style="width:auto;max-width:340px">' + optionsHTML([['all', 'Tất cả bài tập']].concat(state.exercises.map((ex) => [String(ex.id), ex.title])), state.subFilter.exerciseId) + '</select>' +
-          '<select class="select" id="subStatusFilter" aria-label="Lọc bài nộp theo trạng thái" style="width:auto">' + optionsHTML([['all', 'Tất cả trạng thái'], ['submitted', 'Chờ chấm'], ['graded', 'Đã chấm'], ['returned', 'Cần chỉnh sửa']], state.subFilter.status) + '</select>' +
+          '<select class="select" id="subExerciseFilter" aria-label="Lọc bài nộp theo bài tập">' + optionsHTML([['all', 'Tất cả bài tập']].concat(state.exercises.map((ex) => [String(ex.id), ex.title])), state.subFilter.exerciseId) + '</select>' +
+          '<select class="select" id="subStatusFilter" aria-label="Lọc bài nộp theo trạng thái">' + optionsHTML([['all', 'Tất cả trạng thái'], ['submitted', 'Chờ chấm'], ['graded', 'Đã chấm'], ['returned', 'Cần chỉnh sửa']], state.subFilter.status) + '</select>' +
           '<span class="result-count" id="subResultCount"></span>' +
         '</div>' +
         '<div id="subList" class="submission-list"></div>';
+      const lateTpl = document.getElementById('subLateFilterTpl');
+      const countEl = document.getElementById('subResultCount');
+      if (lateTpl && countEl) countEl.before(lateTpl.content.cloneNode(true));
       const searchEl = document.getElementById('subSearch');
       if (searchEl) searchEl.addEventListener('input', () => { state.subFilter.search = searchEl.value; renderSubList(); });
       const exEl = document.getElementById('subExerciseFilter');
       if (exEl) exEl.addEventListener('change', () => { state.subFilter.exerciseId = exEl.value; renderSubList(); });
       const stEl = document.getElementById('subStatusFilter');
       if (stEl) stEl.addEventListener('change', () => { state.subFilter.status = stEl.value; renderSubList(); });
+      const lateEl = document.getElementById('subLateFilter');
+      if (lateEl) {
+        lateEl.value = state.subFilter.late;
+        lateEl.addEventListener('change', () => { state.subFilter.late = lateEl.value; renderSubList(); });
+      }
       renderSubList();
     }
 
@@ -1484,7 +1494,7 @@
       renderExTab();
     }
     function resetSubFilter() {
-      state.subFilter.search = ''; state.subFilter.exerciseId = 'all'; state.subFilter.status = 'all';
+      state.subFilter.search = ''; state.subFilter.exerciseId = 'all'; state.subFilter.status = 'all'; state.subFilter.late = 'all';
       renderGradingTab();
     }
     async function onRootClick(e) {
@@ -1499,7 +1509,7 @@
       if (delBtn) { const ex = state.exercises.find((x) => x.id === Number(delBtn.dataset.delEx)); if (ex) deleteExercise(ex); return; }
       const gradeEx = e.target.closest('[data-grade-ex]');
       if (gradeEx) {
-        state.subFilter = { search: '', exerciseId: String(gradeEx.dataset.gradeEx), status: 'all' };
+        state.subFilter = { search: '', exerciseId: String(gradeEx.dataset.gradeEx), status: 'all', late: 'all' };
         setTab('grading');
         return;
       }
