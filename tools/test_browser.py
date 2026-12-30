@@ -323,6 +323,69 @@ def student_case(page):
     assert records() == completed
 
 
+def teacher_late_filter(page):
+    """TASK-02: Lọc bài nộp đúng hạn / nộp muộn, kết hợp tìm kiếm, chấm bài và phân tích lớp."""
+    demo(page, 2)
+    fit(page, '09 Tổng quan giảng viên')
+    page.goto('/teacher-exercise-build.html')
+    page.click('[data-edit-ex="2"]')
+    past = page.evaluate("CaseLaw.ui.fmtInputDateTime(new Date(Date.now()-3600000).toISOString())")
+    page.check('#allowLate')
+    page.fill('#dueDate', past)
+    page.click('#exSaveBtn')
+    expect(page.locator('#exerciseForm')).to_have_count(0)
+
+    demo(page, 4)
+    page.goto('/student-exercise.html?exercise=2')
+    page.fill('#exContent', 'Phân tích điều kiện giao dịch vô hiệu theo Điều 127 BLDS 2015 cho dữ liệu mẫu. ' * 4)
+    page.click('#submitBtn')
+    page.click('[data-confirm-ok]')
+    expect(page.locator('.submission-status-card.submitted')).to_contain_text('Nộp muộn')
+
+    demo(page, 2)
+    page.goto('/teacher-exercise-build.html?tab=grading')
+    expect(page.locator('label[for="subLateFilter"]')).to_have_text('Hạn nộp')
+    expect(page.locator('.submission-card')).to_have_count(13)
+    page.select_option('#subLateFilter', 'late')
+    expect(page.locator('.submission-card')).to_have_count(1)
+    expect(page.locator('.submission-card').first).to_contain_text('Lê Đình Tuyển')
+    expect(page.locator('.submission-card').first).to_contain_text('Nộp muộn')
+    fit(page, '12 Lọc bài nộp muộn')
+
+    page.select_option('#subLateFilter', 'ontime')
+    expect(page.locator('.submission-card')).to_have_count(12)
+    page.select_option('#subLateFilter', 'late')
+    page.select_option('#subExerciseFilter', '2')
+    page.select_option('#subStatusFilter', 'submitted')
+    page.fill('#subSearch', 'Tuyển')
+    expect(page.locator('.submission-card')).to_have_count(1)
+
+    page.select_option('#subStatusFilter', 'graded')
+    expect(page.locator('.submission-card')).to_have_count(0)
+    expect(page.locator('[data-clear-sub-filter]')).to_be_visible()
+    page.click('[data-clear-sub-filter]')
+    expect(page.locator('#subLateFilter')).to_have_value('all')
+    expect(page.locator('#subStatusFilter')).to_have_value('all')
+    expect(page.locator('#subExerciseFilter')).to_have_value('all')
+    expect(page.locator('#subSearch')).to_have_value('')
+    expect(page.locator('.submission-card')).to_have_count(13)
+
+    page.select_option('#subLateFilter', 'late')
+    page.locator('[data-grade-sub]').first.click()
+    page.fill('#gradeScore', '8.5')
+    page.fill('#gradeFeedback', 'Bài phân tích rõ căn cứ pháp lý và lập luận đầy đủ.')
+    page.click('#gradeSaveBtn')
+    expect(page.locator('#gradeForm')).to_have_count(0)
+    page.select_option('#subStatusFilter', 'graded')
+    expect(page.locator('.submission-card')).to_have_count(1)
+    expect(page.locator('.submission-card').first).to_contain_text('Nộp muộn')
+
+    page.goto('/teacher-analysis.html')
+    page.fill('#studentSearch', 'Tuyển')
+    expect(page.locator('#studentTbody tr')).to_have_count(1)
+    fit(page, '13 Phân tích lớp học')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--browser', help='Đường dẫn đến tệp thực thi Brave hoặc Chrome')
@@ -346,6 +409,13 @@ def main():
             case_page.on('pageerror', lambda err: errors.append(str(err)))
             demo(case_page, 3)
             student_case(case_page)
+            for fn in (teacher_late_filter,):
+                extra = browser.new_page(base_url=f'http://127.0.0.1:{server.server_port}',
+                                         viewport=page.viewport_size, locale='vi-VN')
+                extra.set_default_timeout(10000)
+                extra.on('pageerror', lambda err: errors.append(str(err)))
+                fn(extra)
+                extra.close()
             if errors:
                 raise AssertionError(errors)
             print(f'OK: {opts.width}px, không có ngoại lệ JavaScript')

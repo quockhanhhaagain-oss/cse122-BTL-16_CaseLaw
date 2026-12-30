@@ -185,6 +185,9 @@ html[data-font="small"] body { font-size: .9rem; }
   .manage-card .mc-actions { width: 100%; justify-content: flex-start; padding-top: 9px; border-top: 1px dashed var(--line); }
   .manage-toolbar .search-box { max-width: none; flex-basis: 100%; }
   .manage-toolbar .select { flex: 1 1 130px; min-width: 0; }
+  .manage-toolbar #subExerciseFilter { max-width: 100%; }
+  .manage-toolbar .sub-late-filter { flex: 1 1 100%; width: 100%; }
+  .manage-toolbar .sub-late-filter .select { flex: 1 1 auto; width: 100%; min-width: 0; }
   .admin-shortcuts, .backup-actions { grid-template-columns: minmax(0, 1fr); }
   .hbar-row { grid-template-columns: minmax(90px, 1fr) minmax(0, 1.4fr) 38px; gap: 8px; font-size: .78rem; }
   .analysis-table td .hbar-row { grid-template-columns: minmax(0, 1fr) 70px 38px; }
