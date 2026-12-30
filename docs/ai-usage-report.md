@@ -66,6 +66,18 @@ Yêu cầu chính: tiếp tục xử lý các thẻ của Hà Quốc Khánh theo
 
 Kiểm tra con người còn lại: đọc diff, tự chạy và giải thích vì sao lọc câu không thay đổi điểm, vì sao mở lại một lượt không được ghi thêm kết quả. Các phép đối chiếu dữ liệu chỉ kiểm tra sự nhất quán với ví dụ học tập; phần pháp lý cần được kiểm chứng với nguồn chính thức.
 
-## 7. Cam kết
+## 7. Đợt công việc của SV2, ngày 30/12/2026
+
+Yêu cầu chính: thực hiện và kiểm thử các thẻ được giao cho Lê Đình Tuyển trên Trello (`TASK-02`, `TASK-05`, `TASK-08`). Trợ lý lập trình AI hỗ trợ đọc mã, bổ sung bộ lọc hạn nộp bài, sửa hai lỗi CSS hiển thị phát hiện khi kiểm thử, chạy kiểm thử giao diện trên trình duyệt ở `1440px` và `390px`, bổ sung kịch bản kiểm thử vào `tools/test_browser.py` và lập tài liệu minh chứng trong `docs/evidence/task-02/`, `task-05/`, `task-08/`. Mức độ tự hiểu, tự giải thích, commit bằng tài khoản GitHub cá nhân và quay video khai báo `teacher-dashboard.html` là phần việc Lê Đình Tuyển tự thực hiện.
+
+| Thẻ | Phần AI hỗ trợ và cách kiểm tra |
+|---|---|
+| TASK-02 | Thêm `<template id="subLateFilterTpl">` trong `teacher-exercise-build.html`, bổ sung lọc thuộc tính `late` trong `filteredSubs()` của `js/teacher.js`, thêm huy hiệu Đúng hạn/Nộp muộn và CSS cho di động. Tạo bài nộp muộn thật qua giao diện để kiểm thử kết hợp lọc, trạng thái rỗng, xóa lọc, chấm bài và phân tích lớp ở `1440px` và `390px`; sửa thêm lỗi `.sc-user > div > span` làm lệch chữ avatar thẻ bài nộp. |
+| TASK-05 | Đối chiếu luồng `js/teacher.js` → `js/api.js`, kiểm thử bỏ trống trường bắt buộc, lưu nháp, xuất bản, sửa điều khoản, tải lại và chặn xóa chương đang được tham chiếu (`IN_USE`) trên `teacher-topic-manage.html` và `teacher-case-manage.html` ở `1440px` và `390px`. |
+| TASK-08 | Kiểm thử đổi tên hiển thị (`profile.html`), đổi giao diện tối và cỡ chữ lớn (`settings.html`), đánh dấu đọc từng mục/tất cả và trạng thái rỗng (`notifications.html`) sau tải lại ở `1440px` và `390px` mà không sửa `js/account.js`. Phát hiện và sửa lỗi `.profile-card .avatar-lg` bị `.profile-cover` che nửa trên trong `css/components.css`. |
+
+Kiểm tra con người còn lại: Lê Đình Tuyển cần tự đọc diff, tự chạy kiểm thử trên máy, đẩy các nhánh `feature/task-02-late-submissions`, `feature/task-05-teacher-content`, `feature/task-08-shared-pages` tạo PR vào `dev`, cập nhật link PR/commit trên Trello và tự quay video khai báo `teacher-dashboard.html` theo `docs/khai-bao-btl.md`.
+
+## 8. Cam kết
 
 Nhóm cam kết báo cáo trung thực phạm vi sử dụng AI, không che giấu và không phóng đại phần việc cá nhân; mọi sản phẩm nộp kèm là sản phẩm nhóm chịu trách nhiệm cuối cùng.
