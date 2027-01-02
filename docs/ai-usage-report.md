@@ -2,7 +2,9 @@
 
 **Dự án:** CaseLaw — BTL-16, học phần CSE122  
 **Nhóm:** Hà Quốc Khánh (2551271166), Lê Đình Tuyển (2551271235), Tô Thế Lộc (2551271175) — lớp 67ANM1  
-**Thời gian:** tháng 12/2026
+**Thời gian:** tháng 12/2026 đến tháng 01/2027
+
+**Cập nhật 02/01/2027:** Trợ lý trong OpenCode hỗ trợ chọn hai trang cho từng thành viên theo phạm vi đã giao, cập nhật ba thẻ Trello, soạn [dàn ý trình bày](khai-bao-btl.md) và dùng Playwright kiểm tra sáu trang trên bản demo với dữ liệu mẫu trong các phiên riêng. Các thành viên tự quay, tự giải thích mã, nêu đúng phần đóng góp và tự khai báo. Trợ lý chưa thực hiện việc quay hoặc gửi khai báo cá nhân.
 
 ## 1. Công cụ AI đã sử dụng
 

@@ -1,105 +1,57 @@
-# Khai báo BTL cá nhân — phân công, hướng dẫn quay video và nộp
+# CaseLaw · Video cuối kỳ và khai báo cá nhân
 
-> **Mốc thời gian:** chốt mọi kết quả BTL lúc **23:59 ngày 03/01/2027**; lịch thi dự kiến **05, 07 và 15/01/2027**.
-> **Trang demo đã nộp trên VietCodeDi:** <https://quockhanhhaagain-oss.github.io/cse122-BTL-16_CaseLaw/> (GitHub Pages dựng từ `main`, đã gồm TASK-04/01/07; các mốc dòng mã trong tài liệu tính tại commit `5d878db`).
-> **Nơi khai báo:** <https://vietcodedi.id.vn/student/projects/46> → mục **“Hoàn thành & khai báo BTL”**.
-> **Tình trạng 29/12/2026:** cả ba thành viên đang ở trạng thái **“Chưa khai báo”**; chưa có video nào và chưa gửi khai báo. Không điền liên kết khi chưa có video thật.
+**Cập nhật 02/01/2027.** Theo lời nhắc của giảng viên do nhóm trưởng chuyển, nhóm phân công **mỗi người 1 video về 2 trang lớn, tổng thời lượng dưới 8 phút**. Hạn video: **12:00 trưa thứ Hai, 04/01/2027** (giờ Việt Nam). Khi quay, giải thích cách xây dựng, chỉ vào mã nguồn và chạy thử để chứng minh các chức năng chính. Khối lượng chức năng là một tiêu chí chấm điểm.
 
-## 1. Phân công khai báo (mỗi người 01 trang, không tính trang dùng chung)
+> **Lưu ý hạn sớm hơn:** [VietCodeDi](https://vietcodedi.id.vn/student/projects/46) vẫn ghi **23:59 Chủ nhật, 03/01/2027**, chỉ có một ô URL trang và yêu cầu xác nhận giải thích từng dòng. Nhóm nên hoàn tất video và làm rõ cách khai báo với giảng viên trước mốc này. Chưa có căn cứ để coi cổng nộp đã gia hạn hoặc xác nhận một video tóm tắt đáp ứng ô cam kết.
 
-Yêu cầu của VietCodeDi: **mỗi cá nhân chọn 01 trang được phân công (không tính trang chung)**, quay **01 video** phân tích – xây dựng hoàn chỉnh trang đó từ đầu đến cuối, giải thích từng dòng code, có mặt và lời giới thiệu họ tên, mã sinh viên, nhóm, trang phụ trách.
+## Phân công và liên kết mở khi quay
 
-| Thành viên | Trang được phân công khai báo | Tệp / khối mã cần giải thích | Quy mô chính (tại `5d878db`) | Rà soát chéo |
-| --- | --- | --- | --- | --- |
-| **Hà Quốc Khánh**<br>SV1 · 2551271166 · nhóm trưởng | **Trang Sơ đồ hệ thống pháp luật Việt Nam** — `visitor-law-overview.html` | `visitor-law-overview.html` (30 dòng) + toàn bộ `js/law-overview.js` (171 dòng) + CSS `.law-*` (khoảng 63 dòng trong `css/components.css` và `css/responsive.css`) | **171 dòng JS**; công khai, không cần đăng nhập; không có biểu mẫu/ghi dữ liệu | Lê Đình Tuyển |
-| **Lê Đình Tuyển**<br>SV2 · 2551271235 | **Trang Tổng quan lớp học của giảng viên** — `teacher-dashboard.html` | `teacher-dashboard.html` (49 dòng) + `js/teacher.js`: phần đầu tệp (dòng 1–7), helper `barChart` (47–53), khối `teacher-dashboard` (65–162) | **~112 dòng JS** (98 dòng khối trang + 7 dòng helper + phần đầu tệp); cần đăng nhập giảng viên; chỉ đọc dữ liệu, không ghi | Tô Thế Lộc |
-| **Tô Thế Lộc**<br>SV3 · 2551271175 | **Trang Tổng quan hệ thống quản trị** — `admin-dashboard.html` | `admin-dashboard.html` (49 dòng) + `js/admin.js`: phần đầu tệp (dòng 1–7), khối `admin-dashboard` (58–198) | **~148 dòng JS** (141 dòng khối trang + phần đầu tệp); cần đăng nhập quản trị; có 2 thao tác ghi (phê duyệt / từ chối tài khoản) | Hà Quốc Khánh |
+| Thành viên · thẻ Trello | Trang 1 | Trang 2 | Người xem chéo |
+|---|---|---|---|
+| [Hà Quốc Khánh](https://trello.com/c/6HyNU3Qs) · TASK-04 | [Sơ đồ hệ thống pháp luật](https://quockhanhhaagain-oss.github.io/cse122-BTL-16_CaseLaw/visitor-law-overview.html) | [Cây quyết định mẫu](https://quockhanhhaagain-oss.github.io/cse122-BTL-16_CaseLaw/visitor-tree-preview.html) | Lê Đình Tuyển |
+| [Lê Đình Tuyển](https://trello.com/c/pTBc4UCd) · TASK-02 | [Tổng quan lớp học](https://quockhanhhaagain-oss.github.io/cse122-BTL-16_CaseLaw/teacher-dashboard.html) | [Thiết kế và chấm bài](https://quockhanhhaagain-oss.github.io/cse122-BTL-16_CaseLaw/teacher-exercise-build.html?tab=grading) | Tô Thế Lộc |
+| [Tô Thế Lộc](https://trello.com/c/0fTzmKsV) · TASK-03 | [Tổng quan hệ thống](https://quockhanhhaagain-oss.github.io/cse122-BTL-16_CaseLaw/admin-dashboard.html) | [Quản lý người dùng](https://quockhanhhaagain-oss.github.io/cse122-BTL-16_CaseLaw/admin-user.html?status=pending) | Hà Quốc Khánh |
 
-**Liên kết trang đã triển khai (dùng cho ô “Link tới trang đó trong bản BTL đã triển khai”):**
+Sáu trang thuộc [danh sách màn hình bắt buộc](screen-list.md). Mỗi người giữ trang đã chuẩn bị và thêm một trang trong [phạm vi được giao](team-assignment.md). Các mã TASK dẫn về công việc kỹ thuật liên quan. Việc phân công thuyết trình không xác định tác giả toàn bộ mã nguồn.
 
-- Khánh: <https://quockhanhhaagain-oss.github.io/cse122-BTL-16_CaseLaw/visitor-law-overview.html> — mở trực tiếp, không cần đăng nhập.
-- Tuyển: <https://quockhanhhaagain-oss.github.io/cse122-BTL-16_CaseLaw/teacher-dashboard.html> — trang yêu cầu đăng nhập giảng viên; bấm thẻ **GIẢNG VIÊN** trong mục “Tài khoản minh họa” ở `login.html` (tài khoản demo hiển thị công khai ngay trên trang, không dùng tài khoản thật).
-- Lộc: <https://quockhanhhaagain-oss.github.io/cse122-BTL-16_CaseLaw/admin-dashboard.html> — trang yêu cầu đăng nhập quản trị; bấm thẻ **QUẢN TRỊ VIÊN** trong mục “Tài khoản minh họa” ở `login.html`.
+## Chia thời gian: 7 phút 15 giây, dự phòng 45 giây
 
-### Vì sao cách chia này công bằng
+| Mốc | Hình ảnh và lời giải thích |
+|---|---|
+| 0:00–0:45 | Có mặt, nói họ tên, mã SV, nhóm BTL-16, hai trang phụ trách và bài toán cần giải quyết. Chỉ phần HTML, CSS dùng cho cả hai trang. |
+| 0:45–3:35 | Trang 1: dữ liệu đầu vào, cách dựng giao diện, một thao tác làm thay đổi kết quả. |
+| 3:35–6:35 | Trang 2: chỉ hàm xử lý chính, theo một thao tác từ sự kiện tới kết quả trên màn hình. |
+| 6:35–7:15 | Đối chiếu kết quả, giải thích một quyết định kỹ thuật, nêu phần tự làm, tự thử và [phần AI hỗ trợ](ai-usage-report.md). |
 
-- **Mỗi người đúng 01 trang bắt buộc, thuộc đúng vai trò/nhóm màn hình mình đã phụ trách** trong `docs/team-assignment.md`, cùng là dạng trang tổng quan/bản đồ (không ai bị dồn trang CRUD lớn).
-- **Không chọn trang dùng chung**: không chọn `index.html` (trang chủ chung), `login.html` / `register.html` / `forgot-password.html`, `profile.html` / `settings.html` / `notifications.html`, `403.html` / `404.html`, cũng không chọn tệp dùng chung `js/api.js`, `js/ui.js`, `js/theme.js`, `js/app.js`, `js/seed-fallback.js`, `db.json`, CSS dùng chung.
-- **Khối lượng code tương đương, không ai nhận phần quá nhẹ hay quá nặng**:
-  - Tuyển nhận trang **ít dòng nhất** trong ba trang (khoảng 112 dòng JS) và không có thao tác ghi dữ liệu.
-  - Khánh nhận trang **công khai, không form/không ghi dữ liệu** (dễ quay và dễ cho giảng viên mở) nhưng lại **nhiều dòng JS nhất** trong ba trang (171 dòng, kèm khoảng 63 dòng CSS `.law-*`), nên không thể nói Khánh nhận phần nhẹ nhất. Đây cũng là trang gọn nhất trong 8 màn hình Khánh phụ trách (các trang còn lại 247–473 dòng JS hoặc là trang chung).
-  - Lộc nhận trang **trung bình** (~148 dòng JS), có thêm 2 thao tác ghi dữ liệu nên nặng hơn `teacher-dashboard` một chút.
-- **Không dùng các trang nặng nhất làm trang khai báo cá nhân**: `student-contract-case` (473 dòng), `student-quiz` (447 dòng), `teacher-exercise-build` (~597 dòng), `teacher-case-manage` (~486 dòng), `admin-config` (441 dòng)… Vai trò 8 màn hình/người ở mục 3 của `docs/team-assignment.md` giữ nguyên.
-- **Rà soát chéo theo vòng**: Khánh soát video Lộc, Lộc soát video Tuyển, Tuyển soát video Khánh — đúng cột “Rà soát chéo” trong bảng phân công.
+Chuẩn bị trước các tệp và tab trình duyệt. Trong HTML, `data-page` định danh trang và `#pageRoot` là nơi hiển thị nội dung. [Hàm `boot()`](../js/app.js#L34-L95) khởi tạo API mô phỏng, kiểm tra vai trò với trang yêu cầu đăng nhập rồi gọi hàm đã đăng ký cho trang. [CSS responsive](../css/responsive.css#L27-L39) đưa các bố cục hai cột `.law-layout`, `.tree-layout` và `.dash-grid` về một cột ở chiều rộng từ 1.100 px trở xuống. Các mốc dòng dưới đây đối chiếu với bản `07a4ff5`.
 
-## 2. Hướng dẫn quay video theo từng trang
+## Khánh · Khách học thử
 
-Yêu cầu chung của cả ba video:
+Mở hai tab trong cửa sổ riêng tư mới, giữ vai trò khách. Hai trang có cùng khung HTML. Có thể mở đầu bằng câu hỏi: **Vì sao tải lại trang vẫn chọn đúng ngành luật, còn lịch sử làm cây mẫu lại mất?**
 
-1. **Mở đầu (nhìn rõ mặt, nói rõ):** họ tên – mã sinh viên – nhóm/lớp – trang phụ trách. Ví dụ: *“Em là Hà Quốc Khánh, mã sinh viên 2551271166, nhóm BTL-16 lớp 67ANM1, phụ trách trang Sơ đồ hệ thống pháp luật Việt Nam, tệp `visitor-law-overview.html`.”*
-2. **Quay màn hình + camera mặt + micro**, mở tệp mã nguồn thật trong kho và trình duyệt thật. Giải thích **từng dòng** theo thứ tự: HTML (khung trang, thẻ ngữ nghĩa, thứ tự nạp script) → CSS (bố cục, biến màu, responsive) → JavaScript (từng hàm, từng sự kiện, luồng dữ liệu) → demo trên trình duyệt → nêu khó khăn/cách xử lý.
-3. **Dựng lại trang từ đầu đến cuối** đúng theo trình tự mã nguồn đang chạy (gõ/cấu trúc lại từ tệp trống rồi lưu, tải lại trang để đối chiếu). Mã nguồn ban đầu nhóm phát triển **có hỗ trợ AI** (xem `docs/ai-usage-report.md`); không nhận mình là tác giả tự viết hoàn toàn, hãy nói rõ phần AI hỗ trợ và phần mình hiểu – giải thích – kiểm chứng. Ghi rõ điều này vào ô “Ghi chú” khi khai báo.
-4. **Không lộ thông tin cá nhân**: dùng tài khoản minh họa của trang Đăng nhập; không quay tab riêng tư, email/mật khẩu cá nhân, thông báo điện thoại.
-5. **Tải video** lên YouTube (không công khai/unlisted) hoặc Google Drive và mở quyền xem; tự mở lại bằng cửa sổ ẩn danh để chắc chắn người khác xem được trước khi dán link.
+1. **Sơ đồ.** [HTML](../visitor-law-overview.html#L18-L28) nạp `law-overview.js`. [Đọc dữ liệu](../js/law-overview.js#L92-L101) bằng `lawBranches.list()`, bỏ mục ngừng hoạt động và đọc `?node=`. [Hàm `layout` và `renderSVG`](../js/law-overview.js#L9-L68) đặt tọa độ rồi vẽ 12 nút và 11 đường nối. Chọn **Luật Dân sự** bằng chuột hoặc Enter. Chỉ [hàm `select`](../js/law-overview.js#L145-L169): cập nhật hình, phần chi tiết và địa chỉ bằng `history.replaceState`. Tải lại: `?node=luat-dan-su` giúp trang chọn lại đúng nút.
+2. **Cây mẫu.** [Khung trang](../visitor-tree-preview.html#L18-L28) nạp `decision-tree.js`. [Trang khách](../js/decision-tree.js#L192-L246) lấy cây mẫu đã xuất bản và gắn bộ xử lý vào `#previewTreeStage`. [Hàm `handleClick`](../js/decision-tree.js#L129-L175) ghi lựa chọn, khóa đáp án để hiện giải thích rồi chuyển theo `nextId` khi bấm tiếp. Thử **A → Tiếp tục → B → Xem kết luận**. Chỉ lịch sử hai bước, căn cứ pháp lý và kết luận “Bên bán có trách nhiệm với Bên mua”.
+3. **Chốt ý:** sơ đồ đọc lại lựa chọn từ URL. Cây mẫu giữ `state.history` trong bộ nhớ và chỉ gọi `saveAttempt` khi có người dùng đăng nhập cùng các điều kiện lưu khác. Với khách, tải lại sẽ bắt đầu lượt mới. [Minh chứng thử bằng bàn phím](evidence/task-04/README.md).
 
-### 2.1. Khánh — `visitor-law-overview.html` (công khai)
+## Tuyển · Từ tổng quan lớp đến bài chờ chấm
 
-- **Bản quay dùng được ngay:** <https://quockhanhhaagain-oss.github.io/cse122-BTL-16_CaseLaw/visitor-law-overview.html>. Không cần đăng nhập.
-- **Tệp cần giải thích:** `visitor-law-overview.html` (30 dòng) và **toàn bộ** `js/law-overview.js` (171 dòng); CSS `.law-*` tại `css/components.css` dòng 533–583 và các nhóm `.law-*` trong `css/responsive.css`.
-- **Gợi ý thứ tự trình bày:**
-  - **HTML:** `<!DOCTYPE html>`, `<meta viewport/description/theme-color>`, `<title>`, favicon, 3 tệp CSS; `<body data-auth="public" data-page="visitor-law-overview" data-nav="visitor-tree">`; `<header id="siteHeader">`, `<main id="pageRoot">`, `<noscript>`; thứ tự nạp `js/theme.js` (chống nháy giao diện tối) → `seed-fallback.js` → `api.js` → `ui.js` → `law-overview.js` → `app.js`.
-  - **JS:** IIFE + `'use strict'` + namespace `CL` (dòng 1–8); `KIND_LABEL`; `layout()` (9–30) tính toạ độ nút từ `lawBranches`; `curve()` (32–35) vẽ đường cong Bezier; `renderSVG()` (37–68) tạo `<path>`/`<g tabindex="0" role="button" aria-pressed>`/`<rect>`/`<text>`, dùng `ui.esc` chống chèn HTML; `detailHTML()` (70–90) chọn nút liên quan, con trực thuộc, màu theo Luật công/Luật tư; `CL.registerPage('visitor-law-overview', …)` (92 trở đi): gọi `ctx.api.lawBranches.list()`, lọc `status !== 'inactive'`, xử lý rỗng bằng `ui.emptyState`; lấy `?node=` bằng `ui.param('node')`, không hợp lệ thì về `root`; render bố cục, chip chọn nhanh; `centerSelection()` + `ResizeObserver` (135–144) tự cuộn ngang tới nút đang chọn; `select(id, focusNode)` (145–159) cập nhật SVG, chi tiết, chip, `history.replaceState` URL `?node=…` và trả focus bàn phím; ủy quyền sự kiện `click` (160–165) và `keydown` Enter/Space (166–169).
-  - **CSS:** `.law-layout` 2 cột, `.law-board`/`.law-svg-wrap` cuộn ngang, `.law-node` + `.is-selected`, chip `.law-branch-chips`, `.law-detail-card`, các breakpoint ở `responsive.css`.
-  - **Demo:** mở trang → chọn một ngành luật (ví dụ Luật Dân sự) → chỉ URL đổi `?node=…` → tải lại trang để thấy lựa chọn được giữ → dùng `Tab` tới một nút SVG rồi `Enter`/`Space` → thu hẹp cửa sổ 390 px để thấy sơ đồ cuộn ngang và tự căn giữa nút đang chọn.
-- **Lưu ý trung thực:** nêu rõ TASK-04 đã sửa lỗi focus menu mobile (nếu nhắc lịch sử), còn trang này là phần chính Khánh giải thích; không cần đọc lại các tệp dùng chung `api.js`/`ui.js` nhưng phải nói được luồng dữ liệu: `lawBranches.list()` đọc từ LocalStorage/dữ liệu mẫu.
+Ở [Đăng nhập](https://quockhanhhaagain-oss.github.io/cse122-BTL-16_CaseLaw/login.html), chọn tài khoản minh họa **Giảng viên** rồi bấm **Đăng nhập** trước khi quay.
 
-### 2.2. Tuyển — `teacher-dashboard.html` (cần đăng nhập giảng viên)
+1. **Tổng quan lớp.** [Khối `teacher-dashboard`](../js/teacher.js#L65-L162) dùng `Promise.all` lấy thống kê và hoạt động. Chỉ số bài chờ chấm, tiến độ chương và biểu đồ phân bố điểm. Bấm **Vào trang chấm bài** và giải thích `?tab=grading` mở đúng thẻ.
+2. **Thiết kế và chấm bài.** Giới thiệu hai thẻ, tập trung vào **Chấm bài & phản hồi**. Chỉ [mẫu HTML của bộ lọc hạn nộp](../teacher-exercise-build.html#L42-L51) và [sự kiện `change`, `filteredSubs`, `renderSubList`](../js/teacher.js#L1316-L1399). Lọc theo `late`, trạng thái và từ khóa. Trên dữ liệu mẫu ban đầu, **Nộp muộn** cho danh sách rỗng. Bấm **Xóa bộ lọc**, chọn **Chờ chấm** và **Đúng hạn** để thấy 7 bài trong 12 bài nộp.
+3. **Chốt ý:** mở một bài mẫu, chỉ [điều kiện kiểm tra](../js/teacher.js#L1448-L1485) điểm từ 0 đến `maxScore` và nhận xét ít nhất 10 ký tự. Giải thích cách cập nhật danh sách sau khi lưu. Số lượng có thể thay đổi theo dữ liệu cục bộ. [Minh chứng có bài nộp muộn](evidence/task-02/README.md).
 
-- **Bản quay dùng được:** <https://quockhanhhaagain-oss.github.io/cse122-BTL-16_CaseLaw/teacher-dashboard.html>. Đăng nhập bằng tài khoản minh họa **GIẢNG VIÊN** (bấm thẻ trên `login.html`; không đọc mật khẩu thật).
-- **Tệp cần giải thích:** `teacher-dashboard.html` (49 dòng) và trong `js/teacher.js`: dòng 1–7 (IIFE, namespace, alias `esc`, `ic`), helper `barChart()` dòng 47–53, khối `registerPage('teacher-dashboard', …)` dòng 65–162. **Không cần** giải thích các khối trang giảng viên khác trong cùng tệp.
-- **Gợi ý thứ tự trình bày:**
-  - **HTML:** khung trang với `data-page="teacher-dashboard"`, `data-auth="required"`; các script dùng chung và `js/teacher.js`; `<main id="pageRoot">` để module tự render.
-  - **JS:** các hàm render phụ: `subStatusBadge` (68–70), `recentSubsHTML` (72–83) hiển thị bài nộp gần đây kèm nút “Chấm bài/Xem bài”, `topicBarsHTML` (85–95), `shortcutsHTML` (97–105), `activityHTML` (107–110), `attentionHTML` (112–116) lọc sinh viên có `pendingCount > 0` hoặc tiến độ dưới 45%; `render(data)` (118–148) dựng lời chào, thẻ thống kê, biểu đồ, danh sách; `init()` (150–161) hiện `ui.loadingState`, gọi song song `api.analytics.teacher()` và `api.activity.list(8)` bằng `Promise.all`, bắt lỗi bằng `ui.errorState` và gắn nút thử lại `#tDashRetry`.
-  - **CSS:** `.grid.grid-4`, `.stat-card`, `.dash-grid`, `.chart-card`, `.mini-sub-row`, `.hbars/.hbar-*`, `.timeline`; cách các thẻ tự xuống dòng ở màn hình nhỏ trong `responsive.css`.
-  - **Demo:** đăng nhập giảng viên → xem banner “bài chờ chấm” và bấm nút chấm bài → xem danh sách bài nộp gần đây, tiến độ chương, biểu đồ phân bố điểm → bấm “Phân tích lớp học” → thu hẹp 390 px.
-- **Lưu ý trung thực:** nêu rõ dữ liệu là dữ liệu mẫu trong LocalStorage; trang này chỉ đọc thống kê, không ghi dữ liệu. Nếu mã do AI hỗ trợ, nói rõ như mục 2 bước 3.
+## Lộc · Từ tổng quan hệ thống đến duyệt tài khoản
 
-### 2.3. Lộc — `admin-dashboard.html` (cần đăng nhập quản trị)
+Dùng cửa sổ riêng tư mới và tài khoản minh họa **Quản trị viên** trên [Đăng nhập](https://quockhanhhaagain-oss.github.io/cse122-BTL-16_CaseLaw/login.html). Chỉ thao tác với dữ liệu mẫu của CaseLaw.
 
-- **Bản quay dùng được:** <https://quockhanhhaagain-oss.github.io/cse122-BTL-16_CaseLaw/admin-dashboard.html>. Đăng nhập bằng tài khoản minh họa **QUẢN TRỊ VIÊN** (bấm thẻ trên `login.html`).
-- **Tệp cần giải thích:** `admin-dashboard.html` (49 dòng) và trong `js/admin.js`: dòng 1–7 (IIFE, namespace, alias), khối `registerPage('admin-dashboard', …)` dòng 58–198. **Không cần** giải thích `admin-user`/`admin-config` trong cùng tệp.
-- **Gợi ý thứ tự trình bày:**
-  - **HTML:** khung trang `data-page="admin-dashboard"`, `data-auth="required"`; nạp `js/admin.js`; vai trò được `app.js` kiểm tra, sai vai trò chuyển `403.html`.
-  - **JS:** `contentIcon` (62–65), `pendingHTML` (66–72) danh sách chờ duyệt kèm nút phê duyệt/từ chối, `contentHTML` (73–83) tiến độ xuất bản nội dung, `activityHTML` (84–87), `donutCard` (88–92) gọi `ui.donutChart` + `ui.legendList`, `shortcutHTML` (93–95); `render()` (97–144) dựng 4 thẻ thống kê, khu phê duyệt, 2 biểu đồ vòng, danh sách nội dung, lối tắt, nhật ký và bảng thông tin dữ liệu; `refresh()` (146–150) gọi song song `api.analytics.admin()` + `api.system.info()`; `approveUser` (151–162) và `rejectUser` (163–180) gọi `api.users.setStatus(...)` (ghi vào LocalStorage + nhật ký + thông báo) rồi `refresh()`, có `ui.confirmDialog` khi từ chối; ủy quyền `click` tại `onRootClick` (181–187) qua `data-approve-user`, `data-reject-user`, `#adminDashRetry`; `init()` (188–195) trạng thái tải/lỗi.
-  - **CSS:** `.pending-strip`, `.admin-shortcuts`, `.kv-grid`, `.stat-card`, `.dash-grid`, `.chart-card`; responsive và dark mode dùng biến CSS chung.
-  - **Demo:** đăng nhập quản trị → xem tổng quan → phê duyệt hoặc từ chối một tài khoản đang chờ duyệt (dữ liệu mẫu có sẵn tài khoản chờ duyệt) → thấy số liệu/nhật ký cập nhật → bấm lối tắt sang `admin-user.html` / `admin-config.html` → thu hẹp 390 px.
-- **Lưu ý trung thực:** nêu rõ thao tác chỉ thay đổi dữ liệu mẫu trong LocalStorage của trình duyệt; bổ sung phần giải thích `api.users.setStatus` ở mức luồng dữ liệu (không cần đọc cả `api.js`).
+1. **Tổng quan hệ thống.** [Khối `admin-dashboard`](../js/admin.js#L58-L198) lấy dữ liệu bằng `refresh()` và dựng các thẻ thống kê, biểu đồ vòng, danh sách chờ duyệt. Bấm **Xem tài khoản chờ duyệt**. Chỉ cách `?status=pending` truyền bộ lọc sang trang tiếp theo.
+2. **Quản lý người dùng.** [Khối lọc và sắp xếp](../js/admin.js#L203-L251) đọc trạng thái từ URL, lọc danh sách và sắp xếp trên bản sao bằng `localeCompare(..., 'vi')`. Chuyển **Tên A–Z** rồi **Tên Z–A** để thấy thứ tự thay đổi. Chỉ [sự kiện đổi bộ lọc](../js/admin.js#L483-L491) gọi `renderTable()`.
+3. **Chốt ý:** duyệt một tài khoản mẫu. [Hàm `setStatusAction`](../js/admin.js#L385-L416) đổi trạng thái rồi gọi `reloadUsers()`. Với dữ liệu ban đầu, số tài khoản chờ giảm từ 2 xuống 1 và vẫn là 1 khi tải lại. Đổi thứ tự chỉ tác động cách hiển thị; duyệt tài khoản thay đổi dữ liệu trong trình duyệt.
 
-## 3. Quy trình nộp khai báo (làm đúng thứ tự)
+## Kiểm tra trước khi nộp
 
-1. **Quay video** theo hướng dẫn ở mục 2; kiểm tra lại video có mặt, có tiếng, rõ chữ code, không lộ thông tin cá nhân.
-2. **Tải video** lên YouTube (unlisted) hoặc Google Drive, mở quyền xem; thử mở bằng cửa sổ ẩn danh.
-3. **Vào VietCodeDi** <https://vietcodedi.id.vn/student/projects/46> → mục “Hoàn thành & khai báo BTL”, điền form của chính mình:
-   - **Trang được phân công (không tính trang chung):** dòng tương ứng trong bảng dưới.
-   - **Link tới trang đó trong bản BTL đã triển khai:** liên kết ở mục 1.
-   - **Link video:** chỉ dán sau khi video thật đã tải lên và mở quyền xem.
-   - **Ghi chú:** dòng gợi ý dưới đây (có thể chỉnh lại cho đúng thực tế).
-   - **Tích xác nhận:** chỉ tích khi video thực sự đáp ứng đủ: xây dựng trang từ đầu đến cuối, giải thích từng dòng code, có mặt và lời giới thiệu.
-   - Bấm **Gửi khai báo**; sau đó tải lại trang để thấy trạng thái đổi từ “Chưa khai báo” sang đã khai báo.
-4. **Cập nhật theo dõi:** chỉ chuyển thẻ Trello/VietCodeDi sang hoàn thành sau khi đã gửi khai báo thật và có liên kết video; ghi lại ngày quay, thời lượng, người rà soát chéo.
-
-| Thành viên | Giá trị ô “Trang được phân công” | Ghi chú gợi ý (tuỳ chọn) |
-| --- | --- | --- |
-| Hà Quốc Khánh | `Trang Sơ đồ hệ thống pháp luật Việt Nam (visitor-law-overview.html)` | `Trang công khai, không cần đăng nhập. Video dựng lại và giải thích từng dòng mã nguồn; mã ban đầu nhóm phát triển có hỗ trợ AI (docs/ai-usage-report.md).` |
-| Lê Đình Tuyển | `Trang Tổng quan lớp học của giảng viên (teacher-dashboard.html)` | `Trang yêu cầu đăng nhập giảng viên; dùng tài khoản minh họa ở trang Đăng nhập. Video dựng lại và giải thích mã nguồn; có hỗ trợ AI (docs/ai-usage-report.md).` |
-| Tô Thế Lộc | `Trang Tổng quan hệ thống quản trị (admin-dashboard.html)` | `Trang yêu cầu đăng nhập quản trị; dùng tài khoản minh họa ở trang Đăng nhập. Video dựng lại và giải thích mã nguồn; có hỗ trợ AI (docs/ai-usage-report.md).` |
-
-## 4. Theo dõi trạng thái (cập nhật sau khi có kết quả thật)
-
-| Thành viên | Trang | Video | Đã gửi khai báo | Người rà soát chéo | Ghi chú |
-| --- | --- | --- | --- | --- | --- |
-| Hà Quốc Khánh | `visitor-law-overview.html` | Chưa có | Chưa | Lê Đình Tuyển | Chưa quay |
-| Lê Đình Tuyển | `teacher-dashboard.html` | Chưa có | Chưa | Tô Thế Lộc | Chưa quay |
-| Tô Thế Lộc | `admin-dashboard.html` | Chưa có | Chưa | Hà Quốc Khánh | Chưa quay |
-
-> Không điền liên kết video giả, không đánh dấu đã khai báo/đã rà soát khi chưa có video thật. Sau khi cả ba nộp, chụp lại màn hình trạng thái “Đã khai báo” trên VietCodeDi để lưu minh chứng.
+- [ ] Tự xem bản xuất cuối: **dưới 8:00** tính cả mở đầu và kết thúc, thấy rõ mặt, nghe rõ tiếng, đọc được mã, có cả hai trang và kết quả chạy thử. Che thông báo cá nhân và thông tin đăng nhập.
+- [ ] Nhờ người xem chéo trong bảng kiểm tra. Tải video thật lên nơi giảng viên có thể xem và thử liên kết trong cửa sổ riêng tư. Lưu minh chứng nội bộ; tránh công khai video cá nhân trên bảng Trello hoặc kho GitHub.
+- [ ] Kiểm tra lại [biểu mẫu cá nhân](https://vietcodedi.id.vn/student/projects/46). Nếu vẫn chỉ có một ô URL, hỏi giảng viên xem có thể đặt URL thứ hai ở phần ghi chú hay cần nộp theo cách khác. Chỉ tự xác nhận khi nội dung video thực sự đáp ứng cam kết trên biểu mẫu.
+- [ ] Cập nhật [bảng theo dõi](phase2-checklist.md) và thẻ Trello của mình sau khi tự nộp và kiểm tra trạng thái. Ngày 02/01/2027, VietCodeDi đã có liên kết demo nhóm; cả ba cá nhân còn ở trạng thái **Chưa khai báo**.
