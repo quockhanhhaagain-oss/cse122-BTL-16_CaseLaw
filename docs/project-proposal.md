@@ -44,7 +44,7 @@ CaseLaw được xây dựng như một công cụ bổ trợ giảng dạy: bi�
 
 **Ngoài phạm vi (Phase 2 — nhóm tự thực hiện sau, chưa triển khai trong đợt này):**
 
-- Quay video OBS thuyết minh từng màn hình.
+- Quay video cá nhân theo [phân công cuối kỳ](khai-bao-btl.md).
 - Thiết kế mockup Canva/Figma chính thức và bộ slide thuyết trình.
 - Bảng phân công minh chứng thực tế, commit do từng thành viên thực hiện, biên bản họp.
 - Backend/CSDL thật, đăng nhập bảo mật, gửi email thật.
@@ -117,5 +117,5 @@ Chi tiết token và thành phần: [`../design/design-notes.md`](../design/desi
 ## 10. Kế hoạch thực hiện & liêm chính học thuật
 
 - Phase 1 (đã xong): hoàn thiện website, kiểm thử, tài liệu, đẩy mã nguồn lên GitHub.
-- Phase 2 (nhóm tự thực hiện, chưa làm trong đợt này): phân công minh chứng, mockup Canva/Figma, slide thuyết trình, quay video OBS cho từng màn hình được duyệt.
+- Phase 2: phân công minh chứng, mockup Canva/Figma, slide thuyết trình, [video cá nhân về hai trang lớn](khai-bao-btl.md).
 - Việc sử dụng AI được khai báo trong [`ai-usage-report.md`](ai-usage-report.md); sản phẩm cuối cùng phải do nhóm hiểu, kiểm chứng và tự trình bày.
