@@ -120,7 +120,8 @@ cse122-BTL-16_CaseLaw/
 
 - [`docs/project-proposal.md`](docs/project-proposal.md) — đề cương dự án.
 - [`docs/screen-list.md`](docs/screen-list.md) — danh sách 24 màn hình, trạng thái, quyền truy cập.
-- [`docs/team-assignment.md`](docs/team-assignment.md) — phân công đề xuất + kế hoạch Phase 2 (Canva/PowerPoint/OBS, giao việc).
+- [`docs/khai-bao-btl.md`](docs/khai-bao-btl.md) — video cuối kỳ: hai trang mỗi người, tổng dưới 8 phút, liên kết demo, kịch bản và lưu ý về hạn nộp.
+- [`docs/team-assignment.md`](docs/team-assignment.md) — phân công màn hình, người rà soát và kế hoạch Phase 2.
 - [`docs/ai-usage-report.md`](docs/ai-usage-report.md) — khai báo sử dụng AI.
 - [`docs/testing-report.md`](docs/testing-report.md) — báo cáo kiểm thử.
 - [`docs/phase2-checklist.md`](docs/phase2-checklist.md) — checklist công việc nhóm cần tự thực hiện ở Phase 2.
